@@ -30624,7 +30624,8 @@
   "type": "image",
   "image": "art_800_photo",
   "caption": "How he sees himself.",
-  "alt": "A house cat whose shadow on the wall is a lion."
+  "alt": "A house cat whose shadow on the wall is a lion.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
@@ -30673,7 +30674,8 @@
   "type": "image",
   "image": "art_808_photo",
   "caption": "Still in there.",
-  "alt": "A tired adult walking home whose shadow is a kid skipping."
+  "alt": "A tired adult walking home whose shadow is a kid skipping.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
@@ -30722,14 +30724,16 @@
   "type": "image",
   "image": "art_815_photo",
   "caption": "Off duty. Barely.",
-  "alt": "A kid in pajamas whose shadow wears a superhero cape."
+  "alt": "A kid in pajamas whose shadow wears a superhero cape.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_816_photo",
   "caption": "Someone's always home.",
-  "alt": "A coat rack whose shadow looks like a person waving."
+  "alt": "A coat rack whose shadow looks like a person waving.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
@@ -30743,21 +30747,24 @@
   "type": "image",
   "image": "art_818_photo",
   "caption": "Every hero needs a day job.",
-  "alt": "A mop and bucket whose shadow is a knight."
+  "alt": "A mop and bucket whose shadow is a knight.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_819_photo",
   "caption": "Big plans tonight.",
-  "alt": "A small dog whose shadow is a wolf howling."
+  "alt": "A small dog whose shadow is a wolf howling.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_820_photo",
   "caption": "On vacation in its head.",
-  "alt": "A houseplant whose shadow is a palm tree."
+  "alt": "A houseplant whose shadow is a palm tree.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
@@ -31404,49 +31411,56 @@
   "type": "image",
   "image": "art_879_photo",
   "caption": "Inner wolf. Outer snack enthusiast.",
-  "alt": "A small dog whose shadow is a howling wolf."
+  "alt": "A small dog whose shadow is a howling wolf.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_880_photo",
   "caption": "Mentally, on vacation.",
-  "alt": "A houseplant whose shadow is a palm tree on a beach."
+  "alt": "A houseplant whose shadow is a palm tree on a beach.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_881_photo",
   "caption": "Big plans, small shoes.",
-  "alt": "Small sneakers whose shadow is a floating astronaut."
+  "alt": "Small sneakers whose shadow is a floating astronaut.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_883_photo",
   "caption": "It made the best of it.",
-  "alt": "A sock whose shadow is a waving sock puppet."
+  "alt": "A sock whose shadow is a waving sock puppet.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_884_photo",
   "caption": "Full steam ahead. Tea at noon.",
-  "alt": "A kettle whose shadow is a steam train."
+  "alt": "A kettle whose shadow is a steam train.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_885_photo",
   "caption": "Thinks big. Naps bigger.",
-  "alt": "A kitten in a box whose shadow is a tiger."
+  "alt": "A kitten in a box whose shadow is a tiger.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_886_photo",
   "caption": "Someone's still reading.",
-  "alt": "A desk lamp whose shadow is a person reading."
+  "alt": "A desk lamp whose shadow is a person reading.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
@@ -31975,28 +31989,32 @@
   "type": "image",
   "image": "art_978_photo",
   "caption": "Still has somewhere to be.",
-  "alt": "An old wooden rocking horse in a sunlit attic, its shadow on the wall a wild horse galloping."
+  "alt": "An old wooden rocking horse in a sunlit attic, its shadow on the wall a wild horse galloping.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_979_photo",
   "caption": "On night shift.",
-  "alt": "A worn teddy bear on a child's bed by a nightlight, its shadow on the wall a huge bear standing guard."
+  "alt": "A worn teddy bear on a child's bed by a nightlight, its shadow on the wall a huge bear standing guard.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_980_photo",
   "caption": "Cleared for takeoff.",
-  "alt": "A paper airplane on a wooden desk, its shadow on the wall a passenger jet climbing."
+  "alt": "A paper airplane on a wooden desk, its shadow on the wall a passenger jet climbing.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_981_photo",
   "caption": "Small bowl. Big plans.",
-  "alt": "A goldfish in a round bowl by a lamp, its shadow on the wall a shark."
+  "alt": "A goldfish in a round bowl by a lamp, its shadow on the wall a shark.",
+  "tag": "Shadow stories"
  },
  {
   "category": "art",
