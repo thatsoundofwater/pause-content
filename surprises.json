@@ -4708,70 +4708,80 @@
   "type": "image",
   "image": "then_001_photo",
   "caption": "Phones used to stay home.",
-  "alt": "An old rotary phone with a curly cord."
+  "alt": "An old rotary phone with a curly cord.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_002_photo",
   "caption": "If you know, you know.",
-  "alt": "A cassette tape with a pencil, used to wind the tape back."
+  "alt": "A cassette tape with a pencil, used to wind the tape back.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_003_photo",
   "caption": "Five channels. Always something on.",
-  "alt": "An old TV with rabbit-ear antennas."
+  "alt": "An old TV with rabbit-ear antennas.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_004_photo",
   "caption": "Built like a brick. Drove like one too.",
-  "alt": "An old red car."
+  "alt": "An old red car.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_005_photo",
   "caption": "The save icon. It used to be a real thing.",
-  "alt": "A floppy disk."
+  "alt": "A floppy disk.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_006_photo",
   "caption": "No backspace. Just commitment.",
-  "alt": "A typewriter with a sheet of paper in it."
+  "alt": "A typewriter with a sheet of paper in it.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_007_photo",
   "caption": "24 photos. Wait a week to see them.",
-  "alt": "An old film camera."
+  "alt": "An old film camera.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_008_photo",
   "caption": "Be kind, rewind.",
-  "alt": "A cassette tape."
+  "alt": "A cassette tape.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_009_photo",
   "caption": "Keep a quarter, just in case.",
-  "alt": "A payphone."
+  "alt": "A payphone.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_010_photo",
   "caption": "One album. All day.",
-  "alt": "A portable cassette player with headphones."
+  "alt": "A portable cassette player with headphones.",
+  "tag": "Then and now"
  },
  {
   "category": "listen",
@@ -9459,35 +9469,40 @@
   "type": "image",
   "image": "art_059_photo",
   "caption": "Pause. Make a wish first.",
-  "alt": "Two tall white candles standing side by side, freshly lit, soft warm glow around them."
+  "alt": "Two tall white candles standing side by side, freshly lit, soft warm glow around them.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_060_photo",
   "caption": "Pause. Let it fall.",
-  "alt": "Two tall, thin waterfalls side by side, falling from a cliff into one calm blue pool."
+  "alt": "Two tall, thin waterfalls side by side, falling from a cliff into one calm blue pool.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_061_photo",
   "caption": "Pause. Two black keys, resting.",
-  "alt": "Two black piano keys standing upright on their own, side by side, on a clean white background with a soft shadow."
+  "alt": "Two black piano keys standing upright on their own, side by side, on a clean white background with a soft shadow.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_062_photo",
   "caption": "Pause. The rain stopped.",
-  "alt": "Two closed umbrellas leaning side by side against a wall, one soft blue and one warm yellow, a few raindrops on the floor under them."
+  "alt": "Two closed umbrellas leaning side by side against a wall, one soft blue and one warm yellow, a few raindrops on the floor under them.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_063_photo",
   "caption": "Pause. Drink some water.",
-  "alt": "Two tall glasses of water side by side on a windowsill, morning light shining through them."
+  "alt": "Two tall glasses of water side by side on a windowsill, morning light shining through them.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "laugh",
@@ -20000,1302 +20015,1488 @@
   "type": "image",
   "image": "then_011_photo",
   "caption": "Same couch. Very different TV.",
-  "alt": "An old wooden TV with antennas next to a thin flat-screen TV. Split down the middle: then and now."
+  "alt": "An old wooden TV with antennas next to a thin flat-screen TV. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_012_photo",
   "caption": "From brick to slab.",
-  "alt": "A huge old cell phone next to a thin smartphone. Split down the middle: then and now."
+  "alt": "A huge old cell phone next to a thin smartphone. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_013_photo",
   "caption": "Same songs. Smaller box.",
-  "alt": "A big boombox next to a tiny wireless speaker. Split down the middle: then and now."
+  "alt": "A big boombox next to a tiny wireless speaker. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_014_photo",
   "caption": "The whole desk vs. your lap.",
-  "alt": "An old beige computer next to a thin laptop. Split down the middle: then and now."
+  "alt": "An old beige computer next to a thin laptop. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_015_photo",
   "caption": "24 shots vs. 24,000.",
-  "alt": "A film camera next to a phone's camera. Split down the middle: then and now."
+  "alt": "A film camera next to a phone's camera. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_016_photo",
   "caption": "Refold it wrong, every time.",
-  "alt": "A paper road map next to a phone showing a map. Split down the middle: then and now."
+  "alt": "A paper road map next to a phone showing a map. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_017_photo",
   "caption": "The cord was half the fun.",
-  "alt": "Big corded headphones next to tiny wireless earbuds. Split down the middle: then and now."
+  "alt": "Big corded headphones next to tiny wireless earbuds. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_018_photo",
   "caption": "Blow on the cartridge. Try again.",
-  "alt": "An old handheld game console next to a modern one. Split down the middle: then and now."
+  "alt": "An old handheld game console next to a modern one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_019_photo",
   "caption": "Rrrring vs. a gentle chime.",
-  "alt": "An old bell alarm clock next to a phone on a nightstand. Split down the middle: then and now."
+  "alt": "An old bell alarm clock next to a phone on a nightstand. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_020_photo",
   "caption": "1.44 MB vs. more than you'll ever need.",
-  "alt": "A stack of floppy disks next to a tiny memory card. Split down the middle: then and now."
+  "alt": "A stack of floppy disks next to a tiny memory card. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_021_photo",
   "caption": "Ka-chunk vs. tap.",
-  "alt": "A crank adding machine next to a thin calculator. Split down the middle: then and now."
+  "alt": "A crank adding machine next to a thin calculator. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_022_photo",
   "caption": "Write. Wait. Wait some more.",
-  "alt": "A sealed paper letter next to a phone with chat bubbles. Split down the middle: then and now."
+  "alt": "A sealed paper letter next to a phone with chat bubbles. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_023_photo",
   "caption": "Late fees vs. 'Are you still watching?'",
-  "alt": "A rental video tape next to a small streaming remote. Split down the middle: then and now."
+  "alt": "A rental video tape next to a small streaming remote. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_024_photo",
   "caption": "Turn the key vs. push a button.",
-  "alt": "An old metal car key next to a modern key fob. Split down the middle: then and now."
+  "alt": "An old metal car key next to a modern key fob. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_025_photo",
   "caption": "A shelf of albums vs. one phone.",
-  "alt": "A stack of photo albums next to a phone full of photos. Split down the middle: then and now."
+  "alt": "A stack of photo albums next to a phone full of photos. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_026_photo",
   "caption": "Perk vs. press.",
-  "alt": "A stovetop percolator next to a modern coffee machine. Split down the middle: then and now."
+  "alt": "A stovetop percolator next to a modern coffee machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_027_photo",
   "caption": "Heavier than your arm vs. lighter than your phone.",
-  "alt": "A cast-iron iron next to a modern steam iron. Split down the middle: then and now."
+  "alt": "A cast-iron iron next to a modern steam iron. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_028_photo",
   "caption": "Light a match vs. ask for light.",
-  "alt": "An oil lamp next to a glowing smart bulb. Split down the middle: then and now."
+  "alt": "An oil lamp next to a glowing smart bulb. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_029_photo",
   "caption": "Pocket time vs. wrist time.",
-  "alt": "A pocket watch next to a smartwatch. Split down the middle: then and now."
+  "alt": "A pocket watch next to a smartwatch. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_030_photo",
   "caption": "Twenty-six books vs. one tablet.",
-  "alt": "A row of encyclopedias next to a tablet. Split down the middle: then and now."
+  "alt": "A row of encyclopedias next to a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_031_photo",
   "caption": "Shake it vs. tap it.",
-  "alt": "A piggy bank next to a phone paying with a tap. Split down the middle: then and now."
+  "alt": "A piggy bank next to a phone paying with a tap. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_032_photo",
   "caption": "Same feet. Lighter shoes.",
-  "alt": "Old high-top sneakers next to modern running shoes. Split down the middle: then and now."
+  "alt": "Old high-top sneakers next to modern running shoes. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_033_photo",
   "caption": "Wait, where did the blades go?",
-  "alt": "An old metal fan next to a bladeless fan. Split down the middle: then and now."
+  "alt": "An old metal fan next to a bladeless fan. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_034_photo",
   "caption": "The whole album cover vs. a thumbnail.",
-  "alt": "A vinyl record next to a tiny music player. Split down the middle: then and now."
+  "alt": "A vinyl record next to a tiny music player. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_035_photo",
   "caption": "Tear off the edges. Carefully.",
-  "alt": "An old dot-matrix printer next to a modern printer. Split down the middle: then and now."
+  "alt": "An old dot-matrix printer next to a modern printer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_036_photo",
   "caption": "Twist it vs. it learns you.",
-  "alt": "A round dial thermostat next to a smart thermostat. Split down the middle: then and now."
+  "alt": "A round dial thermostat next to a smart thermostat. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_037_photo",
   "caption": "Clean the ball. Seriously.",
-  "alt": "An old ball mouse next to a wireless mouse. Split down the middle: then and now."
+  "alt": "An old ball mouse next to a wireless mouse. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_038_photo",
   "caption": "Spin it. Same idea, new century.",
-  "alt": "A wooden spinning top next to a fidget spinner. Split down the middle: then and now."
+  "alt": "A wooden spinning top next to a fidget spinner. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_039_photo",
   "caption": "Forty buttons vs. five.",
-  "alt": "A remote with many buttons next to a slim remote. Split down the middle: then and now."
+  "alt": "A remote with many buttons next to a slim remote. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_040_photo",
   "caption": "Wait for the whistle vs. wait for the click.",
-  "alt": "A stovetop kettle next to a glass electric kettle. Split down the middle: then and now."
+  "alt": "A stovetop kettle next to a glass electric kettle. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_041_photo",
   "caption": "The cord reached every room. Almost.",
-  "alt": "A kitchen wall phone with a long cord next to a tiny earbud. Split down the middle: then and now."
+  "alt": "A kitchen wall phone with a long cord next to a tiny earbud. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_042_photo",
   "caption": "Clap the erasers vs. tap to clear.",
-  "alt": "A chalkboard next to a digital whiteboard. Split down the middle: then and now."
+  "alt": "A chalkboard next to a digital whiteboard. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_043_photo",
   "caption": "Crank, crank, crank. Snap.",
-  "alt": "A wall crank pencil sharpener next to an electric one. Split down the middle: then and now."
+  "alt": "A wall crank pencil sharpener next to an electric one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_044_photo",
   "caption": "Card catalog vs. a search bar.",
-  "alt": "Library card-catalog drawers next to a laptop search bar. Split down the middle: then and now."
+  "alt": "Library card-catalog drawers next to a laptop search bar. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_045_photo",
   "caption": "Crank it vs. press it.",
-  "alt": "A car window crank next to a window button. Split down the middle: then and now."
+  "alt": "A car window crank next to a window button. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_046_photo",
   "caption": "Car tapes vs. a screen the size of a TV.",
-  "alt": "A cassette car stereo next to a touchscreen dashboard. Split down the middle: then and now."
+  "alt": "A cassette car stereo next to a touchscreen dashboard. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_047_photo",
   "caption": "Same road. Smaller wheel.",
-  "alt": "A big old steering wheel next to a modern one. Split down the middle: then and now."
+  "alt": "A big old steering wheel next to a modern one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_048_photo",
   "caption": "Arm workout vs. a button.",
-  "alt": "A hand egg beater next to a stand mixer. Split down the middle: then and now."
+  "alt": "A hand egg beater next to a stand mixer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_049_photo",
   "caption": "Crack the tray. Ice everywhere.",
-  "alt": "A metal ice tray next to a fridge ice dispenser. Split down the middle: then and now."
+  "alt": "A metal ice tray next to a fridge ice dispenser. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_050_photo",
   "caption": "Twist, twist, twist vs. whirr.",
-  "alt": "A manual can opener next to an electric one. Split down the middle: then and now."
+  "alt": "A manual can opener next to an electric one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_051_photo",
   "caption": "Dial it vs. tap it.",
-  "alt": "An old dial microwave next to a modern one. Split down the middle: then and now."
+  "alt": "An old dial microwave next to a modern one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_052_photo",
   "caption": "Pop vs. beep.",
-  "alt": "A chrome toaster next to a toaster oven. Split down the middle: then and now."
+  "alt": "A chrome toaster next to a toaster oven. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_053_photo",
   "caption": "Scrub vs. spin.",
-  "alt": "A washboard and tub next to a washing machine. Split down the middle: then and now."
+  "alt": "A washboard and tub next to a washing machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_054_photo",
   "caption": "Push it vs. it pushes itself.",
-  "alt": "An old upright vacuum next to a robot vacuum. Split down the middle: then and now."
+  "alt": "An old upright vacuum next to a robot vacuum. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_055_photo",
   "caption": "Push vs. nap.",
-  "alt": "A push reel mower next to a robot mower. Split down the middle: then and now."
+  "alt": "A push reel mower next to a robot mower. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_056_photo",
   "caption": "Turn the page vs. tap the page.",
-  "alt": "Paper sheet music next to a tablet on a music stand. Split down the middle: then and now."
+  "alt": "Paper sheet music next to a tablet on a music stand. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_057_photo",
   "caption": "Find the station vs. ask for it.",
-  "alt": "A transistor radio next to a tiny smart speaker. Split down the middle: then and now."
+  "alt": "A transistor radio next to a tiny smart speaker. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_058_photo",
   "caption": "Quarters vs. a headset.",
-  "alt": "An arcade cabinet next to a VR headset. Split down the middle: then and now."
+  "alt": "An arcade cabinet next to a VR headset. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_059_photo",
   "caption": "Click. Whirr. Next slide.",
-  "alt": "A slide projector next to a tablet slideshow. Split down the middle: then and now."
+  "alt": "A slide projector next to a tablet slideshow. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_060_photo",
   "caption": "Shoulder cam vs. thumb cam.",
-  "alt": "A big camcorder next to a tiny action camera. Split down the middle: then and now."
+  "alt": "A big camcorder next to a tiny action camera. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_061_photo",
   "caption": "Circle it in the catalog vs. it's here tomorrow.",
-  "alt": "A thick catalog next to a delivery box at a door. Split down the middle: then and now."
+  "alt": "A thick catalog next to a delivery box at a door. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_062_photo",
   "caption": "Paper ticket vs. QR code.",
-  "alt": "A paper plane ticket next to a phone boarding pass. Split down the middle: then and now."
+  "alt": "A paper plane ticket next to a phone boarding pass. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_063_photo",
   "caption": "Find a payphone to call back.",
-  "alt": "A pager next to a smartwatch. Split down the middle: then and now."
+  "alt": "A pager next to a smartwatch. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_064_photo",
   "caption": "Spin for a friend.",
-  "alt": "A spinning contact card file next to a phone. Split down the middle: then and now."
+  "alt": "A spinning contact card file next to a phone. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_065_photo",
   "caption": "Streamers vs. a battery.",
-  "alt": "A banana-seat bike with streamers next to an e-bike. Split down the middle: then and now."
+  "alt": "A banana-seat bike with streamers next to an e-bike. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_066_photo",
   "caption": "Skate there vs. scoot there.",
-  "alt": "Roller skates next to an electric scooter. Split down the middle: then and now."
+  "alt": "Roller skates next to an electric scooter. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_067_photo",
   "caption": "Wind it up vs. charge it up.",
-  "alt": "A tin wind-up robot next to a modern robot toy. Split down the middle: then and now."
+  "alt": "A tin wind-up robot next to a modern robot toy. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_068_photo",
   "caption": "Slide to erase vs. undo.",
-  "alt": "A magnetic drawing board next to a drawing tablet. Split down the middle: then and now."
+  "alt": "A magnetic drawing board next to a drawing tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_069_photo",
   "caption": "Twist the egg vs. set a timer.",
-  "alt": "An egg timer next to a phone timer. Split down the middle: then and now."
+  "alt": "An egg timer next to a phone timer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_070_photo",
   "caption": "Ding-dong vs. 'Someone's at your door.'",
-  "alt": "An old pull doorbell next to a video doorbell. Split down the middle: then and now."
+  "alt": "An old pull doorbell next to a video doorbell. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_071_photo",
   "caption": "Dip. Write. Blot. Repeat.",
-  "alt": "A fountain pen and inkwell next to a stylus on a tablet. Split down the middle: then and now."
+  "alt": "A fountain pen and inkwell next to a stylus on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_072_photo",
   "caption": "Flag up vs. ping.",
-  "alt": "An old mailbox with its flag up next to a laptop with a mail icon. Split down the middle: then and now."
+  "alt": "An old mailbox with its flag up next to a laptop with a mail icon. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_073_photo",
   "caption": "Circle it vs. it reminds you.",
-  "alt": "A paper wall calendar next to a phone calendar. Split down the middle: then and now."
+  "alt": "A paper wall calendar next to a phone calendar. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_074_photo",
   "caption": "Rattle the batteries vs. swipe down.",
-  "alt": "A big metal flashlight next to a phone flashlight. Split down the middle: then and now."
+  "alt": "A big metal flashlight next to a phone flashlight. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_075_photo",
   "caption": "Shake it. (You weren't supposed to.)",
-  "alt": "An instant camera next to a phone showing a photo. Split down the middle: then and now."
+  "alt": "An instant camera next to a phone showing a photo. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_076_photo",
   "caption": "Ink on your fingers vs. scroll.",
-  "alt": "A folded newspaper next to a tablet with news. Split down the middle: then and now."
+  "alt": "A folded newspaper next to a tablet with news. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_077_photo",
   "caption": "Unroll it vs. spin it.",
-  "alt": "A paper blueprint next to a 3D house model on a laptop. Split down the middle: then and now."
+  "alt": "A paper blueprint next to a 3D house model on a laptop. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_078_photo",
   "caption": "Same hill. Faster way down.",
-  "alt": "A wooden sled next to a snowboard. Split down the middle: then and now."
+  "alt": "A wooden sled next to a snowboard. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_079_photo",
   "caption": "Same baby. Better wheels.",
-  "alt": "An old baby pram next to a modern stroller. Split down the middle: then and now."
+  "alt": "An old baby pram next to a modern stroller. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_080_photo",
   "caption": "Flap, flap vs. whirr.",
-  "alt": "A paper hand fan next to a mini electric fan. Split down the middle: then and now."
+  "alt": "A paper hand fan next to a mini electric fan. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_081_photo",
   "caption": "Fill it vs. plug it in.",
-  "alt": "A hot water bottle next to a heated blanket. Split down the middle: then and now."
+  "alt": "A hot water bottle next to a heated blanket. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_082_photo",
   "caption": "Delivered at dawn vs. grabbed at the store.",
-  "alt": "Glass milk bottles on a doorstep next to a milk carton in a fridge. Split down the middle: then and now."
+  "alt": "Glass milk bottles on a doorstep next to a milk carton in a fridge. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_083_photo",
   "caption": "Buy the ice vs. make the ice.",
-  "alt": "A wooden icebox next to a modern fridge. Split down the middle: then and now."
+  "alt": "A wooden icebox next to a modern fridge. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_084_photo",
   "caption": "Chop wood vs. touch the glass.",
-  "alt": "An old wood stove next to an induction cooktop. Split down the middle: then and now."
+  "alt": "An old wood stove next to an induction cooktop. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_085_photo",
   "caption": "Squint at the needle vs. it tells your phone.",
-  "alt": "An old dial scale next to a glass smart scale. Split down the middle: then and now."
+  "alt": "An old dial scale next to a glass smart scale. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_086_photo",
   "caption": "Under the tongue. Wait. Wait.",
-  "alt": "A glass thermometer next to a digital one. Split down the middle: then and now."
+  "alt": "A glass thermometer next to a digital one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_087_photo",
   "caption": "Crank vs. trigger.",
-  "alt": "A hand-crank drill next to a cordless drill. Split down the middle: then and now."
+  "alt": "A hand-crank drill next to a cordless drill. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_088_photo",
   "caption": "'Hold this end' vs. point and beep.",
-  "alt": "A folding wooden ruler next to a laser measure. Split down the middle: then and now."
+  "alt": "A folding wooden ruler next to a laser measure. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_089_photo",
   "caption": "Find north vs. find everything.",
-  "alt": "A brass compass next to a phone with a map location dot. Split down the middle: then and now."
+  "alt": "A brass compass next to a phone with a map location dot. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_090_photo",
   "caption": "Same stars. Smaller tube.",
-  "alt": "A brass telescope next to a modern telescope. Split down the middle: then and now."
+  "alt": "A brass telescope next to a modern telescope. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_091_photo",
   "caption": "Pedal power vs. plug power.",
-  "alt": "A treadle sewing machine next to a modern one. Split down the middle: then and now."
+  "alt": "A treadle sewing machine next to a modern one. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_092_photo",
   "caption": "Ka-ching vs. tap.",
-  "alt": "An old cash register next to a card reader tablet. Split down the middle: then and now."
+  "alt": "An old cash register next to a card reader tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_093_photo",
   "caption": "Carry it vs. add to cart.",
-  "alt": "A wicker shopping basket next to a phone shopping cart. Split down the middle: then and now."
+  "alt": "A wicker shopping basket next to a phone shopping cart. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_094_photo",
   "caption": "Sit under it vs. hold it.",
-  "alt": "An old hooded salon dryer next to a handheld dryer. Split down the middle: then and now."
+  "alt": "An old hooded salon dryer next to a handheld dryer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_095_photo",
   "caption": "Steady hands vs. buzz.",
-  "alt": "A straight razor and brush next to an electric shaver. Split down the middle: then and now."
+  "alt": "A straight razor and brush next to an electric shaver. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_096_photo",
   "caption": "Blow on it to dry vs. backspace.",
-  "alt": "Correction fluid next to a glowing backspace key. Split down the middle: then and now."
+  "alt": "Correction fluid next to a glowing backspace key. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_097_photo",
   "caption": "Grandma's card vs. a video.",
-  "alt": "A recipe card box next to a tablet in a kitchen. Split down the middle: then and now."
+  "alt": "A recipe card box next to a tablet in a kitchen. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_098_photo",
   "caption": "Pen confidence vs. undo.",
-  "alt": "A paper crossword with a pencil next to a puzzle on a tablet. Split down the middle: then and now."
+  "alt": "A paper crossword with a pencil next to a puzzle on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_099_photo",
   "caption": "Run to fly it vs. it flies itself.",
-  "alt": "A paper kite next to a drone in the sky. Split down the middle: then and now."
+  "alt": "A paper kite next to a drone in the sky. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_100_photo",
   "caption": "Rock vs. roll.",
-  "alt": "A wooden rocking horse next to a balance bike. Split down the middle: then and now."
+  "alt": "A wooden rocking horse next to a balance bike. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_101_photo",
   "caption": "Pull the string tight. Say 'over.'",
-  "alt": "Tin can phones next to walkie-talkies. Split down the middle: then and now."
+  "alt": "Tin can phones next to walkie-talkies. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_102_photo",
   "caption": "Hope it gets there vs. delivered.",
-  "alt": "A message in a bottle next to a phone with a message bubble. Split down the middle: then and now."
+  "alt": "A message in a bottle next to a phone with a message bubble. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_103_photo",
   "caption": "Sun-dried vs. tumble-dried.",
-  "alt": "Clothes on a clothesline next to a clothes dryer. Split down the middle: then and now."
+  "alt": "Clothes on a clothesline next to a clothes dryer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_104_photo",
   "caption": "Sweep vs. zoom.",
-  "alt": "A broom and dustpan next to a stick vacuum. Split down the middle: then and now."
+  "alt": "A broom and dustpan next to a stick vacuum. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_105_photo",
   "caption": "Pump, pump, pump vs. wave.",
-  "alt": "A hand water pump next to a sensor faucet. Split down the middle: then and now."
+  "alt": "A hand water pump next to a sensor faucet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_106_photo",
   "caption": "Seal it vs. sign it.",
-  "alt": "A wax seal on a letter next to a signature on a tablet. Split down the middle: then and now."
+  "alt": "A wax seal on a letter next to a signature on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_107_photo",
   "caption": "Where's the key? vs. you are the key.",
-  "alt": "A padlock and key next to a smart lock. Split down the middle: then and now."
+  "alt": "A padlock and key next to a smart lock. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_108_photo",
   "caption": "Twist vs. tap.",
-  "alt": "An old twist light switch next to a smart switch. Split down the middle: then and now."
+  "alt": "An old twist light switch next to a smart switch. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_109_photo",
   "caption": "Four poses in a booth vs. a hundred at arm's length.",
-  "alt": "An old photo booth next to a phone on a selfie stick. Split down the middle: then and now."
+  "alt": "An old photo booth next to a phone on a selfie stick. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_110_photo",
   "caption": "Scrub vs. buzz.",
-  "alt": "An old toothbrush next to an electric toothbrush. Split down the middle: then and now."
+  "alt": "An old toothbrush next to an electric toothbrush. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_111_photo",
   "caption": "Clank vs. click.",
-  "alt": "A metal lunchbox next to a bento box. Split down the middle: then and now."
+  "alt": "A metal lunchbox next to a bento box. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_112_photo",
   "caption": "Pop the cap vs. crack the tab.",
-  "alt": "A glass soda bottle next to a soda can. Split down the middle: then and now."
+  "alt": "A glass soda bottle next to a soda can. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_113_photo",
   "caption": "Crank for an hour vs. press go.",
-  "alt": "A hand-crank ice cream churn next to an ice cream machine. Split down the middle: then and now."
+  "alt": "A hand-crank ice cream churn next to an ice cream machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_114_photo",
   "caption": "Shake the pan vs. listen for the pops.",
-  "alt": "Stovetop popcorn next to microwave popcorn. Split down the middle: then and now."
+  "alt": "Stovetop popcorn next to microwave popcorn. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_115_photo",
   "caption": "Churn it vs. grab it.",
-  "alt": "A wooden butter churn next to a stick of butter. Split down the middle: then and now."
+  "alt": "A wooden butter churn next to a stick of butter. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_116_photo",
   "caption": "Grind by hand vs. whirr.",
-  "alt": "A hand coffee grinder next to an electric grinder. Split down the middle: then and now."
+  "alt": "A hand coffee grinder next to an electric grinder. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_117_photo",
   "caption": "Flip it over the flame vs. wait for the light.",
-  "alt": "A stovetop waffle iron next to an electric waffle maker. Split down the middle: then and now."
+  "alt": "A stovetop waffle iron next to an electric waffle maker. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_118_photo",
   "caption": "Sit up straight vs. stand up.",
-  "alt": "An old school desk next to a standing desk. Split down the middle: then and now."
+  "alt": "An old school desk next to a standing desk. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_119_photo",
   "caption": "Slide the beads vs. tap the screen.",
-  "alt": "An abacus next to a phone calculator. Split down the middle: then and now."
+  "alt": "An abacus next to a phone calculator. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_120_photo",
   "caption": "Spin the world vs. fly over it.",
-  "alt": "A vintage globe next to a 3D Earth on a tablet. Split down the middle: then and now."
+  "alt": "A vintage globe next to a 3D Earth on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_121_photo",
   "caption": "Lick a finger vs. check the app.",
-  "alt": "A barometer next to a phone with a weather icon. Split down the middle: then and now."
+  "alt": "A barometer next to a phone with a weather icon. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_122_photo",
   "caption": "Dot-dot-dash vs. tap-tap-send.",
-  "alt": "A telegraph key next to a phone keyboard. Split down the middle: then and now."
+  "alt": "A telegraph key next to a phone keyboard. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_123_photo",
   "caption": "The reel vs. the stream.",
-  "alt": "A film reel next to a tablet playing a movie. Split down the middle: then and now."
+  "alt": "A film reel next to a tablet playing a movie. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_124_photo",
   "caption": "Wait in the dark vs. slide a bar.",
-  "alt": "A red-lit darkroom next to photo editing on a laptop. Split down the middle: then and now."
+  "alt": "A red-lit darkroom next to photo editing on a laptop. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_125_photo",
   "caption": "Same snow. Better skis.",
-  "alt": "Old wooden skis next to modern skis. Split down the middle: then and now."
+  "alt": "Old wooden skis next to modern skis. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_126_photo",
   "caption": "Heavy helmet vs. light mask.",
-  "alt": "A brass diving helmet next to a snorkel mask. Split down the middle: then and now."
+  "alt": "A brass diving helmet next to a snorkel mask. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_127_photo",
   "caption": "Same swing. Lighter racket.",
-  "alt": "A wooden tennis racket next to a modern racket. Split down the middle: then and now."
+  "alt": "A wooden tennis racket next to a modern racket. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_128_photo",
   "caption": "Same game. Shinier ball.",
-  "alt": "An old leather football next to a modern football. Split down the middle: then and now."
+  "alt": "An old leather football next to a modern football. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_129_photo",
   "caption": "Fill it up vs. plug it in.",
-  "alt": "An old gas pump next to an electric car charger. Split down the middle: then and now."
+  "alt": "An old gas pump next to an electric car charger. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_130_photo",
   "caption": "The lamplighter's night off.",
-  "alt": "A gas streetlamp next to an LED streetlight. Split down the middle: then and now."
+  "alt": "A gas streetlamp next to an LED streetlight. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_131_photo",
   "caption": "Strike a match vs. flick a switch.",
-  "alt": "A candle and matches next to a flameless LED candle. Split down the middle: then and now."
+  "alt": "A candle and matches next to a flameless LED candle. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_132_photo",
   "caption": "Lock and key vs. a face that unlocks it.",
-  "alt": "A locked diary next to a journal on a tablet. Split down the middle: then and now."
+  "alt": "A locked diary next to a journal on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_133_photo",
   "caption": "Wish you were here vs. sent.",
-  "alt": "A postcard next to a phone with a sent photo. Split down the middle: then and now."
+  "alt": "A postcard next to a phone with a sent photo. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_134_photo",
   "caption": "Due back the 14th vs. due back never.",
-  "alt": "A library book with a due-date card next to an e-reader. Split down the middle: then and now."
+  "alt": "A library book with a due-date card next to an e-reader. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_135_photo",
   "caption": "Roll the dice vs. tap to roll.",
-  "alt": "A board game with dice next to a game on a tablet. Split down the middle: then and now."
+  "alt": "A board game with dice next to a game on a tablet. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_136_photo",
   "caption": "Connecting you now vs. always connected.",
-  "alt": "A telephone switchboard next to a home router. Split down the middle: then and now."
+  "alt": "A telephone switchboard next to a home router. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_137_photo",
   "caption": "Draw from the well vs. pour from the fridge.",
-  "alt": "A well bucket next to a water filter pitcher. Split down the middle: then and now."
+  "alt": "A well bucket next to a water filter pitcher. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_138_photo",
   "caption": "Heat the kettle first vs. turn the dial.",
-  "alt": "A clawfoot tub with a kettle next to a rain shower. Split down the middle: then and now."
+  "alt": "A clawfoot tub with a kettle next to a rain shower. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_139_photo",
   "caption": "Chop wood vs. press on.",
-  "alt": "A wood fireplace next to an electric fireplace. Split down the middle: then and now."
+  "alt": "A wood fireplace next to an electric fireplace. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_140_photo",
   "caption": "Wait for the sun vs. glance at the wall.",
-  "alt": "A sundial next to a modern wall clock. Split down the middle: then and now."
+  "alt": "A sundial next to a modern wall clock. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_141_photo",
   "caption": "Paper rolls vs. a power button.",
-  "alt": "A player piano with a paper roll next to a digital piano. Split down the middle: then and now."
+  "alt": "A player piano with a paper roll next to a digital piano. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_142_photo",
   "caption": "Tick-tock vs. tap tempo.",
-  "alt": "A wooden metronome next to a metronome app on a phone. Split down the middle: then and now."
+  "alt": "A wooden metronome next to a metronome app on a phone. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_143_photo",
   "caption": "Splice the tape vs. click undo.",
-  "alt": "A reel-to-reel recorder next to a laptop recording setup. Split down the middle: then and now."
+  "alt": "A reel-to-reel recorder next to a laptop recording setup. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_144_photo",
   "caption": "Same voice. Smaller mic.",
-  "alt": "A vintage microphone next to a modern podcast mic. Split down the middle: then and now."
+  "alt": "A vintage microphone next to a modern podcast mic. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_145_photo",
   "caption": "Strike and listen vs. watch the light.",
-  "alt": "A tuning fork next to a clip-on tuner. Split down the middle: then and now."
+  "alt": "A tuning fork next to a clip-on tuner. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_146_photo",
   "caption": "A coin for one song vs. every song.",
-  "alt": "A jukebox next to a tablet full of albums. Split down the middle: then and now."
+  "alt": "A jukebox next to a tablet full of albums. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_147_photo",
   "caption": "Wind it up vs. drop the needle.",
-  "alt": "A gramophone next to a modern turntable. Split down the middle: then and now."
+  "alt": "A gramophone next to a modern turntable. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_148_photo",
   "caption": "Pop! vs. glow.",
-  "alt": "A flash-bulb camera next to a ring light. Split down the middle: then and now."
+  "alt": "A flash-bulb camera next to a ring light. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_149_photo",
   "caption": "Count the jumps vs. it counts for you.",
-  "alt": "A jump rope next to a fitness band. Split down the middle: then and now."
+  "alt": "A jump rope next to a fitness band. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_150_photo",
   "caption": "Stack vs. snap.",
-  "alt": "Wooden blocks next to building bricks. Split down the middle: then and now."
+  "alt": "Wooden blocks next to building bricks. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_151_photo",
   "caption": "Same hug.",
-  "alt": "An old patched teddy bear next to a new plush bear. Split down the middle: then and now."
+  "alt": "An old patched teddy bear next to a new plush bear. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_152_photo",
   "caption": "Wind it vs. watch it go.",
-  "alt": "A tin toy train next to an electric toy train. Split down the middle: then and now."
+  "alt": "A tin toy train next to an electric toy train. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_153_photo",
   "caption": "Fill it, carry it vs. it waters itself.",
-  "alt": "A watering can next to drip irrigation. Split down the middle: then and now."
+  "alt": "A watering can next to drip irrigation. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_154_photo",
   "caption": "Wait for spring vs. grow on the counter.",
-  "alt": "Seed packets and soil next to an indoor garden. Split down the middle: then and now."
+  "alt": "Seed packets and soil next to an indoor garden. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_155_photo",
   "caption": "Muscle vs. motor.",
-  "alt": "A mortar and pestle next to a spice grinder. Split down the middle: then and now."
+  "alt": "A mortar and pestle next to a spice grinder. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_156_photo",
   "caption": "Knead all morning vs. press start.",
-  "alt": "Bread in a brick oven next to a bread machine. Split down the middle: then and now."
+  "alt": "Bread in a brick oven next to a bread machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_157_photo",
   "caption": "Steep and strain vs. drop and sip.",
-  "alt": "A teapot with a strainer next to a tea pod machine. Split down the middle: then and now."
+  "alt": "A teapot with a strainer next to a tea pod machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_158_photo",
   "caption": "Boil the jars vs. seal the bag.",
-  "alt": "Canning jars next to a vacuum sealer. Split down the middle: then and now."
+  "alt": "Canning jars next to a vacuum sealer. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_159_photo",
   "caption": "Balance it vs. read it.",
-  "alt": "A balance scale next to a digital kitchen scale. Split down the middle: then and now."
+  "alt": "A balance scale next to a digital kitchen scale. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_160_photo",
   "caption": "Open the shutters vs. 'Good morning.'",
-  "alt": "Wooden shutters next to smart blinds. Split down the middle: then and now."
+  "alt": "Wooden shutters next to smart blinds. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_161_photo",
   "caption": "Turn the key vs. tap the card.",
-  "alt": "A skeleton key in a lock next to a key card reader. Split down the middle: then and now."
+  "alt": "A skeleton key in a lock next to a key card reader. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_162_photo",
   "caption": "Pour the pitcher vs. lift the lever.",
-  "alt": "A washbasin and pitcher next to a modern sink. Split down the middle: then and now."
+  "alt": "A washbasin and pitcher next to a modern sink. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_163_photo",
   "caption": "One horsepower vs. three hundred.",
-  "alt": "A horse carriage next to an electric car. Split down the middle: then and now."
+  "alt": "A horse carriage next to an electric car. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_164_photo",
   "caption": "Wait for wind vs. glide.",
-  "alt": "A sailboat next to an electric boat. Split down the middle: then and now."
+  "alt": "A sailboat next to an electric boat. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_165_photo",
   "caption": "Drift vs. fly.",
-  "alt": "A hot air balloon next to a passenger plane. Split down the middle: then and now."
+  "alt": "A hot air balloon next to a passenger plane. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_166_photo",
   "caption": "Chug-chug vs. whoosh.",
-  "alt": "A steam train next to a high-speed train. Split down the middle: then and now."
+  "alt": "A steam train next to a high-speed train. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_167_photo",
   "caption": "Hold on tight vs. hold on lightly.",
-  "alt": "A penny-farthing next to a road bike. Split down the middle: then and now."
+  "alt": "A penny-farthing next to a road bike. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_168_photo",
   "caption": "Same lake.",
-  "alt": "A wooden rowboat next to a kayak. Split down the middle: then and now."
+  "alt": "A wooden rowboat next to a kayak. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_169_photo",
   "caption": "An hour to pitch vs. a minute.",
-  "alt": "A canvas tent next to a pop-up tent. Split down the middle: then and now."
+  "alt": "A canvas tent next to a pop-up tent. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_170_photo",
   "caption": "Same snow. Lighter steps.",
-  "alt": "Wooden snowshoes next to modern snowshoes. Split down the middle: then and now."
+  "alt": "Wooden snowshoes next to modern snowshoes. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_171_photo",
   "caption": "Same quiet morning.",
-  "alt": "A bamboo fishing rod next to a carbon rod. Split down the middle: then and now."
+  "alt": "A bamboo fishing rod next to a carbon rod. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_172_photo",
   "caption": "Shade vs. SPF.",
-  "alt": "A parasol and sun hat next to a sunscreen bottle. Split down the middle: then and now."
+  "alt": "A parasol and sun hat next to a sunscreen bottle. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_173_photo",
   "caption": "Same view.",
-  "alt": "A canvas deck chair next to a modern beach chair. Split down the middle: then and now."
+  "alt": "A canvas deck chair next to a modern beach chair. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_174_photo",
   "caption": "Wicker vs. ice packs.",
-  "alt": "A wicker picnic basket next to a cooler bag. Split down the middle: then and now."
+  "alt": "A wicker picnic basket next to a cooler bag. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_175_photo",
   "caption": "Pull the chain vs. touch to dim.",
-  "alt": "A green banker's lamp next to an LED desk lamp. Split down the middle: then and now."
+  "alt": "A green banker's lamp next to an LED desk lamp. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_176_photo",
   "caption": "Third drawer down vs. search.",
-  "alt": "A filing cabinet next to a laptop with folders. Split down the middle: then and now."
+  "alt": "A filing cabinet next to a laptop with folders. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_177_photo",
   "caption": "While you were out vs. voicemail.",
-  "alt": "A paper message pad next to a voicemail on a phone. Split down the middle: then and now."
+  "alt": "A paper message pad next to a voicemail on a phone. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_178_photo",
   "caption": "Ring it by hand vs. it rings itself.",
-  "alt": "A school hand bell next to a wall speaker. Split down the middle: then and now."
+  "alt": "A school hand bell next to a wall speaker. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_179_photo",
   "caption": "Same eyes. Lighter frames.",
-  "alt": "Round wire glasses next to modern glasses. Split down the middle: then and now."
+  "alt": "Round wire glasses next to modern glasses. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_180_photo",
   "caption": "Pardon? vs. perfectly clear.",
-  "alt": "An ear trumpet next to a tiny hearing aid. Split down the middle: then and now."
+  "alt": "An ear trumpet next to a tiny hearing aid. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_181_photo",
   "caption": "Sleep in rollers vs. curl in minutes.",
-  "alt": "Hair rollers next to a curling wand. Split down the middle: then and now."
+  "alt": "Hair rollers next to a curling wand. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_182_photo",
   "caption": "Squeeze the bulb vs. a fine mist.",
-  "alt": "A perfume atomizer next to a modern spray bottle. Split down the middle: then and now."
+  "alt": "A perfume atomizer next to a modern spray bottle. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_183_photo",
   "caption": "Rock vs. relax.",
-  "alt": "A rocking chair next to a massage chair. Split down the middle: then and now."
+  "alt": "A rocking chair next to a massage chair. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_184_photo",
   "caption": "Same nap.",
-  "alt": "A rope hammock next to a hanging egg chair. Split down the middle: then and now."
+  "alt": "A rope hammock next to a hanging egg chair. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_185_photo",
   "caption": "Watch from the window vs. watch from anywhere.",
-  "alt": "A wooden bird feeder next to a camera bird feeder. Split down the middle: then and now."
+  "alt": "A wooden bird feeder next to a camera bird feeder. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_186_photo",
   "caption": "One goldfish vs. a little reef.",
-  "alt": "A goldfish bowl next to a planted aquarium. Split down the middle: then and now."
+  "alt": "A goldfish bowl next to a planted aquarium. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_187_photo",
   "caption": "Find the dipper vs. point and see.",
-  "alt": "A paper star chart next to a stargazing app. Split down the middle: then and now."
+  "alt": "A paper star chart next to a stargazing app. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_188_photo",
   "caption": "Watch the candles vs. plug in the lights.",
-  "alt": "A tree with real candles next to a tree with string lights. Split down the middle: then and now."
+  "alt": "A tree with real candles next to a tree with string lights. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_189_photo",
   "caption": "Wind it up vs. play all night.",
-  "alt": "A music box next to a baby sound machine. Split down the middle: then and now."
+  "alt": "A music box next to a baby sound machine. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_190_photo",
   "caption": "Press it in a book vs. save it in an album.",
-  "alt": "Pressed flowers in a book next to flower photos on a phone. Split down the middle: then and now."
+  "alt": "Pressed flowers in a book next to flower photos on a phone. Split down the middle: then and now.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_191_photo",
   "caption": "Home when the streetlights came on.",
-  "alt": "A 1980s street at golden hour: kids on a bike and running down the sidewalk, bikes on the lawn, chalk hopscotch, the first streetlight on."
+  "alt": "A 1980s street at golden hour: kids on a bike and running down the sidewalk, bikes on the lawn, chalk hopscotch, the first streetlight on.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_192_photo",
   "caption": "Photos lived in an album. Nobody liked them. Everybody loved them.",
-  "alt": "An open photo album on a wooden table, printed photos under the plastic pages, a few loose prints beside it."
+  "alt": "An open photo album on a wooden table, printed photos under the plastic pages, a few loose prints beside it.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_193_photo",
   "caption": "Bored meant looking out the window.",
-  "alt": "A child seen from behind, resting on a windowsill, watching rain fall on a green backyard."
+  "alt": "A child seen from behind, resting on a windowsill, watching rain fall on a green backyard.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_194_photo",
   "caption": "Birthdays came from a calendar on the fridge.",
-  "alt": "A paper calendar on an old fridge held by fruit magnets, one day circled in red with a little cake."
+  "alt": "A paper calendar on an old fridge held by fruit magnets, one day circled in red with a little cake.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_195_photo",
   "caption": "You found out what your friends did by asking them.",
-  "alt": "Two old bikes leaning on a white picket fence, a basketball on the grass, the screen door open."
+  "alt": "Two old bikes leaning on a white picket fence, a basketball on the grass, the screen door open.",
+  "tag": "Then and now"
  },
  {
   "category": "look",
   "type": "image",
   "image": "then_196_photo",
   "caption": "Nobody posted it. Everybody remembers it.",
-  "alt": "A backyard campfire at dusk ringed by empty folding chairs, a plaid blanket, marshmallow sticks and fireflies."
+  "alt": "A backyard campfire at dusk ringed by empty folding chairs, a plaid blanket, marshmallow sticks and fireflies.",
+  "tag": "Then and now"
  },
  {
   "category": "art",
@@ -23862,273 +24063,312 @@
   "type": "image",
   "image": "tiny_001_photo",
   "caption": "Skating on a latte.",
-  "alt": "Tiny people ice skating on a cup of frozen milk."
+  "alt": "Tiny people ice skating on a cup of frozen milk.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_002_photo",
   "caption": "Home is where the bread is.",
-  "alt": "A tiny cabin on top of a loaf of bread, smoke from the chimney."
+  "alt": "A tiny cabin on top of a loaf of bread, smoke from the chimney.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_003_photo",
   "caption": "Fishing for noodles.",
-  "alt": "A tiny fisherman in a boat on a bowl of soup."
+  "alt": "A tiny fisherman in a boat on a bowl of soup.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_004_photo",
   "caption": "The summit is syrup.",
-  "alt": "Tiny hikers climbing a stack of pancakes."
+  "alt": "Tiny hikers climbing a stack of pancakes.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_005_photo",
   "caption": "Shade, by broccoli.",
-  "alt": "A tiny person reading under a broccoli tree."
+  "alt": "A tiny person reading under a broccoli tree.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_006_photo",
   "caption": "Big harvest.",
-  "alt": "A tiny gardener watering a single giant strawberry."
+  "alt": "A tiny gardener watering a single giant strawberry.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_007_photo",
   "caption": "Seeds for chairs.",
-  "alt": "Tiny people having a picnic on a slice of watermelon."
+  "alt": "Tiny people having a picnic on a slice of watermelon.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_008_photo",
   "caption": "Sailing off to sleep.",
-  "alt": "A tiny person sleeping in a walnut shell like a boat."
+  "alt": "A tiny person sleeping in a walnut shell like a boat.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_009_photo",
   "caption": "Lighting the tea.",
-  "alt": "A tiny lighthouse on a sugar cube in a cup of tea."
+  "alt": "A tiny lighthouse on a sugar cube in a cup of tea.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_010_photo",
   "caption": "Fresh powder.",
-  "alt": "Tiny skiers on a mound of whipped cream."
+  "alt": "Tiny skiers on a mound of whipped cream.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_011_photo",
   "caption": "Keeping it in tune.",
-  "alt": "A tiny person sweeping a piano key."
+  "alt": "A tiny person sweeping a piano key.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_012_photo",
   "caption": "Campfire stories.",
-  "alt": "Tiny campers by a candle flame like a campfire."
+  "alt": "Tiny campers by a candle flame like a campfire.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_013_photo",
   "caption": "Pool's open.",
-  "alt": "A tiny swimmer in a single raindrop on a leaf."
+  "alt": "A tiny swimmer in a single raindrop on a leaf.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_014_photo",
   "caption": "The pencil express.",
-  "alt": "A tiny train crossing a bridge made of a pencil."
+  "alt": "A tiny train crossing a bridge made of a pencil.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_015_photo",
   "caption": "Waiting it out.",
-  "alt": "Tiny people under a mushroom umbrella in the rain."
+  "alt": "Tiny people under a mushroom umbrella in the rain.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_016_photo",
   "caption": "Earl Grey, biting.",
-  "alt": "A tiny person fishing from the edge of a teacup."
+  "alt": "A tiny person fishing from the edge of a teacup.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_018_photo",
   "caption": "Somebody's job.",
-  "alt": "A tiny painter painting a leaf red in autumn."
+  "alt": "A tiny painter painting a leaf red in autumn.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_019_photo",
   "caption": "Cloud nap.",
-  "alt": "Tiny people lying on a cotton ball cloud."
+  "alt": "Tiny people lying on a cotton ball cloud.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_020_photo",
   "caption": "Lost in a good one.",
-  "alt": "A tiny reader sitting on an open book's page curl."
+  "alt": "A tiny reader sitting on an open book's page curl.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_021_photo",
   "caption": "No rush today.",
-  "alt": "A tiny person walking a snail on a leash on a leaf."
+  "alt": "A tiny person walking a snail on a leash on a leaf.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_022_photo",
   "caption": "Meeting the neighbor.",
-  "alt": "Tiny divers exploring a fishbowl with one goldfish."
+  "alt": "Tiny divers exploring a fishbowl with one goldfish.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_023_photo",
   "caption": "Crossing the sky.",
-  "alt": "A tiny boat crossing a puddle that reflects the sky."
+  "alt": "A tiny boat crossing a puddle that reflects the sky.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_024_photo",
   "caption": "Playing along.",
-  "alt": "A tiny violinist on a vinyl record."
+  "alt": "A tiny violinist on a vinyl record.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_025_photo",
   "caption": "Break time.",
-  "alt": "A tiny person resting in a hammock between two pencils."
+  "alt": "A tiny person resting in a hammock between two pencils.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_026_photo",
   "caption": "Wool, at the source.",
-  "alt": "A tiny shepherd with cotton-ball sheep on a green sweater."
+  "alt": "A tiny shepherd with cotton-ball sheep on a green sweater.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_027_photo",
   "caption": "Sugar constellations.",
-  "alt": "A tiny person stargazing on a dark blue plate with sugar sprinkles as stars."
+  "alt": "A tiny person stargazing on a dark blue plate with sugar sprinkles as stars.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_028_photo",
   "caption": "The long way home.",
-  "alt": "Tiny people walking on a ribbon like a winding road."
+  "alt": "Tiny people walking on a ribbon like a winding road.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_029_photo",
   "caption": "Night walk, sweet.",
-  "alt": "A tiny lantern-lit path across a chocolate bar."
+  "alt": "A tiny lantern-lit path across a chocolate bar.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_030_photo",
   "caption": "Something's growing.",
-  "alt": "A tiny gardener planting seeds in a coffee cup of soil."
+  "alt": "A tiny gardener planting seeds in a coffee cup of soil.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_031_photo",
   "caption": "Sitting still.",
-  "alt": "A tiny person meditating on a smooth stone."
+  "alt": "A tiny person meditating on a smooth stone.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_032_photo",
   "caption": "Weeee, quietly.",
-  "alt": "Tiny people sledding down a scoop of vanilla ice cream."
+  "alt": "Tiny people sledding down a scoop of vanilla ice cream.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_033_photo",
   "caption": "Afternoon breeze.",
-  "alt": "A tiny person flying a kite from the top of a sand dune made of brown sugar."
+  "alt": "A tiny person flying a kite from the top of a sand dune made of brown sugar.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_034_photo",
   "caption": "Laundry day.",
-  "alt": "A tiny person hanging laundry between two spoons."
+  "alt": "A tiny person hanging laundry between two spoons.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_035_photo",
   "caption": "Sweet job.",
-  "alt": "A tiny beekeeper checking a honeycomb slice."
+  "alt": "A tiny beekeeper checking a honeycomb slice.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_036_photo",
   "caption": "The forest keeper.",
-  "alt": "A tiny person watering a bonsai-sized broccoli forest."
+  "alt": "A tiny person watering a bonsai-sized broccoli forest.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_037_photo",
   "caption": "Watching the coffee set.",
-  "alt": "A tiny couple (seen from behind) sitting on the rim of a mug at sunset."
+  "alt": "A tiny couple (seen from behind) sitting on the rim of a mug at sunset.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_038_photo",
   "caption": "Small concert.",
-  "alt": "A tiny musician playing piano on a domino."
+  "alt": "A tiny musician playing piano on a domino.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_039_photo",
   "caption": "Little crossing.",
-  "alt": "A tiny person rowing across a spilled drop of tea."
+  "alt": "A tiny person rowing across a spilled drop of tea.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
   "type": "image",
   "image": "tiny_040_photo",
   "caption": "Camping in.",
-  "alt": "A tiny family's tent on a pillow at night with a reading lamp."
+  "alt": "A tiny family's tent on a pillow at night with a reading lamp.",
+  "tag": "Tiny world"
  },
  {
   "category": "look",
@@ -25605,280 +25845,320 @@
   "type": "image",
   "image": "above_001_photo",
   "caption": "River tree.",
-  "alt": "A river delta branching exactly like a tree."
+  "alt": "A river delta branching exactly like a tree.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_002_photo",
   "caption": "Forest heart.",
-  "alt": "A forest with a clearing shaped like a heart."
+  "alt": "A forest with a clearing shaped like a heart.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_003_photo",
   "caption": "Salt mosaic.",
-  "alt": "Salt ponds in a soft pastel mosaic."
+  "alt": "Salt ponds in a soft pastel mosaic.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_004_photo",
   "caption": "Flower stripes.",
-  "alt": "Tulip fields in stripes with one small windmill."
+  "alt": "Tulip fields in stripes with one small windmill.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_005_photo",
   "caption": "Small in a big blue.",
-  "alt": "One swimmer floating on their back in a huge turquoise lake."
+  "alt": "One swimmer floating on their back in a huge turquoise lake.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_006_photo",
   "caption": "Marble sea.",
-  "alt": "Sandbars swirling into turquoise water like marble."
+  "alt": "Sandbars swirling into turquoise water like marble.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_007_photo",
   "caption": "Find the middle.",
-  "alt": "A hedge maze with a tiny white gazebo in the center."
+  "alt": "A hedge maze with a tiny white gazebo in the center.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_008_photo",
   "caption": "Two colors.",
-  "alt": "A road through a forest, red trees on one side and gold on the other."
+  "alt": "A road through a forest, red trees on one side and gold on the other.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_009_photo",
   "caption": "Pier clock.",
-  "alt": "A long pier whose shadow falls across the water like a sundial hand."
+  "alt": "A long pier whose shadow falls across the water like a sundial hand.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_010_photo",
   "caption": "Ice puzzle.",
-  "alt": "Icebergs like white puzzle pieces on dark blue water."
+  "alt": "Icebergs like white puzzle pieces on dark blue water.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_011_photo",
   "caption": "Sky in pieces.",
-  "alt": "Flooded rice paddies reflecting the sky like broken mirrors."
+  "alt": "Flooded rice paddies reflecting the sky like broken mirrors.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_012_photo",
   "caption": "Pink crowd.",
-  "alt": "A flock of flamingos forming a soft pink shape on a lake."
+  "alt": "A flock of flamingos forming a soft pink shape on a lake.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_013_photo",
   "caption": "Crater blue.",
-  "alt": "A turquoise lake inside a volcano crater."
+  "alt": "A turquoise lake inside a volcano crater.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_014_photo",
   "caption": "Pink river banks.",
-  "alt": "Cherry trees lining a canal like pink ribbons."
+  "alt": "Cherry trees lining a canal like pink ribbons.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_015_photo",
   "caption": "Ink river.",
-  "alt": "A dark river winding through snow like ink on paper."
+  "alt": "A dark river winding through snow like ink on paper.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_016_photo",
   "caption": "Lace waves.",
-  "alt": "Waves drawing lace patterns on a sandy beach."
+  "alt": "Waves drawing lace patterns on a sandy beach.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_017_photo",
   "caption": "Balloons below.",
-  "alt": "Hot air balloons floating above a valley, seen from above."
+  "alt": "Hot air balloons floating above a valley, seen from above.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_018_photo",
   "caption": "Purple waves.",
-  "alt": "Lavender rows curving around a farmhouse."
+  "alt": "Lavender rows curving around a farmhouse.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_019_photo",
   "caption": "Mountain heart.",
-  "alt": "A heart-shaped lake among mountains."
+  "alt": "A heart-shaped lake among mountains.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_020_photo",
   "caption": "Whale from above.",
-  "alt": "A whale surfacing in deep blue water, its shadow below it."
+  "alt": "A whale surfacing in deep blue water, its shadow below it.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_021_photo",
   "caption": "Brushstroke trees.",
-  "alt": "Snowy trees with long blue shadows like brushstrokes."
+  "alt": "Snowy trees with long blue shadows like brushstrokes.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_022_photo",
   "caption": "Stone circle.",
-  "alt": "A ring of ancient standing stones in a green field."
+  "alt": "A ring of ancient standing stones in a green field.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_023_photo",
   "caption": "Contour lines.",
-  "alt": "Terraced vineyards like contour lines on a map."
+  "alt": "Terraced vineyards like contour lines on a map.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_024_photo",
   "caption": "Turtle island.",
-  "alt": "A tiny island shaped like a turtle."
+  "alt": "A tiny island shaped like a turtle.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_025_photo",
   "caption": "Leaf mosaic.",
-  "alt": "Autumn leaves on a pond forming a mosaic."
+  "alt": "Autumn leaves on a pond forming a mosaic.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_026_photo",
   "caption": "Wake.",
-  "alt": "A small boat leaving a long white V on glassy water."
+  "alt": "A small boat leaving a long white V on glassy water.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_027_photo",
   "caption": "Desert sea.",
-  "alt": "Desert dunes rippling like ocean waves."
+  "alt": "Desert dunes rippling like ocean waves.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_028_photo",
   "caption": "Ice feathers.",
-  "alt": "A frozen river with ice patterns like feathers."
+  "alt": "A frozen river with ice patterns like feathers.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_029_photo",
   "caption": "Beach confetti.",
-  "alt": "A few beach umbrellas scattered like confetti."
+  "alt": "A few beach umbrellas scattered like confetti.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_030_photo",
   "caption": "Tree shadow.",
-  "alt": "A lone tree's shadow on snow, far longer than the tree."
+  "alt": "A lone tree's shadow on snow, far longer than the tree.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_031_photo",
   "caption": "Fingerprint hills.",
-  "alt": "Tea plantation rows curving like a fingerprint over hills."
+  "alt": "Tea plantation rows curving like a fingerprint over hills.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_032_photo",
   "caption": "Lake painting.",
-  "alt": "Soft green algae swirling in a lake like a painting."
+  "alt": "Soft green algae swirling in a lake like a painting.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_033_photo",
   "caption": "Sun circle.",
-  "alt": "A sunflower field with a perfect circle path."
+  "alt": "A sunflower field with a perfect circle path.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_034_photo",
   "caption": "Ribbon road.",
-  "alt": "A road zigzagging up a mountain like a ribbon."
+  "alt": "A road zigzagging up a mountain like a ribbon.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_035_photo",
   "caption": "Island light.",
-  "alt": "Waves curling around a tiny island with one small lighthouse."
+  "alt": "Waves curling around a tiny island with one small lighthouse.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_036_photo",
   "caption": "Horseshoe.",
-  "alt": "A canyon river bending into a perfect horseshoe."
+  "alt": "A canyon river bending into a perfect horseshoe.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_037_photo",
   "caption": "Flock.",
-  "alt": "A flock of birds forming a soft shape over a green field."
+  "alt": "A flock of birds forming a soft shape over a green field.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_038_photo",
   "caption": "S for slow.",
-  "alt": "A boardwalk winding through a marsh in a perfect S."
+  "alt": "A boardwalk winding through a marsh in a perfect S.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_039_photo",
   "caption": "Pink and blue.",
-  "alt": "A pink lake beside a blue sea, separated by one thin road."
+  "alt": "A pink lake beside a blue sea, separated by one thin road.",
+  "tag": "From above"
  },
  {
   "category": "look",
   "type": "image",
   "image": "above_040_photo",
   "caption": "One golden.",
-  "alt": "One golden tree among a green forest."
+  "alt": "One golden tree among a green forest.",
+  "tag": "From above"
  },
  {
   "category": "look",
@@ -30646,14 +30926,16 @@
   "type": "image",
   "image": "art_804_photo",
   "caption": "Summit reached. Nobody woke up.",
-  "alt": "Tiny hikers climbing a sleeping cat like a mountain."
+  "alt": "Tiny hikers climbing a sleeping cat like a mountain.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_805_photo",
   "caption": "Same five minutes.",
-  "alt": "Split picture: someone on a bench scrolling, then the same person looking up at the sunset."
+  "alt": "Split picture: someone on a bench scrolling, then the same person looking up at the sunset.",
+  "tag": "This vs. that"
  },
  {
   "category": "art",
@@ -30667,7 +30949,8 @@
   "type": "image",
   "image": "art_807_photo",
   "caption": "One was enough.",
-  "alt": "Split picture: one old instant photo of a sunset, then a phone full of the same sunset."
+  "alt": "Split picture: one old instant photo of a sunset, then a phone full of the same sunset.",
+  "tag": "This vs. that"
  },
  {
   "category": "art",
@@ -30771,56 +31054,64 @@
   "type": "image",
   "image": "art_822_photo",
   "caption": "A city of stories.",
-  "alt": "A tiny city with streetlights built on a stack of old books."
+  "alt": "A tiny city with streetlights built on a stack of old books.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_823_photo",
   "caption": "Some nights you keep.",
-  "alt": "A glass jar holding a tiny glowing city at night."
+  "alt": "A glass jar holding a tiny glowing city at night.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_824_photo",
   "caption": "Time, but make it fun.",
-  "alt": "A tiny Ferris wheel inside an open pocket watch."
+  "alt": "A tiny Ferris wheel inside an open pocket watch.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_825_photo",
   "caption": "Next stop: the chorus.",
-  "alt": "A tiny train riding the grooves of a vinyl record."
+  "alt": "A tiny train riding the grooves of a vinyl record.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_826_photo",
   "caption": "Booked the whole island.",
-  "alt": "A tiny tent and campfire on a mossy rock in a creek."
+  "alt": "A tiny tent and campfire on a mossy rock in a creek.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_828_photo",
   "caption": "Somewhere it's always a rainy Sunday.",
-  "alt": "A snow globe with a tiny neighborhood where it's raining."
+  "alt": "A snow globe with a tiny neighborhood where it's raining.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_829_photo",
   "caption": "Keeping the puddle safe.",
-  "alt": "A tiny lighthouse on a pebble in a rain puddle."
+  "alt": "A tiny lighthouse on a pebble in a rain puddle.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_830_photo",
   "caption": "Cozy is a size.",
-  "alt": "A tiny glowing cabin inside a pinecone."
+  "alt": "A tiny glowing cabin inside a pinecone.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
@@ -31551,70 +31842,80 @@
   "type": "image",
   "image": "art_903_photo",
   "caption": "Bright idea.",
-  "alt": "A tiny forest inside a lightbulb."
+  "alt": "A tiny forest inside a lightbulb.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_904_photo",
   "caption": "Booked the shell.",
-  "alt": "A tiny beach inside a seashell."
+  "alt": "A tiny beach inside a seashell.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_906_photo",
   "caption": "Dessert first. Obviously.",
-  "alt": "Tiny people picnicking on a slice of cake."
+  "alt": "Tiny people picnicking on a slice of cake.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_907_photo",
   "caption": "Opening day at the rink.",
-  "alt": "Tiny ice skaters on iced coffee."
+  "alt": "Tiny ice skaters on iced coffee.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_908_photo",
   "caption": "Breakfast won't catch itself.",
-  "alt": "A tiny fisherman in a cereal bowl."
+  "alt": "A tiny fisherman in a cereal bowl.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_909_photo",
   "caption": "Sweet development.",
-  "alt": "Tiny workers building with sugar cubes."
+  "alt": "Tiny workers building with sugar cubes.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_910_photo",
   "caption": "Surf's up. Water's warm.",
-  "alt": "Tiny surfers in a bathtub wave."
+  "alt": "Tiny surfers in a bathtub wave.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_911_photo",
   "caption": "Prize winner.",
-  "alt": "Tiny gardeners tending a strawberry."
+  "alt": "Tiny gardeners tending a strawberry.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_912_photo",
   "caption": "Worth the climb.",
-  "alt": "Tiny hikers on top of a cupcake."
+  "alt": "Tiny hikers on top of a cupcake.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_914_photo",
   "caption": "Patience. And sprinkles.",
-  "alt": "Tiny people ice fishing in ice cream."
+  "alt": "Tiny people ice fishing in ice cream.",
+  "tag": "Tiny world"
  },
  {
   "category": "art",
