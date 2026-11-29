@@ -3924,35 +3924,40 @@
   "type": "image",
   "image": "look_085",
   "caption": "Pause. Someone in there is taking a break.",
-  "alt": "A lit window at night, with two glowing bars like a pause sign."
+  "alt": "A lit window at night, with two glowing bars like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_086",
   "caption": "Pause. Even candles need a moment.",
-  "alt": "Two lit candles side by side, like a pause sign."
+  "alt": "Two lit candles side by side, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_087",
   "caption": "Lunch, paused.",
-  "alt": "A blue bowl with two chopsticks standing upright, like a pause sign."
+  "alt": "A blue bowl with two chopsticks standing upright, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_088",
   "caption": "Pause. Two trees, holding still.",
-  "alt": "Two pine trees in the snow, side by side, like a pause sign."
+  "alt": "Two pine trees in the snow, side by side, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_089",
   "caption": "Pause. The city is holding its breath.",
-  "alt": "Two tall buildings at dusk, side by side, like a pause sign."
+  "alt": "Two tall buildings at dusk, side by side, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
@@ -5556,6 +5561,12 @@
   "type": "color",
   "hex": "#E6E6FA",
   "caption": "The first minute after waking up."
+ },
+ {
+  "category": "color",
+  "type": "color",
+  "hex": "#0088CC",
+  "caption": "p@use blue. Officially a color now."
  },
  {
   "category": "riddle",
@@ -8224,140 +8235,160 @@
   "type": "image",
   "image": "look_095",
   "caption": "Pause. Summer can wait.",
-  "alt": "A blue popsicle on two sticks, like a pause sign."
+  "alt": "A blue popsicle on two sticks, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_096",
   "caption": "Pause. Nobody needs anything from you here.",
-  "alt": "A house with two chimneys, like a pause sign."
+  "alt": "A house with two chimneys, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_097",
   "caption": "Pause. Ideas can wait.",
-  "alt": "Two pencils standing in a blue cup, like a pause sign."
+  "alt": "Two pencils standing in a blue cup, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_098",
   "caption": "Pause. Share it with someone.",
-  "alt": "A glass of juice with two blue straws, like a pause sign."
+  "alt": "A glass of juice with two blue straws, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_099",
   "caption": "Pause. Recess.",
-  "alt": "A swing hanging on two ropes, like a pause sign."
+  "alt": "A swing hanging on two ropes, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_100",
   "caption": "Pause. The waves can wait.",
-  "alt": "Two blue surfboards standing in the sand, like a pause sign."
+  "alt": "Two blue surfboards standing in the sand, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_101",
   "caption": "Pause. Let it dry.",
-  "alt": "Two paintbrushes standing in a jar of water, like a pause sign."
+  "alt": "Two paintbrushes standing in a jar of water, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_102",
   "caption": "Pause. Four beats.",
-  "alt": "A drum with two drumsticks standing up, like a pause sign."
+  "alt": "A drum with two drumsticks standing up, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_103",
   "caption": "Pause. A rest between notes.",
-  "alt": "Piano keys, with two of the black keys painted blue, like a pause sign."
+  "alt": "Piano keys, with two of the black keys painted blue, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_104",
   "caption": "Pause. Not yet.",
-  "alt": "Two matches standing in a blue matchbox, like a pause sign."
+  "alt": "Two matches standing in a blue matchbox, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_105",
   "caption": "Pause. The ancient break room.",
-  "alt": "A small temple with two columns, like a pause sign."
+  "alt": "A small temple with two columns, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_106",
   "caption": "Pause. Bookmarked for later.",
-  "alt": "A hair clip with two blue prongs, like a pause sign."
+  "alt": "A hair clip with two blue prongs, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_107",
   "caption": "Pause. Soften at your own pace.",
-  "alt": "Two sticks of butter standing on a plate, like a pause sign."
+  "alt": "Two sticks of butter standing on a plate, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_108",
   "caption": "Pause. Docked for the day.",
-  "alt": "A ship with two smokestacks, like a pause sign."
+  "alt": "A ship with two smokestacks, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_109",
   "caption": "Pause. Hang in there.",
-  "alt": "Two blue socks hanging on a clothesline, like a pause sign."
+  "alt": "Two blue socks hanging on a clothesline, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_110",
   "caption": "Pause. Warm. Slow.",
-  "alt": "A cup of hot cocoa with two cinnamon sticks, like a pause sign."
+  "alt": "A cup of hot cocoa with two cinnamon sticks, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_111",
   "caption": "Pause. Make a wish. Take your time.",
-  "alt": "A cupcake with two blue candles, like a pause sign."
+  "alt": "A cupcake with two blue candles, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_112",
   "caption": "Pause. Save the last two.",
-  "alt": "A red carton of fries with two fries standing up, like a pause sign."
+  "alt": "A red carton of fries with two fries standing up, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_113",
   "caption": "Pause. The mountain can wait.",
-  "alt": "Two blue skis standing in the snow, like a pause sign."
+  "alt": "Two blue skis standing in the snow, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_114",
   "caption": "Pause. Between chapters.",
-  "alt": "Books on a shelf, with two blue books side by side, like a pause sign."
+  "alt": "Books on a shelf, with two blue books side by side, like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "moment",
@@ -8624,70 +8655,80 @@
   "type": "image",
   "image": "look_135_photo",
   "caption": "Pause. The lake will wait.",
-  "alt": "Two wooden canoe paddles standing upright in the sand at the edge of a calm, misty lake at dawn. Together they look like a pause sign."
+  "alt": "Two wooden canoe paddles standing upright in the sand at the edge of a calm, misty lake at dawn. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_136_photo",
   "caption": "Pause. Someone's home.",
-  "alt": "A small wooden cabin at night in the woods. Two tall narrow windows side by side glow warm yellow in the dark. Together they look like a pause sign."
+  "alt": "A small wooden cabin at night in the woods. Two tall narrow windows side by side glow warm yellow in the dark. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_137_photo",
   "caption": "Pause. Watch the sunset first.",
-  "alt": "Two surfboards standing upright in the sand on an empty beach at sunset, calm sea behind them. Together they look like a pause sign."
+  "alt": "Two surfboards standing upright in the sand on an empty beach at sunset, calm sea behind them. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_138_photo",
   "caption": "Pause. Let it cool a little.",
-  "alt": "A mug of hot cocoa with whipped cream, two cinnamon sticks standing upright in it. Cozy blanket in the background. Together they look like a pause sign."
+  "alt": "A mug of hot cocoa with whipped cream, two cinnamon sticks standing upright in it. Cozy blanket in the background. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_139_photo",
   "caption": "Pause. Count it in.",
-  "alt": "A snare drum on a stage, two wooden drumsticks standing upright on the drum head. Soft warm stage light. Together they look like a pause sign."
+  "alt": "A snare drum on a stage, two wooden drumsticks standing upright on the drum head. Soft warm stage light. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_140_photo",
   "caption": "Pause. Hold the note.",
-  "alt": "A close-up of piano keys in a dim room. A soft beam of light falls on just two black keys side by side, making them glow. Together they look like a pause sign."
+  "alt": "A close-up of piano keys in a dim room. A soft beam of light falls on just two black keys side by side, making them glow. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_141_photo",
   "caption": "Pause. Lunch can wait.",
-  "alt": "A ceramic bowl of ramen with two wooden chopsticks standing upright in it, side by side. Steam rising. Soft light. Together they look like a pause sign."
+  "alt": "A ceramic bowl of ramen with two wooden chopsticks standing upright in it, side by side. Steam rising. Soft light. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_142_photo",
   "caption": "Pause. Light a candle.",
-  "alt": "Two tall slim white candles side by side on a windowsill at dusk, softly lit, a blurry evening sky outside. Together they look like a pause sign."
+  "alt": "Two tall slim white candles side by side on a windowsill at dusk, softly lit, a blurry evening sky outside. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_143_photo",
   "caption": "Pause. Stand still for a bit.",
-  "alt": "Two white birch tree trunks side by side in a quiet snowy forest, soft falling snow. Together they look like a pause sign."
+  "alt": "Two white birch tree trunks side by side in a quiet snowy forest, soft falling snow. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_144_photo",
   "caption": "Pause. Sip slowly.",
-  "alt": "A glass of lemonade on a sunny outdoor table, two paper straws standing upright in it side by side. Together they look like a pause sign."
+  "alt": "A glass of lemonade on a sunny outdoor table, two paper straws standing upright in it side by side. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "pause",
@@ -8909,70 +8950,80 @@
   "type": "image",
   "image": "look_175_photo",
   "caption": "Pause. Cross when you're ready.",
-  "alt": "Two tall bridge towers side by side at dusk, softly lit, calm water below. Together they look like a pause sign."
+  "alt": "Two tall bridge towers side by side at dusk, softly lit, calm water below. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_176_photo",
   "caption": "Pause. Read something slow.",
-  "alt": "Two tall stacks of old books standing side by side on a wooden floor by a window. Together they look like a pause sign."
+  "alt": "Two tall stacks of old books standing side by side on a wooden floor by a window. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_177_photo",
   "caption": "Pause. Coffee for two.",
-  "alt": "Two tall glasses of iced coffee side by side on a small cafe table, morning light. Together they look like a pause sign."
+  "alt": "Two tall glasses of iced coffee side by side on a small cafe table, morning light. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_178_photo",
   "caption": "Pause. Breathe it in.",
-  "alt": "Two incense sticks standing upright side by side in a small bowl of sand, thin smoke curling up. Together they look like a pause sign."
+  "alt": "Two incense sticks standing upright side by side in a small bowl of sand, thin smoke curling up. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_179_photo",
   "caption": "Pause. The field can wait.",
-  "alt": "Two tall grain silos side by side in a golden wheat field at sunset. Together they look like a pause sign."
+  "alt": "Two tall grain silos side by side in a golden wheat field at sunset. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_180_photo",
   "caption": "Pause. Rock a little.",
-  "alt": "Two white porch columns side by side, an empty wooden rocking chair between them, evening light. Together they look like a pause sign."
+  "alt": "Two white porch columns side by side, an empty wooden rocking chair between them, evening light. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_181_photo",
   "caption": "Pause. No rush out here.",
-  "alt": "Two tall saguaro cacti side by side in the desert at sunset. Together they look like a pause sign."
+  "alt": "Two tall saguaro cacti side by side in the desert at sunset. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_182_photo",
   "caption": "Pause. Step back and look.",
-  "alt": "Two paintbrushes standing upright side by side in a glass jar of water on an artist's table. Together they look like a pause sign."
+  "alt": "Two paintbrushes standing upright side by side in a glass jar of water on an artist's table. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_183_photo",
   "caption": "Pause. Morning delivery.",
-  "alt": "Two glass milk bottles side by side on a doorstep in early morning light. Together they look like a pause sign."
+  "alt": "Two glass milk bottles side by side on a doorstep in early morning light. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "look",
   "type": "image",
   "image": "look_184_photo",
   "caption": "Pause. Tie up for a while.",
-  "alt": "Two old wooden dock posts side by side in a calm, misty lake. Together they look like a pause sign."
+  "alt": "Two old wooden dock posts side by side in a calm, misty lake. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "pause",
@@ -9193,35 +9244,40 @@
   "type": "image",
   "image": "art_029_photo",
   "caption": "Pause. Stand tall, stand still.",
-  "alt": "Two tall slender trees side by side in soft morning fog. Together they look like a pause sign."
+  "alt": "Two tall slender trees side by side in soft morning fog. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_030_photo",
   "caption": "Pause. Even dragonflies rest.",
-  "alt": "Two tall reeds side by side at a pond's edge, a small blue dragonfly resting on one. Together they look like a pause sign."
+  "alt": "Two tall reeds side by side at a pond's edge, a small blue dragonfly resting on one. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_031_photo",
   "caption": "Pause. Color outside the lines later.",
-  "alt": "Two crayons standing upright side by side, one soft blue and one warm yellow. Together they look like a pause sign."
+  "alt": "Two crayons standing upright side by side, one soft blue and one warm yellow. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_032_photo",
   "caption": "Pause. Let it cool.",
-  "alt": "Two long baguettes standing upright side by side in a woven basket. Together they look like a pause sign."
+  "alt": "Two long baguettes standing upright side by side in a woven basket. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_033_photo",
   "caption": "Pause. Let the ink dry.",
-  "alt": "Two tall glass ink bottles side by side, one with a fountain pen resting nearby. Together they look like a pause sign."
+  "alt": "Two tall glass ink bottles side by side, one with a fountain pen resting nearby. Together they look like a pause sign.",
+  "tag": "Pause, spotted"
  },
  {
   "category": "art",
@@ -19880,6 +19936,54 @@
   "from": "fullmoon"
  },
  {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "How personality, trauma and archetype shape who we become. The Human Pattern, by Jason Rhodes.",
+  "app": "book_human_pattern",
+  "link": "https://a.co/d/0cesnBgs"
+ },
+ {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "Ever wonder why you turned out the way you did? Jason Rhodes wrote a whole book about it.",
+  "app": "book_human_pattern",
+  "link": "https://a.co/d/0cesnBgs"
+ },
+ {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "A friend of the button wrote a book. It's about the patterns that make us who we are.",
+  "app": "book_human_pattern",
+  "link": "https://a.co/d/0cesnBgs"
+ },
+ {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "A dream that stayed with you? A sign that keeps showing up? A friend of the button built a library for that. Enki Atlas.",
+  "app": "site_enkiatlas",
+  "link": "https://enkiatlas.com/"
+ },
+ {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "Keep seeing the same number? Enki Atlas is a map for the patterns you keep meeting.",
+  "app": "site_enkiatlas",
+  "link": "https://enkiatlas.com/"
+ },
+ {
+  "category": "ad",
+  "type": "ad",
+  "tag": "A friend of the button",
+  "text": "Something you can do tonight: a small ritual, a symbol, a page in your own dream journal. Enki Atlas, by a friend of the button.",
+  "app": "site_enkiatlas",
+  "link": "https://enkiatlas.com/"
+ },
+ {
   "category": "adlink",
   "type": "ad",
   "app": "blank",
@@ -21150,6 +21254,48 @@
   "image": "then_190_photo",
   "caption": "Press it in a book vs. save it in an album.",
   "alt": "Pressed flowers in a book next to flower photos on a phone. Split down the middle: then and now."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_191_photo",
+  "caption": "Home when the streetlights came on.",
+  "alt": "A 1980s street at golden hour: kids on a bike and running down the sidewalk, bikes on the lawn, chalk hopscotch, the first streetlight on."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_192_photo",
+  "caption": "Photos lived in an album. Nobody liked them. Everybody loved them.",
+  "alt": "An open photo album on a wooden table, printed photos under the plastic pages, a few loose prints beside it."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_193_photo",
+  "caption": "Bored meant looking out the window.",
+  "alt": "A child seen from behind, resting on a windowsill, watching rain fall on a green backyard."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_194_photo",
+  "caption": "Birthdays came from a calendar on the fridge.",
+  "alt": "A paper calendar on an old fridge held by fruit magnets, one day circled in red with a little cake."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_195_photo",
+  "caption": "You found out what your friends did by asking them.",
+  "alt": "Two old bikes leaning on a white picket fence, a basketball on the grass, the screen door open."
+ },
+ {
+  "category": "look",
+  "type": "image",
+  "image": "then_196_photo",
+  "caption": "Nobody posted it. Everybody remembers it.",
+  "alt": "A backyard campfire at dusk ringed by empty folding chairs, a plaid blanket, marshmallow sticks and fireflies."
  },
  {
   "category": "art",
@@ -30968,35 +31114,40 @@
   "type": "image",
   "image": "art_874_photo",
   "caption": "Now playing: nothing. Finally.",
-  "alt": "A turntable playing the pause button like a record."
+  "alt": "A turntable playing the pause button like a record.",
+  "tag": "p@use dreams"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_875_photo",
   "caption": "Wished for five minutes.",
-  "alt": "The pause button lying in a fountain like a wished coin."
+  "alt": "The pause button lying in a fountain like a wished coin.",
+  "tag": "p@use dreams"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_876_photo",
   "caption": "Go ahead. Take a second.",
-  "alt": "A crosswalk signal showing the pause button instead of the walking person."
+  "alt": "A crosswalk signal showing the pause button instead of the walking person.",
+  "tag": "p@use dreams"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_877_photo",
   "caption": "Someone couldn't wait.",
-  "alt": "A cookie decorated like the pause button with a bite missing."
+  "alt": "A cookie decorated like the pause button with a bite missing.",
+  "tag": "p@use dreams"
  },
  {
   "category": "art",
   "type": "image",
   "image": "art_878_photo",
   "caption": "The good kind of break.",
-  "alt": "A donut decorated like the pause button."
+  "alt": "A donut decorated like the pause button.",
+  "tag": "p@use dreams"
  },
  {
   "category": "adlink",
@@ -31804,6 +31955,41 @@
  {
   "category": "art",
   "type": "image",
+  "image": "art_977_photo",
+  "caption": "Captain of the tub.",
+  "alt": "A yellow rubber duck with an eye patch in a bathtub, its shadow on the tiles a pirate ship with full sails."
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "art_978_photo",
+  "caption": "Still has somewhere to be.",
+  "alt": "An old wooden rocking horse in a sunlit attic, its shadow on the wall a wild horse galloping."
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "art_979_photo",
+  "caption": "On night shift.",
+  "alt": "A worn teddy bear on a child's bed by a nightlight, its shadow on the wall a huge bear standing guard."
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "art_980_photo",
+  "caption": "Cleared for takeoff.",
+  "alt": "A paper airplane on a wooden desk, its shadow on the wall a passenger jet climbing."
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "art_981_photo",
+  "caption": "Small bowl. Big plans.",
+  "alt": "A goldfish in a round bowl by a lamp, its shadow on the wall a shark."
+ },
+ {
+  "category": "art",
+  "type": "image",
   "image": "close_001",
   "caption": "Santa Claws. A cat in a red hat. Unbothered.",
   "alt": "A tabby cat in a red Santa hat, one paw raised.",
@@ -31861,7 +32047,7 @@
   "category": "art",
   "type": "image",
   "image": "close_008",
-  "caption": "Sole mate. Two shoes. Been through a lot together.",
+  "caption": "Sole mates. Two shoes. Been through a lot together.",
   "alt": "A pair of worn sneakers leaning into each other.",
   "tag": "Close enough"
  },
@@ -32152,5 +32338,697 @@
   "caption": "Cream catcher. A dog that caught the dream.",
   "alt": "A dog leaping to catch a swirl of whipped cream.",
   "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_045",
+  "caption": "Paws for a second. A golden retriever, resting on the button.",
+  "alt": "A golden retriever napping with its chin on a round white button with two pause bars.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_046",
+  "caption": "Hot dog. A dachshund, working on its tan.",
+  "alt": "A dachshund in round sunglasses lying on a striped beach towel by a tiny umbrella.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_047",
+  "caption": "Gnome sweet gnome. Home at last.",
+  "alt": "A garden gnome at the open door of a mossy mushroom house, warm light inside.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_048",
+  "caption": "Shore thing. A crab, very confident.",
+  "alt": "A red crab in sunglasses with its claws up on a beach at sunset.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_049",
+  "caption": "Leaf me alone. A ladybug, taking the day off.",
+  "alt": "A ladybug tucked under a dewy leaf like a blanket.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "close_050",
+  "caption": "Sea food. Dinner's served. Somewhere out there.",
+  "alt": "A burger, spaghetti, pizza and pancakes on plates floating on the ocean at sunset, a fork drifting by.",
+  "tag": "Close enough"
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_01_photo",
+  "caption": "Which half is the sky?",
+  "answer": "The sky is on top. The bottom is an inch of water on a salt flat.",
+  "alt": "Clouds at sunset mirrored perfectly in a flooded salt flat."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_02_photo",
+  "caption": "Which houses are real?",
+  "answer": "The real houses are on top. The canal was perfectly still.",
+  "alt": "Old canal houses mirrored in still water at dawn."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_03_photo",
+  "caption": "Which mountains are real?",
+  "answer": "The real mountains are on top. The fjord was glass that morning.",
+  "alt": "A misty fjord with cliffs mirrored in calm water."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_04_photo",
+  "caption": "Which way is the sky?",
+  "answer": "The sun sits in the real sky. The terraces below are flooded rice fields.",
+  "alt": "Flooded rice terraces at sunrise, each pool holding the pink sky."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_05_photo",
+  "caption": "Which trees are real?",
+  "answer": "The real trees grow up. The lake holds the rest.",
+  "alt": "Bare trees standing in a still, foggy lake, mirrored below."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_06_photo",
+  "caption": "Looking up, or down?",
+  "answer": "Down, into a pond. The floating leaves give it away.",
+  "alt": "A dark pond reflecting a lit window, branches and the evening sky."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_07_photo",
+  "caption": "Up the stairs, or down?",
+  "answer": "Up. That light is a skylight at the very top.",
+  "alt": "A wooden spiral staircase curling toward a circle of light."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_08_photo",
+  "caption": "Roof, or floor?",
+  "answer": "Roof. You're looking up through a glass ceiling.",
+  "alt": "An iron and glass skylight with ivy, clouds above."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_09_photo",
+  "caption": "Falling, or rising?",
+  "answer": "Falling. The still pool makes it look like it rises.",
+  "alt": "A thin waterfall mirrored in a still green pool."
+ },
+ {
+  "category": "whichup",
+  "type": "image",
+  "image": "whichup_10_photo",
+  "caption": "Which building is real?",
+  "answer": "The one at the bottom. The upside-down one is a reflection in the glass.",
+  "alt": "Looking up a glass tower that reflects an old stone building upside down."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_01_photo",
+  "caption": "Look closely.",
+  "answer": "A birthday. Everyone went home, but the best guest stayed.",
+  "alt": "A kitchen table at night with the last slice of cake, a blown-out candle and cards."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_02_photo",
+  "caption": "Read the sand.",
+  "answer": "A parent and a kid built a castle before breakfast.",
+  "alt": "A sandcastle at sunrise with big and small footprints walking to the water."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_03_photo",
+  "caption": "Something's missing.",
+  "answer": "Snowman break. They went in for cocoa.",
+  "alt": "A headless snowman in the snow, a sled track to the door and mugs in the window."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_04_photo",
+  "caption": "Look around the room.",
+  "answer": "First night in a new home.",
+  "alt": "An empty apartment at night with moving boxes, pizza and new keys on the sill."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_05_photo",
+  "caption": "It's morning now.",
+  "answer": "Someone wrote a song all night.",
+  "alt": "A piano at dawn with pencil notes, crumpled pages and the lamp still on."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_06_photo",
+  "caption": "Follow the prints.",
+  "answer": "The dog came in from the rain and went straight for the couch.",
+  "alt": "Muddy paw prints across the floor and up onto a rumpled couch."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_07_photo",
+  "caption": "Count the days.",
+  "answer": "Someone's first seed finally came up.",
+  "alt": "Clay pots on a sunny windowsill, one with a tiny sprout and a smiley-face marker."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_08_photo",
+  "caption": "Two of everything.",
+  "answer": "Two people stayed up for the meteor shower.",
+  "alt": "Two chairs and one blanket on a rooftop under a sky of shooting stars."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_09_photo",
+  "caption": "The fire's almost out.",
+  "answer": "A night of songs around the fire.",
+  "alt": "A campsite at dawn with glowing embers, a guitar and marshmallow sticks."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_10_photo",
+  "caption": "Follow the footprints.",
+  "answer": "Someone gave up fishing and jumped in.",
+  "alt": "A dock with a dropped fishing rod, wet footprints and ripples in the lake."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_11_photo",
+  "caption": "Look at the chair.",
+  "answer": "Months of studying. Then the letter came.",
+  "alt": "A study desk with stacked books, an opened envelope, confetti and a tipped-over chair."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_12_photo",
+  "caption": "Everything's brand new.",
+  "answer": "Getting ready for a baby.",
+  "alt": "A freshly built crib in a new nursery, tools still on the floor, tiny socks on a shelf."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_13_photo",
+  "caption": "Follow the string.",
+  "answer": "A kite got away and found the sheets.",
+  "alt": "A kite tangled in white sheets on a clothesline, its string trailing to a spool."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_14_photo",
+  "caption": "Two pairs of boots.",
+  "answer": "They made it to the top and back.",
+  "alt": "A mountain hut with two pairs of boots drying by the stove and a map on the table."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_15_photo",
+  "caption": "Look at the sky.",
+  "answer": "Kids drew a sun to stop the rain. It worked.",
+  "alt": "A chalk sun on a wet sidewalk lit by real sunlight breaking through."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_16_photo",
+  "caption": "Look at the ladder.",
+  "answer": "Someone climbed up to get a kite out of the tree. The kite stayed.",
+  "alt": "A big oak with a ladder against it, a red kite caught in the branches and one sneaker in the grass."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_17_photo",
+  "caption": "Look at the table.",
+  "answer": "Someone proposed at dinner. She said yes.",
+  "alt": "A candlelit table for two with rose petals and an empty open ring box."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_18_photo",
+  "caption": "Look at the piano.",
+  "answer": "A kid finally played the whole song. Grandma cried.",
+  "alt": "An upright piano with gold star stickers on the sheet music, glasses and a tissue on the armchair beside it."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_19_photo",
+  "caption": "Count the cups.",
+  "answer": "An old friend came back after twenty years. They talked until sunrise.",
+  "alt": "Two mugs and an empty coffee press at dawn, an old photo album open to two teenagers."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_20_photo",
+  "caption": "Look at the door.",
+  "answer": "Someone came home from a long trip. The dog noticed first.",
+  "alt": "A suitcase with travel tags by an open door, a coat on the floor and an empty dog bed."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_21_photo",
+  "caption": "Look at the window.",
+  "answer": "First snow. Somebody couldn't wait.",
+  "alt": "A frosty window with a small handprint and a smiley face, boot prints running out into the snow, the sled gone."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_22_photo",
+  "caption": "Look at the bench.",
+  "answer": "They met here. Fifty years later, they still come back.",
+  "alt": "An old park bench in autumn with a brass plaque, two cups, a folded blanket and two pairs of glasses."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_23_photo",
+  "caption": "Look at the floor.",
+  "answer": "A little sister learned to ride a bike today.",
+  "alt": "A small bike in a garage at sunset, its training wheels off beside it, a helmet, a band-aid and a wrench."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_24_photo",
+  "caption": "Look at the balloons.",
+  "answer": "Someone got a job they really wanted.",
+  "alt": "A kitchen at night with balloons, a cupcake with one candle, a laptop and a new-hire badge."
+ },
+ {
+  "category": "happened",
+  "type": "image",
+  "image": "whathappened_25_photo",
+  "caption": "Look at the tent.",
+  "answer": "A dad and a kid camped in the backyard. The kid fell asleep first.",
+  "alt": "A glowing tent in a backyard under the stars, two sleeping bags, a comic book and half-eaten s'mores."
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_01_photo",
+  "caption": "Something's resting here.",
+  "answer": "A moth. Birch-bark camouflage.",
+  "alt": "Birch bark with a pale moth hidden in its pattern.",
+  "spot": [
+   0.73,
+   0.645,
+   0.12
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_02_photo",
+  "caption": "Look at the tree.",
+  "answer": "A leaf-tailed gecko, flat against the bark.",
+  "alt": "A mossy tree trunk with a gecko blending into the lichen.",
+  "spot": [
+   0.234,
+   0.48,
+   0.3
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_03_photo",
+  "caption": "Someone's watching.",
+  "answer": "A snowy owl. White on white.",
+  "alt": "A snowy forest with a white owl hidden on a branch.",
+  "spot": [
+   0.152,
+   0.132,
+   0.08
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_04_photo",
+  "caption": "Something's sleeping.",
+  "answer": "An arctic fox, curled up in the snow.",
+  "alt": "A snowy hillside with a white fox asleep in a drift.",
+  "spot": [
+   0.254,
+   0.645,
+   0.12
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_05_photo",
+  "caption": "Look at the sand.",
+  "answer": "A flounder. Only its eyes give it away.",
+  "alt": "A sandy seabed with a flat fish hidden in the sand.",
+  "spot": [
+   0.74,
+   0.72,
+   0.25
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_06_photo",
+  "caption": "Look at the coral.",
+  "answer": "A pygmy seahorse, about the size of a fingernail.",
+  "alt": "Pink coral with a tiny pink seahorse clinging to it.",
+  "spot": [
+   0.76,
+   0.25,
+   0.14
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_07_photo",
+  "caption": "Look at the leaves.",
+  "answer": "A nightjar, napping on the forest floor.",
+  "alt": "Dry leaves on a forest floor with a bird hidden among them.",
+  "spot": [
+   0.36,
+   0.52,
+   0.16
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_08_photo",
+  "caption": "Someone's up there.",
+  "answer": "A snow leopard. Grey on grey.",
+  "alt": "A rocky snowy mountainside with a snow leopard lying on the rocks.",
+  "spot": [
+   0.78,
+   0.25,
+   0.1
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_09_photo",
+  "caption": "Look in the grass.",
+  "answer": "A fawn, waiting for its mom.",
+  "alt": "Tall golden grass at sunset with a fawn hidden in it.",
+  "spot": [
+   0.78,
+   0.51,
+   0.1
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_10_photo",
+  "caption": "One leaf isn't a leaf.",
+  "answer": "A katydid. It even has leaf veins.",
+  "alt": "Green leaves with a leaf-shaped insect among them.",
+  "spot": [
+   0.23,
+   0.25,
+   0.2
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_11_photo",
+  "caption": "Look at the rocks.",
+  "answer": "A ptarmigan in its winter whites.",
+  "alt": "Snowy mountain rocks with a white bird hidden among them.",
+  "spot": [
+   0.77,
+   0.7,
+   0.1
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_12_photo",
+  "caption": "Something's on the beach.",
+  "answer": "A ghost crab, the color of the sand.",
+  "alt": "A sunset beach with a sand-colored crab on the sand.",
+  "spot": [
+   0.195,
+   0.53,
+   0.09
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_13_photo",
+  "caption": "One leaf is alive.",
+  "answer": "A dead-leaf butterfly. Wings closed, it's a leaf.",
+  "alt": "Dry brown leaves with a butterfly shaped like a leaf.",
+  "spot": [
+   0.83,
+   0.25,
+   0.15
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_14_photo",
+  "caption": "Look at the branch.",
+  "answer": "A tawny frogmouth, pretending to be a branch.",
+  "alt": "A grey branch with a bird that looks like part of it.",
+  "spot": [
+   0.34,
+   0.225,
+   0.14
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_15_photo",
+  "caption": "Look in the leaves.",
+  "answer": "A chameleon. Green on green.",
+  "alt": "Green leaves with a green chameleon on a branch.",
+  "spot": [
+   0.8,
+   0.49,
+   0.15
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_16_photo",
+  "caption": "Look in the reeds.",
+  "answer": "A bittern. It points its beak up to look like a reed.",
+  "alt": "Golden reeds with a striped bird standing among them.",
+  "spot": [
+   0.34,
+   0.37,
+   0.22
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_17_photo",
+  "caption": "Someone's in the trees.",
+  "answer": "A lynx, watching quietly.",
+  "alt": "A snowy forest with a lynx lying among fallen branches.",
+  "spot": [
+   0.26,
+   0.4,
+   0.09
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_18_photo",
+  "caption": "Look at the reef.",
+  "answer": "An octopus. It can change color in under a second.",
+  "alt": "A coral reef with an octopus blending into the rock.",
+  "spot": [
+   0.78,
+   0.585,
+   0.25
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_19_photo",
+  "caption": "Something's in the field.",
+  "answer": "A hare, lying flat and very still.",
+  "alt": "A plowed brown field with a hare pressed into the soil.",
+  "spot": [
+   0.215,
+   0.6,
+   0.1
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_20_photo",
+  "caption": "Look in the seaweed.",
+  "answer": "A leafy sea dragon. Yes, it's a fish.",
+  "alt": "Golden kelp underwater with a leafy sea dragon among it.",
+  "spot": [
+   0.29,
+   0.205,
+   0.17
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_21_photo",
+  "caption": "Something's sitting out the rain.",
+  "answer": "A tree frog, waiting out the rain.",
+  "alt": "Wet green leaves with a small green frog on one.",
+  "spot": [
+   0.79,
+   0.675,
+   0.12
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_22_photo",
+  "caption": "Look at the flowers.",
+  "answer": "An orchid mantis. It's dressed as a flower.",
+  "alt": "Pink orchids with a pink mantis shaped like a petal.",
+  "spot": [
+   0.66,
+   0.37,
+   0.16
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_23_photo",
+  "caption": "Check the stems.",
+  "answer": "A grasshopper, the color of dry straw.",
+  "alt": "Golden dry grass with a straw-colored grasshopper on a stem.",
+  "spot": [
+   0.22,
+   0.47,
+   0.2
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_24_photo",
+  "caption": "Look at the stump.",
+  "answer": "A potoo. It sits like a broken branch all day.",
+  "alt": "A rainforest stump with a grey bird perched on top like part of it.",
+  "spot": [
+   0.83,
+   0.16,
+   0.1
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_25_photo",
+  "caption": "Someone's in the grass.",
+  "answer": "A lioness. Just her ears and eyes.",
+  "alt": "Golden savanna grass with a lioness's head just showing.",
+  "spot": [
+   0.8,
+   0.62,
+   0.07
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_26_photo",
+  "caption": "Look at the seaweed.",
+  "answer": "A decorator crab. It wears the seaweed on purpose.",
+  "alt": "Colorful seaweed on a rock, with a crab covered in seaweed hiding in the middle.",
+  "spot": [
+   0.49,
+   0.52,
+   0.26
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_27_photo",
+  "caption": "Look at the rocks.",
+  "answer": "A stonefish. It looks exactly like a rock.",
+  "alt": "A reef floor of coral rubble, with a stonefish lying among the rocks.",
+  "spot": [
+   0.513,
+   0.545,
+   0.27
+  ]
+ },
+ {
+  "category": "hidden",
+  "type": "image",
+  "image": "hidden_28_photo",
+  "caption": "Look at the sand.",
+  "answer": "A horned lizard. It's dressed as the desert.",
+  "alt": "Pebbly desert sand, with a horned lizard lying flat in the middle.",
+  "spot": [
+   0.46,
+   0.555,
+   0.35
+  ]
  }
 ]
