@@ -33361,5 +33361,69 @@
    0.555,
    0.35
   ]
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Weather people say winter starts today. The calendar says the 21st. Pick whichever one comes with cocoa.",
+  "from": "2026-12-01",
+  "to": "2026-12-02",
+  "tag": "Winter"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "It's Giving Tuesday. Give one small thing today. Time counts.",
+  "from": "2026-12-01",
+  "to": "2026-12-01",
+  "tag": "Giving Tuesday"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "December. The last page of the year. No need to read it fast.",
+  "from": "2026-12-01",
+  "to": "2026-12-06",
+  "tag": "December"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Tonight New York switches on one very big tree. I'll be over here, being one small button.",
+  "from": "2026-12-02",
+  "to": "2026-12-02",
+  "tag": "Tree lighting"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "This week brings some of the earliest sunsets of the year. Not on the shortest day. The clock and the sun don't quite agree.",
+  "from": "2026-12-03",
+  "to": "2026-12-06",
+  "tag": "Early sunsets"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Up before dawn? Look east-southeast. A thin moon, bright Venus and a star called Spica are lined up.",
+  "from": "2026-12-04",
+  "to": "2026-12-05",
+  "tag": "Before dawn"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Championship weekend. I'm rooting for whoever's holding the dip.",
+  "from": "2026-12-04",
+  "to": "2026-12-05",
+  "tag": "Football"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Good news: Colorado gave wildlife their own crossings on a busy highway. Crashes with animals there fell about 90%. Elk now stroll over six lanes.",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "tag": "Good news"
  }
 ]
