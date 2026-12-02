@@ -11259,15 +11259,17 @@
   "category": "outfit",
   "type": "outfit",
   "outfit": "santa",
-  "from": "12-01",
-  "to": "12-26"
+  "from": "12-25",
+  "to": "12-26",
+  "text": "Merry Christmas. Santa hat's on. It's official."
  },
  {
   "category": "outfit",
   "type": "outfit",
-  "outfit": "snowcap",
+  "outfit": "ornament",
   "from": "12-27",
-  "to": "12-30"
+  "to": "12-30",
+  "text": "Christmas is over? Not on this button. Ornament season."
  },
  {
   "category": "outfit",
@@ -11412,6 +11414,251 @@
   "type": "outfit",
   "outfit": "dove",
   "from": "09-21"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "pizza",
+  "from": "02-09"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "wreath",
+  "from": "12-01",
+  "to": "12-07",
+  "text": "Wreath's up. Just the green for now. Check back next week."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "wreath",
+  "from": "12-08",
+  "to": "12-14",
+  "text": "Added berries. It's coming together."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "wreath",
+  "from": "12-15",
+  "to": "12-21",
+  "text": "Gold baubles now. I'm getting fancy."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "wreath",
+  "from": "12-22",
+  "to": "12-24",
+  "text": "Snow and a star on top. Almost time."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "snowglobe",
+  "from": "01-10",
+  "to": "01-12"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "snowman",
+  "from": "01-16",
+  "to": "01-18"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "daisy",
+  "from": "04-24",
+  "to": "04-29"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "ladybug",
+  "from": "05-10",
+  "to": "05-16"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "beachball",
+  "from": "06-22",
+  "to": "06-28"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "lifering",
+  "from": "07-01",
+  "to": "07-03"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "watermelon",
+  "from": "07-20",
+  "to": "07-26"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "sunflower",
+  "from": "08-20",
+  "to": "08-31"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "donut",
+  "from": "2027-06-04"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "clock",
+  "from": "2027-03-14"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "clock",
+  "from": "2027-11-07"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "eclipse",
+  "from": "2027-08-02"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "golf",
+  "from": "2027-04-08",
+  "to": "2027-04-11"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "mooncake",
+  "from": "2027-09-14"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "treerings",
+  "from": "2027-04-30"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "notes",
+  "from": "2027-03-29"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "notes",
+  "from": "2028-03-28"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "poppy",
+  "from": "11-11"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "papelpicado",
+  "from": "11-02"
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "strawberry",
+  "from": "02-27",
+  "text": "Strawberry Day. I'm the strawberry."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "turkey",
+  "from": "2026-11-26",
+  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "turkey",
+  "from": "2027-11-25",
+  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "turkey",
+  "from": "2028-11-23",
+  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "turkey",
+  "from": "2029-11-22",
+  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "turkey",
+  "from": "2030-11-28",
+  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "soldout",
+  "from": "2026-11-27",
+  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "soldout",
+  "from": "2027-11-26",
+  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "soldout",
+  "from": "2028-11-24",
+  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "soldout",
+  "from": "2029-11-23",
+  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "soldout",
+  "from": "2030-11-29",
+  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
+  "outfit": "catears",
+  "from": "08-08",
+  "text": "International Cat Day. I'm wearing ears. They already knew."
  },
  {
   "category": "think",
@@ -11641,144 +11888,6 @@
   "text": "Vesak honors the Buddha's birth, enlightenment and passing. Lanterns and lights fill the streets in many countries.",
   "from": "2027-05-20",
   "tag": "Vesak"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "pizza",
-  "from": "02-09"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "peppermint",
-  "from": "12-19",
-  "to": "12-21"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "ornament",
-  "from": "12-14",
-  "to": "12-18"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "wreath",
-  "from": "12-22",
-  "to": "12-24"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "snowglobe",
-  "from": "01-10",
-  "to": "01-12"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "snowman",
-  "from": "01-16",
-  "to": "01-18"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "daisy",
-  "from": "04-24",
-  "to": "04-29"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "ladybug",
-  "from": "05-10",
-  "to": "05-16"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "beachball",
-  "from": "06-22",
-  "to": "06-28"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "lifering",
-  "from": "07-01",
-  "to": "07-03"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "watermelon",
-  "from": "07-20",
-  "to": "07-26"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "sunflower",
-  "from": "08-20",
-  "to": "08-31"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "donut",
-  "from": "2027-06-04"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "clock",
-  "from": "2027-03-14"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "clock",
-  "from": "2027-11-07"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "eclipse",
-  "from": "2027-08-02"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "golf",
-  "from": "2027-04-08",
-  "to": "2027-04-11"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "mooncake",
-  "from": "2027-09-14"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "treerings",
-  "from": "2027-04-30"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "notes",
-  "from": "2027-03-29"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "notes",
-  "from": "2028-03-28"
  },
  {
   "category": "do",
@@ -16592,32 +16701,6 @@
   "text": "You check your phone to see the time.",
   "tag": "Plot twist",
   "answer": "You still don't know what time it is."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "poppy",
-  "from": "11-11"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "papelpicado",
-  "from": "11-02"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "hotcocoa",
-  "from": "12-13",
-  "text": "National Cocoa Day. I'm a mug of it."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "strawberry",
-  "from": "02-27",
-  "text": "Strawberry Day. I'm the strawberry."
  },
  {
   "category": "riddle",
@@ -28412,76 +28495,6 @@
   "tag": "Advice from the button"
  },
  {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "turkey",
-  "from": "2026-11-26",
-  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "turkey",
-  "from": "2027-11-25",
-  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "turkey",
-  "from": "2028-11-23",
-  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "turkey",
-  "from": "2029-11-22",
-  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "turkey",
-  "from": "2030-11-28",
-  "text": "Happy Thanksgiving. I dressed as a turkey. Pass the pie."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "soldout",
-  "from": "2026-11-27",
-  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "soldout",
-  "from": "2027-11-26",
-  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "soldout",
-  "from": "2028-11-24",
-  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "soldout",
-  "from": "2029-11-23",
-  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "soldout",
-  "from": "2030-11-29",
-  "text": "Black Friday. Sold out of stress. Fresh stock of calm."
- },
- {
   "category": "pause",
   "type": "pause",
   "text": "Full moon tonight. A supermoon, a little closer than usual. Look up once.",
@@ -31689,13 +31702,6 @@
   "text": "World Hello Day started in 1973. The idea: say hello to ten people. That's the whole holiday.",
   "from": "11-21",
   "tag": "Hello Day"
- },
- {
-  "category": "outfit",
-  "type": "outfit",
-  "outfit": "catears",
-  "from": "08-08",
-  "text": "International Cat Day. I'm wearing ears. They already knew."
  },
  {
   "category": "art",
