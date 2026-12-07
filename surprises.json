@@ -33433,6 +33433,78 @@
   "tag": "Good news"
  },
  {
+  "category": "pause",
+  "type": "pause",
+  "text": "Two weeks until the shortest day. No need to hurry toward it.",
+  "from": "2026-12-07",
+  "to": "2026-12-09",
+  "tag": "Shortest day"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Mid-December. The to-do list is long. I am not on it.",
+  "from": "2026-12-07",
+  "to": "2026-12-11",
+  "tag": "December"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Good news: the yellow-breasted bunting, a small songbird that lost up to 95% of its numbers, just moved off the critically endangered list. Trapping bans along its route helped.",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "tag": "Good news"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "New moon tonight. The sky is as dark as it gets. Look up anyway.",
+  "from": "2026-12-08",
+  "to": "2026-12-08",
+  "tag": "New moon"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Clear evening? Look high in the south around 6:30. That steady dot is Saturn.",
+  "from": "2026-12-09",
+  "to": "2026-12-12",
+  "tag": "Saturn"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Today the moon is as far from us as it gets this month. It comes back close for a supermoon just before Christmas.",
+  "from": "2026-12-11",
+  "to": "2026-12-11",
+  "tag": "Moon"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "The Geminids peak Sunday night. Most shooting stars come from comets. These come from an asteroid.",
+  "from": "2026-12-10",
+  "to": "2026-12-13",
+  "tag": "Geminids"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Tonight's the night for shooting stars. Go outside after 9, give your eyes 20 minutes, and just look up.",
+  "from": "2026-12-13",
+  "to": "2026-12-13",
+  "tag": "Geminids"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Football this afternoon. Shooting stars tonight. Busy Sunday for looking up.",
+  "from": "2026-12-13",
+  "to": "2026-12-13",
+  "tag": "Sunday"
+ },
+ {
   "category": "adlink",
   "type": "ad",
   "app": "flame",
