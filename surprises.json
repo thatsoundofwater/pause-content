@@ -33505,6 +33505,78 @@
   "tag": "Sunday"
  },
  {
+  "category": "pause",
+  "type": "pause",
+  "text": "The shooting stars peaked last night. If you slept through it, the sky isn't keeping score.",
+  "from": "2026-12-14",
+  "to": "2026-12-14",
+  "tag": "Geminids"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Good news: sei whales were hunted to about 15,000 by the 1970s. Now there are around 45,000, and they just moved off the endangered list.",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "tag": "Good news"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Half moon tonight. Officially it's called a first quarter. Nobody has ever explained this to me.",
+  "from": "2026-12-16",
+  "to": "2026-12-17",
+  "tag": "Half moon"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "On this day in 1903, the first airplane flight lasted 12 seconds. Everything since has been a longer version.",
+  "from": "2026-12-17",
+  "to": "2026-12-17",
+  "tag": "First flight"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Clear evening? Look south after dark. The moon has a small, steady neighbor. That's Saturn.",
+  "from": "2026-12-17",
+  "to": "2026-12-18",
+  "tag": "Moon and Saturn"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Two giant movies open on the same day. People are calling it Dunesday. I'll be here, at regular size.",
+  "from": "2026-12-18",
+  "to": "2026-12-20",
+  "tag": "Big movie weekend"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "College football playoffs start this weekend. Everyone has an opinion. I have one button.",
+  "from": "2026-12-18",
+  "to": "2026-12-19",
+  "tag": "Football"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Last Saturday before the holidays. Somewhere a parking lot is full. You don't have to be in it.",
+  "from": "2026-12-19",
+  "to": "2026-12-19",
+  "tag": "Saturday"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Tomorrow is the shortest day of the year. After that, the light comes back. A little more each day.",
+  "from": "2026-12-20",
+  "to": "2026-12-20",
+  "tag": "Solstice"
+ },
+ {
   "category": "adlink",
   "type": "ad",
   "app": "flame",
