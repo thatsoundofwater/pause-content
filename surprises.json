@@ -33587,5 +33587,69 @@
   "type": "ad",
   "app": "wait",
   "link": "https://apps.apple.com/app/id6833760502"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Good news: Brazil just made a new jaguar refuge in the Pantanal. It links up parks into one wild corridor bigger than Belgium.",
+  "from": "2026-12-22",
+  "to": "2026-12-27",
+  "tag": "Good news"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Tonight's full moon is the closest one since January 2018. About 221,667 miles away. Practically next door.",
+  "from": "2026-12-23",
+  "to": "2026-12-23",
+  "tag": "Supermoon"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Look east around sunset. The moon is extra big tonight. That's the whole plan.",
+  "from": "2026-12-23",
+  "to": "2026-12-24",
+  "tag": "Supermoon"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "The moon showed up big for Christmas Eve. Overachiever.",
+  "from": "2026-12-24",
+  "to": "2026-12-24",
+  "tag": "Supermoon"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Christmas Eve. Anything still unwrapped can be wrapped badly. It counts.",
+  "from": "2026-12-24",
+  "to": "2026-12-24",
+  "tag": "Christmas Eve"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Christmas Day: five NBA games, three NFL games, one couch. Pace yourself.",
+  "from": "2026-12-25",
+  "to": "2026-12-25",
+  "tag": "Christmas games"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "The day after Christmas. Leftovers for lunch. That's today's whole job.",
+  "from": "2026-12-26",
+  "to": "2026-12-26",
+  "tag": "Day after"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "The week between Christmas and New Year. Nobody knows what day it is. Me neither.",
+  "from": "2026-12-26",
+  "to": "2026-12-28",
+  "tag": "In-between week"
  }
 ]
