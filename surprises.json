@@ -21696,13 +21696,6 @@
  {
   "category": "art",
   "type": "image",
-  "image": "art_516_photo",
-  "caption": "The sky's showing off.",
-  "alt": "Northern lights over a snowy hill."
- },
- {
-  "category": "art",
-  "type": "image",
   "image": "art_517_photo",
   "caption": "Heading home.",
   "alt": "A flock of birds in a V over dusk clouds."
@@ -26708,23 +26701,9 @@
  {
   "category": "look",
   "type": "image",
-  "image": "sky_027_photo",
-  "caption": "Sky swirl.",
-  "alt": "Northern lights swirling into a spiral."
- },
- {
-  "category": "look",
-  "type": "image",
   "image": "sky_028_photo",
   "caption": "Turning above the giants.",
   "alt": "Star trails turning above giant redwood trees."
- },
- {
-  "category": "look",
-  "type": "image",
-  "image": "sky_029_photo",
-  "caption": "Color sky.",
-  "alt": "Soft pink and green aurora over a quiet fjord."
  },
  {
   "category": "look",
@@ -31304,13 +31283,6 @@
  {
   "category": "art",
   "type": "image",
-  "image": "art_857_photo",
-  "caption": "The sky showing off.",
-  "alt": "A thick painted aurora over a small snowy cabin."
- },
- {
-  "category": "art",
-  "type": "image",
   "image": "art_858_photo",
   "caption": "That's the whole painting.",
   "alt": "A few brown brush strokes of two people hugging."
@@ -33012,9 +32984,9 @@
   "answer": "A moth. Birch-bark camouflage.",
   "alt": "Birch bark with a pale moth hidden in its pattern.",
   "spot": [
-   0.73,
-   0.645,
-   0.12
+   0.79,
+   0.5,
+   0.228
   ]
  },
  {
@@ -33025,9 +32997,9 @@
   "answer": "A leaf-tailed gecko, flat against the bark.",
   "alt": "A mossy tree trunk with a gecko blending into the lichen.",
   "spot": [
-   0.234,
-   0.48,
-   0.3
+   0.697,
+   0.51,
+   0.298
   ]
  },
  {
@@ -33038,9 +33010,9 @@
   "answer": "A snowy owl. White on white.",
   "alt": "A snowy forest with a white owl hidden on a branch.",
   "spot": [
-   0.152,
-   0.132,
-   0.08
+   0.816,
+   0.48,
+   0.14
   ]
  },
  {
@@ -33051,9 +33023,9 @@
   "answer": "An arctic fox, curled up in the snow.",
   "alt": "A snowy hillside with a white fox asleep in a drift.",
   "spot": [
-   0.254,
-   0.645,
-   0.12
+   0.763,
+   0.37,
+   0.193
   ]
  },
  {
@@ -33064,9 +33036,9 @@
   "answer": "A flounder. Only its eyes give it away.",
   "alt": "A sandy seabed with a flat fish hidden in the sand.",
   "spot": [
-   0.74,
-   0.72,
-   0.25
+   0.737,
+   0.57,
+   0.338
   ]
  },
  {
@@ -33077,9 +33049,9 @@
   "answer": "A pygmy seahorse, about the size of a fingernail.",
   "alt": "Pink coral with a tiny pink seahorse clinging to it.",
   "spot": [
-   0.76,
-   0.25,
-   0.14
+   0.775,
+   0.45,
+   0.175
   ]
  },
  {
@@ -33090,9 +33062,9 @@
   "answer": "A nightjar, napping on the forest floor.",
   "alt": "Dry leaves on a forest floor with a bird hidden among them.",
   "spot": [
-   0.36,
-   0.52,
-   0.16
+   0.697,
+   0.4,
+   0.262
   ]
  },
  {
@@ -33103,9 +33075,9 @@
   "answer": "A snow leopard. Grey on grey.",
   "alt": "A rocky snowy mountainside with a snow leopard lying on the rocks.",
   "spot": [
-   0.78,
-   0.25,
-   0.1
+   0.841,
+   0.4,
+   0.245
   ]
  },
  {
@@ -33116,9 +33088,9 @@
   "answer": "A fawn, waiting for its mom.",
   "alt": "Tall golden grass at sunset with a fawn hidden in it.",
   "spot": [
-   0.78,
+   0.841,
    0.51,
-   0.1
+   0.262
   ]
  },
  {
@@ -33129,9 +33101,9 @@
   "answer": "A katydid. It even has leaf veins.",
   "alt": "Green leaves with a leaf-shaped insect among them.",
   "spot": [
-   0.23,
-   0.25,
-   0.2
+   0.723,
+   0.49,
+   0.262
   ]
  },
  {
@@ -33142,9 +33114,9 @@
   "answer": "A ptarmigan in its winter whites.",
   "alt": "Snowy mountain rocks with a white bird hidden among them.",
   "spot": [
-   0.77,
-   0.7,
-   0.1
+   0.802,
+   0.45,
+   0.175
   ]
  },
  {
@@ -33155,9 +33127,9 @@
   "answer": "A ghost crab, the color of the sand.",
   "alt": "A sunset beach with a sand-colored crab on the sand.",
   "spot": [
-   0.195,
-   0.53,
-   0.09
+   0.736,
+   0.57,
+   0.21
   ]
  },
  {
@@ -33168,9 +33140,9 @@
   "answer": "A dead-leaf butterfly. Wings closed, it's a leaf.",
   "alt": "Dry brown leaves with a butterfly shaped like a leaf.",
   "spot": [
-   0.83,
-   0.25,
-   0.15
+   0.736,
+   0.46,
+   0.227
   ]
  },
  {
@@ -33181,9 +33153,9 @@
   "answer": "A tawny frogmouth, pretending to be a branch.",
   "alt": "A grey branch with a bird that looks like part of it.",
   "spot": [
-   0.34,
-   0.225,
-   0.14
+   0.763,
+   0.43,
+   0.262
   ]
  },
  {
@@ -33194,9 +33166,9 @@
   "answer": "A chameleon. Green on green.",
   "alt": "Green leaves with a green chameleon on a branch.",
   "spot": [
-   0.8,
-   0.49,
-   0.15
+   0.723,
+   0.54,
+   0.298
   ]
  },
  {
@@ -33207,9 +33179,9 @@
   "answer": "A bittern. It points its beak up to look like a reed.",
   "alt": "Golden reeds with a striped bird standing among them.",
   "spot": [
-   0.34,
-   0.37,
-   0.22
+   0.264,
+   0.4,
+   0.227
   ]
  },
  {
@@ -33220,9 +33192,9 @@
   "answer": "A lynx, watching quietly.",
   "alt": "A snowy forest with a lynx lying among fallen branches.",
   "spot": [
-   0.26,
-   0.4,
-   0.09
+   0.788,
+   0.49,
+   0.227
   ]
  },
  {
@@ -33233,9 +33205,9 @@
   "answer": "An octopus. It can change color in under a second.",
   "alt": "A coral reef with an octopus blending into the rock.",
   "spot": [
-   0.78,
-   0.585,
-   0.25
+   0.749,
+   0.43,
+   0.315
   ]
  },
  {
@@ -33246,9 +33218,9 @@
   "answer": "A hare, lying flat and very still.",
   "alt": "A plowed brown field with a hare pressed into the soil.",
   "spot": [
-   0.215,
-   0.6,
-   0.1
+   0.802,
+   0.52,
+   0.245
   ]
  },
  {
@@ -33259,9 +33231,9 @@
   "answer": "A leafy sea dragon. Yes, it's a fish.",
   "alt": "Golden kelp underwater with a leafy sea dragon among it.",
   "spot": [
-   0.29,
-   0.205,
-   0.17
+   0.67,
+   0.4,
+   0.315
   ]
  },
  {
@@ -33272,9 +33244,9 @@
   "answer": "A tree frog, waiting out the rain.",
   "alt": "Wet green leaves with a small green frog on one.",
   "spot": [
-   0.79,
-   0.675,
-   0.12
+   0.828,
+   0.49,
+   0.193
   ]
  },
  {
@@ -33285,9 +33257,9 @@
   "answer": "An orchid mantis. It's dressed as a flower.",
   "alt": "Pink orchids with a pink mantis shaped like a petal.",
   "spot": [
-   0.66,
-   0.37,
-   0.16
+   0.775,
+   0.46,
+   0.21
   ]
  },
  {
@@ -33298,9 +33270,9 @@
   "answer": "A grasshopper, the color of dry straw.",
   "alt": "Golden dry grass with a straw-colored grasshopper on a stem.",
   "spot": [
-   0.22,
-   0.47,
-   0.2
+   0.775,
+   0.54,
+   0.21
   ]
  },
  {
@@ -33311,9 +33283,9 @@
   "answer": "A potoo. It sits like a broken branch all day.",
   "alt": "A rainforest stump with a grey bird perched on top like part of it.",
   "spot": [
-   0.83,
-   0.16,
-   0.1
+   0.762,
+   0.37,
+   0.227
   ]
  },
  {
@@ -33324,9 +33296,9 @@
   "answer": "A lioness. Just her ears and eyes.",
   "alt": "Golden savanna grass with a lioness's head just showing.",
   "spot": [
-   0.8,
-   0.62,
-   0.07
+   0.723,
+   0.51,
+   0.175
   ]
  },
  {
@@ -33337,9 +33309,9 @@
   "answer": "A decorator crab. It wears the seaweed on purpose.",
   "alt": "Colorful seaweed on a rock, with a crab covered in seaweed hiding in the middle.",
   "spot": [
-   0.49,
-   0.52,
-   0.26
+   0.225,
+   0.4,
+   0.262
   ]
  },
  {
@@ -33350,9 +33322,9 @@
   "answer": "A stonefish. It looks exactly like a rock.",
   "alt": "A reef floor of coral rubble, with a stonefish lying among the rocks.",
   "spot": [
-   0.513,
-   0.545,
-   0.27
+   0.671,
+   0.52,
+   0.298
   ]
  },
  {
@@ -33363,9 +33335,9 @@
   "answer": "A horned lizard. It's dressed as the desert.",
   "alt": "Pebbly desert sand, with a horned lizard lying flat in the middle.",
   "spot": [
-   0.46,
-   0.555,
-   0.35
+   0.697,
+   0.55,
+   0.315
   ]
  },
  {
