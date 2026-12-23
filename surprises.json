@@ -33543,5 +33543,383 @@
   "from": "2026-12-26",
   "to": "2026-12-28",
   "tag": "In-between week"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_asleep_photo",
+  "caption": "Tired. Happy. Home.",
+  "alt": "Kai and his golden retriever Star, asleep on the couch.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_bath_photo",
+  "caption": "Who's washing who?",
+  "alt": "Kai and his golden retriever Star, bath time.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_bike_photo",
+  "caption": "Look, no hands. Okay, one hand.",
+  "alt": "Kai and his golden retriever Star, on a bike ride.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_birthday_photo",
+  "caption": "Eyes closed. Star's wishing too.",
+  "alt": "Kai and his golden retriever Star, making a birthday wish.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_camping_photo",
+  "caption": "Best alarm clock ever.",
+  "alt": "Kai and his golden retriever Star, waking up at a campsite.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_car_window_photo",
+  "caption": "Same road. New clouds.",
+  "alt": "Kai and his golden retriever Star, looking out a car window.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_cave_photo",
+  "caption": "Found it. Whatever it is.",
+  "alt": "Kai and his golden retriever Star, exploring a cave.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_christmas_photo",
+  "caption": "Lights on the tree. Two faces in the glow.",
+  "alt": "Kai and his golden retriever Star, by a lit Christmas tree.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_crosswalk_photo",
+  "caption": "The city's loud. He's listening to something else.",
+  "alt": "Kai and his golden retriever Star, standing still on a busy crosswalk.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_fireflies_photo",
+  "caption": "Fireflies. One each.",
+  "alt": "Kai and his golden retriever Star, in a field of fireflies.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_fireworks_photo",
+  "caption": "Loud sky. Brave dog.",
+  "alt": "Kai and his golden retriever Star, watching fireworks.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_fishing_photo",
+  "caption": "Nothing's biting. Perfect.",
+  "alt": "Kai and his golden retriever Star, fishing off a dock.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_fort_photo",
+  "caption": "A fort. A flashlight. A best friend.",
+  "alt": "Kai and his golden retriever Star, inside a blanket fort.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_golden_field_photo",
+  "caption": "Meet Kai & Star.",
+  "alt": "Kai and his golden retriever Star, walking through a golden field.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_ice_cream_photo",
+  "caption": "One for me. One for you.",
+  "alt": "Kai and his golden retriever Star, sharing ice cream.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_kitchen_dance_photo",
+  "caption": "No music. Still dancing.",
+  "alt": "Kai and his golden retriever Star, dancing in the kitchen.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_kite_photo",
+  "caption": "Kite day. Star thinks she's helping.",
+  "alt": "Kai and his golden retriever Star, flying a kite.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_leaves_photo",
+  "caption": "Leaves everywhere. Best day ever.",
+  "alt": "Kai and his golden retriever Star, jumping in a pile of leaves.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_library_photo",
+  "caption": "The library is quiet. Both of them are reading. Sort of.",
+  "alt": "Kai and his golden retriever Star, reading in a library.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_lighthouse_photo",
+  "caption": "Someone's still awake out there.",
+  "alt": "Kai and his golden retriever Star, looking at a lighthouse at night.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_mailbox_photo",
+  "caption": "Waiting for a letter. Any letter.",
+  "alt": "Kai and his golden retriever Star, waiting by the mailbox.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_market_photo",
+  "caption": "He picked the apples. Star picked the bread.",
+  "alt": "Kai and his golden retriever Star, at a market.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_mist_walk_photo",
+  "caption": "Can't see far. Don't need to.",
+  "alt": "Kai and his golden retriever Star, walking in the mist.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_neon_rain_photo",
+  "caption": "Rain, neon, and a best friend.",
+  "alt": "Kai and his golden retriever Star, on a rainy neon street.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_painting_photo",
+  "caption": "Star helped. A lot.",
+  "alt": "Kai and his golden retriever Star, painting together.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_pancakes_photo",
+  "caption": "First one's always for Star.",
+  "alt": "Kai and his golden retriever Star, making pancakes.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_planting_photo",
+  "caption": "Plant it. Wait. Wait more.",
+  "alt": "Kai and his golden retriever Star, planting a seed.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_porch_photo",
+  "caption": "Grandpa's porch. Lemonade. No phones.",
+  "alt": "Kai and his golden retriever Star, on an old porch.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_puddle_photo",
+  "caption": "Puddle. Jump. Repeat.",
+  "alt": "Kai and his golden retriever Star, jumping in a puddle.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_road_photo",
+  "caption": "The road goes on. So do they.",
+  "alt": "Kai and his golden retriever Star, walking down a long road.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_rocket_photo",
+  "caption": "Somebody's going to the moon. He's got everything he needs right here.",
+  "alt": "Kai and his golden retriever Star, with a toy rocket.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_sandcastle_photo",
+  "caption": "Best castle on the beach.",
+  "alt": "Kai and his golden retriever Star, building a sandcastle.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_school_gate_photo",
+  "caption": "First day of school. Somebody's waiting at the gate.",
+  "alt": "Kai and his golden retriever Star, at the school gate.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_sledding_photo",
+  "caption": "Again. Again. Again.",
+  "alt": "Kai and his golden retriever Star, sledding.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_snow_cabin_photo",
+  "caption": "Cold outside. Warm inside soon.",
+  "alt": "Kai and his golden retriever Star, outside a snowy cabin.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_stars_window_photo",
+  "caption": "Every night. Same window. Same stars.",
+  "alt": "Kai and his golden retriever Star, looking at the stars from a window.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_storm_photo",
+  "caption": "Thunder. Nobody's scared. Okay, one of them is.",
+  "alt": "Kai and his golden retriever Star, watching a storm.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_tooth_photo",
+  "caption": "Lost a tooth. Found a reason to smile.",
+  "alt": "Kai and his golden retriever Star, grinning with a missing tooth.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_train_photo",
+  "caption": "The train is late. He doesn't mind.",
+  "alt": "Kai and his golden retriever Star, waiting on a train platform.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_truck_photo",
+  "caption": "Best seat in the house.",
+  "alt": "Kai and his golden retriever Star, in the back of a truck.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_vet_photo",
+  "caption": "He held her paw the whole time.",
+  "alt": "Kai and his golden retriever Star, at the vet.",
+  "tag": "Kai & Star",
+  "room": "gold"
+ },
+ {
+  "category": "art",
+  "type": "image",
+  "image": "kai_wave_photo",
+  "caption": "The ocean is big. They're not scared.",
+  "alt": "Kai and his golden retriever Star, at the edge of the ocean.",
+  "tag": "Kai & Star",
+  "room": "gold"
  }
 ]
