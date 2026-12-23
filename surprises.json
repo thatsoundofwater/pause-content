@@ -11448,6 +11448,13 @@
  {
   "category": "outfit",
   "type": "outfit",
+  "outfit": "moon",
+  "from": "2026-12-23",
+  "text": "Full moon today. A supermoon, even. I'm dressed as it. Go look tonight."
+ },
+ {
+  "category": "outfit",
+  "type": "outfit",
   "outfit": "wreath",
   "from": "12-22",
   "to": "12-24",
