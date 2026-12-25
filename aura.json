@@ -1,0 +1,2998 @@
+{
+ "version": 27,
+ "pools": {
+  "person": {
+   "positive": [
+    "knows a lot about nothing",
+    "definitely late nights, early mornings",
+    "credit score could buy a house today",
+    "can get you tickets to anything",
+    "texts back in under a minute",
+    "parallel parks first try",
+    "remembers everyone’s birthday",
+    "would survive the horror movie",
+    "has a signature drink",
+    "returns the cart every time",
+    "brings snacks nobody asked for",
+    "left the group chat and survived",
+    "answers unknown numbers. fearless.",
+    "knows the waiter by name",
+    "has a playlist for every mood",
+    "replaced the toilet paper roll",
+    "has a spreadsheet for their spreadsheets",
+    "never once lost a group project",
+    "knows every shortcut in town",
+    "can fix anything with a butter knife",
+    "gets free stuff without asking",
+    "always has a phone charger",
+    "has never forgotten a name",
+    "shows up early and acts like it’s normal",
+    "makes small talk with anyone. a gift.",
+    "has a “usual” at three different places",
+    "knows the wifi password everywhere",
+    "still has the receipt",
+    "grandma’s favorite. everybody knows it.",
+    "picks the perfect gift every time",
+    "walks into rooms like the music changes.",
+    "knows a guy for everything.",
+    "tips well. you can tell.",
+    "has never once been on hold for long.",
+    "has a signature scent and a signature walk.",
+    "the reason the group chat stays alive.",
+    "hits every green light.",
+    "gets free upgrades and doesn’t even ask.",
+    "the dog in every house likes them first.",
+    "looks like they own a boat.",
+    "would be the first one cast in the movie.",
+    "has a playlist for every mood and they’re all good.",
+    "can talk their way out of a parking ticket.",
+    "knows the bartender’s name. bartender knows theirs.",
+    "good at karaoke on purpose.",
+    "cashiers tell them their life story.",
+    "has never lost a game of uno. allegedly.",
+    "handwriting looks like a font.",
+    "would survive a reality show and win it.",
+    "radiating {color}. people notice.",
+    "{color} aura. that tracks."
+   ],
+   "negative": [
+    "said “you too” to the waiter",
+    "credit score starts with a 4",
+    "claps when the plane lands",
+    "says “let’s circle back” in real life",
+    "put the empty carton back in the fridge",
+    "laughs at their own texts before sending",
+    "has 4,000 unread emails",
+    "has 312 tabs open right now",
+    "says “on my way” from the shower",
+    "leaves voicemails. on purpose.",
+    "takes calls on speaker in public",
+    "replies “lol” to bad news",
+    "texts “k”",
+    "still uses the default ringtone",
+    "tips 10% and explains why",
+    "argues with the gps",
+    "uses “per my last email” as a weapon",
+    "watches videos out loud with no headphones",
+    "orders the same thing every time and still reads the menu",
+    "says “we” when their team wins",
+    "parks across two spots",
+    "leaves one second on the microwave",
+    "says “no offense” and then offends",
+    "pays for 9 streaming services, watches one",
+    "brings up their fantasy league unprompted",
+    "says “i’m 5 minutes away” from bed",
+    "walks slow in the middle of the hallway",
+    "puts the cart back halfway",
+    "still has a free trial from 2019",
+    "screenshots the whole conversation",
+    "microwaves fish at work.",
+    "sends voice memos that are 4 minutes long.",
+    "says “we should hang out” and means never.",
+    "still uses their ex’s netflix.",
+    "replies “lol” to serious texts.",
+    "claps when the plane lands.",
+    "leaves one bite of food and calls it full.",
+    "reply-alls. on purpose.",
+    "has 4,000 unread emails and is fine with it.",
+    "walks slow in the middle of the hallway.",
+    "has a “system” and it’s a pile.",
+    "puts the empty carton back in the fridge.",
+    "stands way too close in line.",
+    "says “i’m 5 minutes away” from the shower.",
+    "has 47 tabs open right now.",
+    "pays for everything with a gift card.",
+    "forgot it was their turn to pay. again.",
+    "tells the same story every time. same ending.",
+    "{color}. that explains a lot.",
+    "the aura came back {color}. sit with that.",
+    "the excuse has an excuse.",
+    "the drama has drama.",
+    "the plan b has a plan b.",
+    "the “on my way” has an “on my way.”"
+   ]
+  },
+  "group": {
+   "positive": [
+    "who are these people",
+    "one brain cell, on rotation",
+    "the waiter is already scared of this table",
+    "one of you is the reason there are rules now",
+    "would all give the same alibi",
+    "the group chat would end careers",
+    "planned a trip in 2019. still planning.",
+    "one of you is definitely the getaway driver",
+    "banned from at least one karaoke bar",
+    "this group has a villain origin story",
+    "someone here is famous in a small town",
+    "the cast of a heist movie, minus the plan",
+    "this table has never once been quiet",
+    "these people have a secret handshake",
+    "the kind of group that gets free dessert",
+    "would win trivia night on confidence alone",
+    "every one of you has a nickname",
+    "someone here is the group’s lawyer",
+    "would survive a zombie movie together. barely.",
+    "this group has a theme song",
+    "banned from board games at family gatherings",
+    "a reality show waiting to happen",
+    "one of you is definitely recording this",
+    "the friend group everyone wants to join",
+    "all on one streaming password",
+    "loud, in the best way",
+    "somebody here is the mom friend.",
+    "one of you blinked. you know who you are.",
+    "this group has been kicked out of somewhere.",
+    "one of you has the snacks. always.",
+    "the kind of group that closes the restaurant.",
+    "this photo is going in the wedding slideshow.",
+    "one of you says “one more drink.” every time.",
+    "would win any group costume contest.",
+    "someone here knows all the lyrics. loudly.",
+    "one of you is the designated driver. bless you.",
+    "this group shares one charger and zero regrets.",
+    "a full {color} lineup. rare.",
+    "group aura: {color}. it fits."
+   ],
+   "negative": [
+    "average credit score: under 400",
+    "one of you still owes someone $20",
+    "this group cannot pick a restaurant",
+    "45 minutes to take one photo",
+    "“we should do this more often.” you won’t.",
+    "someone here hasn’t paid for a meal since 2021",
+    "one of you has the group chat on mute",
+    "this group’s plans have a 4% success rate",
+    "nobody here knows whose car this is",
+    "one of you is about to cancel",
+    "the group chat is 90% memes and 10% excuses",
+    "someone here only came for the free food",
+    "nobody here can split a check",
+    "the quiet one is judging all of you",
+    "average bedtime: 3am",
+    "combined savings: $41",
+    "nobody here returned the tupperware",
+    "this group’s last plan died in the group chat",
+    "half of you were late. the other half lied about it.",
+    "someone here is wearing yesterday’s shirt",
+    "someone here still hasn’t venmo’d.",
+    "one of you blinked. it ruined it.",
+    "somebody here is the reason the plans fell through.",
+    "one of you ate the last slice and said nothing.",
+    "two of you are fighting in a group chat right now.",
+    "somebody’s mom is calling. ignore it.",
+    "one of you parked illegally to be here.",
+    "this group has six different photo opinions.",
+    "group aura: {color}. somebody dragged it down.",
+    "the group chat has a group chat.",
+    "the drama has drama. and a spinoff."
+   ]
+  },
+  "selfie": {
+   "positive": [
+    "brave of you to check",
+    "you already knew. we know you knew.",
+    "your credit score is a personality trait",
+    "you look like you have a 5-year plan",
+    "main character. obviously.",
+    "reads the whole recipe before starting",
+    "has a favorite seat in every coffee shop",
+    "checked your own aura. bold move.",
+    "you’re the friend who remembers the details",
+    "you’ve never been late to anything that mattered",
+    "carrying the whole timeline",
+    "you answer emails the same day. rare.",
+    "you’d be great on a podcast",
+    "you’ve never lost an argument with customer service",
+    "you know your coworkers’ coffee orders",
+    "you double-check the stove. respect.",
+    "you make the best playlists, and you know it",
+    "you’d survive a group project alone",
+    "you can find anything in a junk drawer",
+    "your plants are still alive",
+    "you remember where you parked",
+    "you text “home safe” every time",
+    "you actually read the manual",
+    "you bring the charger to the party",
+    "this angle was not an accident.",
+    "took 40 of these. this is the one.",
+    "the lighting is working overtime for you.",
+    "the front camera is in love.",
+    "face card never declines.",
+    "if this was a passport photo, they’d frame it.",
+    "main character, front camera edition.",
+    "you looked at yourself and said “yeah.”",
+    "this is the profile pic. trust.",
+    "the camera stopped judging and started admiring.",
+    "{color} looks good on you.",
+    "glowing {color}. obviously."
+   ],
+   "negative": [
+    "checked your aura before your credit score",
+    "checking your aura at work, aren’t you",
+    "you should be replying to that text",
+    "has 37 alarms set",
+    "opened this before the group chat",
+    "this is your fifth try, isn’t it",
+    "“one more episode” was 3 episodes ago",
+    "your camera roll is 80% screenshots",
+    "you’re 3 business days behind on everything",
+    "you practiced this face",
+    "you already took 4 of these",
+    "your screen time report is going to be loud",
+    "this was supposed to be a quick break",
+    "your boss is right behind you",
+    "you’ve been “about to start” for an hour",
+    "you have 3 voicemails you’ll never listen to",
+    "you said you’d go to bed early",
+    "you said “new year, new me” in march",
+    "the camera flinched",
+    "you keep moving that dentist appointment",
+    "front camera, back pain",
+    "you haven’t drunk water today.",
+    "your posture filed a complaint.",
+    "the front camera saw everything.",
+    "you look like a “forgot my password” email.",
+    "this angle is a cry for help.",
+    "you have a missed call you’re ignoring.",
+    "you’re in a group chat roasting you right now.",
+    "the lighting quit halfway through.",
+    "this selfie has a loading screen.",
+    "blink once if you need help.",
+    "{color}. on your face. in public.",
+    "the filter needs a filter.",
+    "the angle has an angle."
+   ]
+  },
+  "pet": {
+   "positive": [
+    "has never paid rent and doesn’t care",
+    "runs this household. everyone knows.",
+    "has more photos on your phone than you do",
+    "ignores everyone with total confidence",
+    "has a nickname for their nickname",
+    "would win a staring contest",
+    "has a better sleep schedule than you",
+    "the real owner of this house",
+    "gets more birthday posts than you do",
+    "has never paid a bill and never will",
+    "the actual owner of this house",
+    "never paid a bill. thriving.",
+    "too pure for this world",
+    "the internet would love this one",
+    "rent free in everyone’s heart",
+    "has more fans than you",
+    "famous on three different phones",
+    "the reason anyone visits",
+    "has never once had a bad photo",
+    "certified good. no notes.",
+    "10/10. would pet.",
+    "has a fan account. probably.",
+    "cuter than whatever you were doing",
+    "this face has gotten away with crimes",
+    "too powerful for this camera",
+    "the real head of the household",
+    "professional napper, pays in cuteness",
+    "the vibe of the whole home"
+   ],
+   "negative": [
+    "ate something weird today",
+    "judging you silently. constantly.",
+    "bad attitude, great life.",
+    "costs more to feed than you do",
+    "has committed crimes. many.",
+    "would eat this phone",
+    "looks like it just broke something",
+    "the face of someone who did it",
+    "guilty. no further questions.",
+    "plotting your downfall",
+    "you’re the pet, actually",
+    "definitely ate something it shouldn’t have",
+    "bit someone once. allegedly.",
+    "has a lawyer",
+    "the reason the couch looks like that",
+    "not sorry. never sorry.",
+    "the dog house has a dog house.",
+    "the chew toy has a chew toy."
+   ]
+  },
+  "pet.dog": {
+   "positive": [
+    "thinks every car ride is to the park",
+    "has never once held a grudge",
+    "tail does all the talking",
+    "greets you like you were gone a year",
+    "every walk is the best day of their life",
+    "has never had a bad day",
+    "would share their last treat with you",
+    "has never once been told no",
+    "a good boy, scientifically",
+    "would fight god for you",
+    "thinks you’re famous",
+    "every day is the best day",
+    "would carry the whole team",
+    "loves you more than your family does",
+    "the mailman’s worst enemy. hero.",
+    "believes in you, unconditionally",
+    "sit. stay. win.",
+    "would die for a tennis ball and you, in that order",
+    "a golden retriever in spirit. maybe body too.",
+    "pure serotonin with a tail",
+    "sleeps like they paid the mortgage"
+   ],
+   "negative": [
+    "ate a sock and has no regrets",
+    "barked at nothing for ten minutes",
+    "loyal until someone has cheese",
+    "has been scared of the vacuum since birth",
+    "barks at its own reflection",
+    "chased its tail and lost",
+    "scared of a plastic bag",
+    "rolled in something today",
+    "has a $300 toy collection and plays with a sock",
+    "would sell you out for one chip",
+    "has never once come when called",
+    "begging is a full-time job",
+    "afraid of the vacuum. and the dark. and you.",
+    "would sell you for a treat",
+    "ate homework. real homework.",
+    "the cheese got them again",
+    "scared of a leaf",
+    "one brain cell and it’s chasing a squirrel",
+    "licked something gross 5 minutes ago",
+    "has never seen the floor as off-limits",
+    "barks at the doorbell on tv",
+    "rolled in something. you’ll find out.",
+    "would leave with any stranger holding a hot dog",
+    "the zoomies are a cry for help",
+    "the leash is walking them",
+    "the dog house has a dog house.",
+    "the zoomies have zoomies."
+   ]
+  },
+  "pet.cat": {
+   "positive": [
+    "comes when called, on their own terms",
+    "ignored the $40 bed for a box",
+    "owns you, legally",
+    "has 9 lives and a plan for each",
+    "sits on the laptop during meetings. on purpose.",
+    "runs on 18 hours of sleep and spite",
+    "runs this house and you know it",
+    "has never been impressed by anything",
+    "elegant. dangerous. fluffy.",
+    "you were chosen. lucky you.",
+    "would win a staring contest against god",
+    "looks expensive",
+    "purrs like a tiny engine of approval",
+    "the landlord, basically",
+    "model behavior. allegedly.",
+    "has a better life than everyone in this house",
+    "an ancient being in a small body",
+    "knows things. won’t say."
+   ],
+   "negative": [
+    "plotting something. we all see it.",
+    "knocked it off the table to see what happens",
+    "3am zoomies, zero explanation",
+    "judging you right now. silently.",
+    "brought you a gift you did not want",
+    "knocked your drink off the table on purpose",
+    "3am zoomies, every night",
+    "pays zero rent",
+    "ignores you professionally",
+    "sat on the keyboard and sent an email",
+    "has a $300 toy collection and plays with a box",
+    "afraid of the vacuum. and cucumbers. and you.",
+    "would push you off a table for fun",
+    "thinks you’re the pet",
+    "has never once said thank you",
+    "would replace you with a heated blanket",
+    "looked at you and chose violence",
+    "sits in the box, ignores the gift",
+    "3am is their office hours",
+    "plotting. always plotting.",
+    "would eat your face. politely. later.",
+    "hates you, but in a cute way",
+    "staring at a ghost behind you right now",
+    "the vet knows them by name. not in a good way.",
+    "the attitude has an attitude.",
+    "the nap has a nap."
+   ]
+  },
+  "pet.exotic": {
+   "positive": [
+    "has never once asked how your day was",
+    "the landlord does not know about this",
+    "survived the dinosaurs and still here",
+    "unbothered since the ice age",
+    "might outlive all of us",
+    "the most interesting thing in this apartment",
+    "has a heated tank and a better life than you",
+    "conversation starter. conversation ender.",
+    "absolutely not a normal pet. respect.",
+    "the most interesting thing in this house",
+    "a conversation starter with legs. or no legs.",
+    "rare. rare aura too."
+   ],
+   "negative": [
+    "you named it Kevin and it does not care",
+    "your guests are not okay with this",
+    "has not blinked once",
+    "nobody asked for this pet",
+    "has escaped twice",
+    "the landlord doesn’t know",
+    "has no idea what’s going on",
+    "the vibe is “escaped the zoo”",
+    "looks like it knows a secret",
+    "cold-blooded. aura too."
+   ]
+  },
+  "food": {
+   "positive": [
+    "deserves its own photo shoot",
+    "this is somebody’s comfort food",
+    "chef’s kiss, scientifically",
+    "the first bite is going to be loud",
+    "somebody’s about to say “you have to try this”",
+    "a 2am decision, and a beautiful one",
+    "deserves a slow-motion shot",
+    "not sharing this. understandable.",
+    "portion size: generous. respect.",
+    "you’ll still be talking about this tomorrow",
+    "this has main character energy",
+    "chef’s kiss. literally.",
+    "this deserves a food critic",
+    "made with love or a lot of butter",
+    "the reason forks were invented",
+    "would cancel plans for this",
+    "plating: immaculate",
+    "this has a waitlist somewhere",
+    "comfort food with a degree",
+    "the fridge is proud",
+    "you’re about to have a good day",
+    "eat first. rate later.",
+    "michelin star energy, home kitchen budget"
+   ],
+   "negative": [
+    "this has been in the fridge since tuesday",
+    "three snacks pretending to be dinner",
+    "someone’s going to ask for a bite. say no.",
+    "the crumbs are going everywhere",
+    "you already ate half before the photo",
+    "the gordon ramsay of disappointment",
+    "looks like it was described to the cook",
+    "the microwave did its best",
+    "served lukewarm, emotionally",
+    "this is what “i can cook” looks like",
+    "seasoned with doubt",
+    "food? technically.",
+    "tastes like a group project",
+    "the plate is embarrassed",
+    "beige. all of it. beige.",
+    "cooked by someone who was distracted",
+    "the leftovers have leftovers."
+   ]
+  },
+  "food.sandwich": {
+   "positive": [],
+   "negative": [
+    "this sandwich has been through something"
+   ]
+  },
+  "food.salad": {
+   "positive": [],
+   "negative": [
+    "this salad is lettuce with a dream"
+   ]
+  },
+  "food.fries": {
+   "positive": [],
+   "negative": [
+    "the fries already gave up"
+   ]
+  },
+  "car": {
+   "positive": [
+    "road trip certified",
+    "200,000 miles and refuses to quit",
+    "has been to every drive-thru in the county",
+    "this car has a name. we can tell.",
+    "the car everyone calls for airport rides",
+    "never once ran out of gas",
+    "parallel parked on the first try",
+    "fast in all the wrong places",
+    "road trip ready",
+    "has never been keyed. yet.",
+    "clean enough to sell"
+   ],
+   "negative": [
+    "the low fuel light is a lifestyle",
+    "the check engine light is a lifestyle",
+    "the gas gauge says “it’ll be fine”",
+    "due for an oil change since spring",
+    "held together by stickers",
+    "sounds like a blender on the highway",
+    "last washed during a rainstorm"
+   ]
+  },
+  "room": {
+   "positive": [
+    "clean enough for surprise guests",
+    "the coziest spot in a 5-mile radius",
+    "the lighting in here is a choice. a good one.",
+    "great 2am talks happened in here",
+    "this room has a whole vibe",
+    "everything in here has a place"
+   ],
+   "negative": [
+    "the charger only works at one angle",
+    "there’s a floor in here somewhere",
+    "something in here is still blinking 12:00",
+    "smells like a candle trying its best",
+    "the dust has a lease here",
+    "the mess has a mess.",
+    "the laundry pile has a laundry pile.",
+    "the dust bunnies have dust bunnies."
+   ]
+  },
+  "view": {
+   "positive": [
+    "this view doesn’t need you",
+    "somebody’s about to post this with no caption",
+    "you’ll think about this in a meeting next week",
+    "this is a phone wallpaper now",
+    "nature is showing off again",
+    "no filter could improve this",
+    "your camera roll needed this",
+    "a screensaver, but real",
+    "free therapy. just look.",
+    "you’ll take 40 photos and keep 1",
+    "this view has never had a bad day",
+    "somebody will propose here someday",
+    "the camera doesn’t deserve this",
+    "screensaver material",
+    "this view has a better life than you",
+    "wallpaper. immediately.",
+    "nature showing off",
+    "postcard energy",
+    "you can hear this picture",
+    "the sky did that for free"
+   ],
+   "negative": [
+    "the photo will not do this justice",
+    "the view is great. the wind is not.",
+    "the photo won’t look like this",
+    "thumb in the corner energy",
+    "the view is fine. the photographer, though.",
+    "nature on its off day",
+    "this view needs a filter and a hug",
+    "you had to be there. we weren’t."
+   ]
+  },
+  "anything": {
+   "positive": [
+    "this is somebody’s favorite thing",
+    "underrated. deeply underrated.",
+    "doing its best, and it shows",
+    "quietly holding everything together",
+    "would survive the apocalypse",
+    "the room would feel empty without it",
+    "built different",
+    "one of a kind. probably.",
+    "the most reliable thing in this room",
+    "belongs in a museum",
+    "has never once let anyone down",
+    "humble. iconic. present.",
+    "mysterious, and it knows it",
+    "the camera respects this.",
+    "unbothered. in its lane.",
+    "main character of wherever this is",
+    "unbothered. moisturized. inanimate.",
+    "would win a staring contest. no eyes. still wins.",
+    "has the confidence of a $90 candle.",
+    "this thing has never apologized for anything.",
+    "lowkey carrying the whole room.",
+    "a 10 in a room full of 6s.",
+    "walked so everything else could run.",
+    "if this had a podcast, it’d have 2 million listeners.",
+    "has a better work-life balance than you.",
+    "quietly famous.",
+    "knows exactly what it did.",
+    "would get picked first in gym class.",
+    "has a five-year plan. it’s on track.",
+    "definitely has a waitlist.",
+    "the only thing here with its life together.",
+    "the landlord would never.",
+    "main character, no audition.",
+    "gets compliments it doesn’t even need.",
+    "would absolutely survive a group project.",
+    "tasteful. mysterious. probably expensive.",
+    "has never been on read.",
+    "vibes immaculate. reasons unknown.",
+    "it’s giving “i woke up like this.”",
+    "silent, but you can tell it’s winning.",
+    "this deserves its own lighting.",
+    "on its third glow-up and still going.",
+    "low maintenance, high impact.",
+    "looks like it pays its taxes early.",
+    "emotionally available. somehow.",
+    "the plot armor on this is crazy.",
+    "if confidence were a shape, it’s this.",
+    "never once been the problem.",
+    "has a fan club. you’re in it now.",
+    "this has rizz and no mouth.",
+    "doesn’t chase. attracts.",
+    "protected at all costs.",
+    "standing on business.",
+    "the universe made this on purpose.",
+    "would 100% get the aux.",
+    "no notes. genuinely.",
+    "it’s the quiet ones you have to watch.",
+    "was cool before cool was invented.",
+    "this thing has a skincare routine.",
+    "would get the last slice and nobody would mind.",
+    "too powerful to be left unsupervised.",
+    "would survive a reboot. probably the sequel too.",
+    "the shelf it’s on feels honored.",
+    "humble about it, which is the flex.",
+    "a legend in its own zip code.",
+    "would never text “k.”",
+    "radiating {color} energy. the camera can’t explain it.",
+    "certified {color}. we don’t make the rules.",
+    "{color}? in this economy?",
+    "the aura said {color} and didn’t blink.",
+    "pure {color}. that’s rare.",
+    "{color} on a weekday? respect.",
+    "came back {color}. the camera is impressed.",
+    "{color}, the good kind.",
+    "the main character has a main character. it’s this.",
+    "the glow has a glow.",
+    "the drip has drip."
+   ],
+   "negative": [
+    "nobody remembers buying this",
+    "has no idea why it’s here",
+    "did not need to exist",
+    "the camera is confused, and so are we",
+    "this is a choice",
+    "giving ‘free with purchase’",
+    "junk drawer energy",
+    "returned within 30 days",
+    "assembled without instructions",
+    "the clearance rack called",
+    "probably on a recall list",
+    "a gift you’re forced to keep",
+    "has the aura of a waiting room.",
+    "the dust on this has dust.",
+    "it’s fine. that’s the review. it’s fine.",
+    "the vibe is “hold music.”",
+    "looks like it owes somebody money.",
+    "would lose an argument to a pigeon.",
+    "has the energy of a group project nobody did.",
+    "3 stars. would not recommend.",
+    "the camera tried. the camera is tired.",
+    "this has been on sale for six years.",
+    "looks like a “before” picture.",
+    "giving terms and conditions.",
+    "lost a fight with gravity.",
+    "the free sample of an aura.",
+    "smells like a gas station, probably.",
+    "would get left on read by a bot.",
+    "looks like the end of a long shift.",
+    "this is what “we have it at home” means.",
+    "nobody’s favorite, not even its own.",
+    "the energy of a phone at 2%.",
+    "exists purely to be tripped over.",
+    "this has never been invited anywhere.",
+    "spiritually, a parking ticket.",
+    "the off-brand version of itself.",
+    "you can hear the elevator music.",
+    "this got picked last. by itself.",
+    "one more year and it’s vintage. not yet.",
+    "has a 404 aura.",
+    "would cancel plans and not even text.",
+    "buffering. still buffering.",
+    "looks like it forgot its password.",
+    "the aura equivalent of a soggy fry.",
+    "giving “reply all” by accident.",
+    "has the vibe of a meeting that could’ve been an email.",
+    "it tried a new look. it didn’t work.",
+    "made the room 2% worse.",
+    "loud for no reason.",
+    "tax season energy.",
+    "this is the wifi password nobody can read.",
+    "the camera needs a minute.",
+    "lost to a screensaver.",
+    "looks like a “sorry for the wait.”",
+    "on its last life.",
+    "a side quest nobody asked for.",
+    "the free trial ended. so did the aura.",
+    "this is “new phone, who dis” energy.",
+    "filed under “miscellaneous.”",
+    "looks like it gets lost in the mail.",
+    "{color}. we’re so sorry.",
+    "came back {color}. that’s a warning.",
+    "{color}. the camera is concerned.",
+    "{color}, the bad kind.",
+    "the aura is {color}. we checked twice.",
+    "{color} energy. not a compliment.",
+    "the backup plan has a backup plan.",
+    "the side quest has a side quest.",
+    "the clearance rack sent this back.",
+    "the waiting room has a waiting room.",
+    "even the shadow looks tired.",
+    "the junk drawer has a junk drawer."
+   ]
+  },
+  "duel": {
+   "positive": [
+    "it wasn’t close.",
+    "no appeals.",
+    "the camera has spoken.",
+    "respectfully.",
+    "the loser is typing…",
+    "science.",
+    "somebody’s going home quiet.",
+    "screenshot this.",
+    "decided in 1.8 seconds.",
+    "the crowd goes mild.",
+    "this will be brought up at thanksgiving.",
+    "the scoreboard doesn’t lie.",
+    "one of you is checking the math.",
+    "not even a debate.",
+    "the camera picked a side.",
+    "one of you peaked in high school.",
+    "you both lost, one of you just lost less.",
+    "call your lawyer.",
+    "screenshot it. it’s real now.",
+    "that one’s going in the group chat.",
+    "rematch? sure. it won’t help.",
+    "respectfully, lol.",
+    "somebody’s walking home.",
+    "it’s giving fatality.",
+    "the aura gap is visible from space.",
+    "one of you needs to sit down.",
+    "the loser is pretending they didn’t care.",
+    "an upset? no. expected.",
+    "the ref has left the building.",
+    "victory, served cold.",
+    "a moment of silence for the loser.",
+    "this friendship will never be the same.",
+    "the camera felt that one.",
+    "history was made. sadly.",
+    "clean sweep.",
+    "one of you is about to say “best of 3.”",
+    "the vibes were checked. one of you failed."
+   ],
+   "negative": []
+  },
+  "legendary.up": {
+   "positive": [
+    "the camera needs a minute.",
+    "aura too high. please step back.",
+    "this has never happened before.",
+    "screenshot this. nobody will believe you.",
+    "the scale broke. that's on you."
+   ],
+   "negative": []
+  },
+  "legendary.down": {
+   "positive": [],
+   "negative": [
+    "the camera refuses.",
+    "we don’t talk about this one.",
+    "the app would like to leave.",
+    "aura not found.",
+    "error: vibes missing."
+   ]
+  },
+  "reroll": {
+   "positive": [],
+   "negative": [
+    "re-rolling is a red flag.",
+    "the aura has already been read. let it go.",
+    "asking again won’t change it.",
+    "the camera remembers.",
+    "rerolls are for video games.",
+    "same thing, worse score."
+   ]
+  },
+  "time.late": {
+   "positive": [
+    "still up. respect.",
+    "3am energy, fully charged.",
+    "the night shift salutes you."
+   ],
+   "negative": [
+    "should be asleep. we both know it.",
+    "one more scroll became 400."
+   ]
+  },
+  "time.monday": {
+   "positive": [
+    "made it out of bed on a monday. respect."
+   ],
+   "negative": [
+    "monday tax.",
+    "running on one coffee.",
+    "monday got you already."
+   ]
+  },
+  "time.friday": {
+   "positive": [
+    "weekend energy detected.",
+    "friday night aura hits different.",
+    "already has plans. good."
+   ],
+   "negative": [
+    "already planning to cancel plans."
+   ]
+  },
+  "time.sunday": {
+   "positive": [
+    "sunday reset energy."
+   ],
+   "negative": [
+    "sunday scaries detected.",
+    "forgot about monday until right now."
+   ]
+  },
+  "season.thanksgiving": {
+   "positive": [
+    "survived the family group chat.",
+    "seconds and thirds. respect.",
+    "brought the good dish, not the store-bought one."
+   ],
+   "negative": [
+    "brought store-bought rolls.",
+    "already asleep on the couch."
+   ]
+  },
+  "season.christmas": {
+   "positive": [
+    "gift wrapping skills: elite.",
+    "on the nice list, barely.",
+    "matching pajamas energy."
+   ],
+   "negative": [
+    "regifted something. we know.",
+    "still hasn’t taken down last year’s lights."
+   ]
+  },
+  "season.newyear": {
+   "positive": [
+    "new year, same main character.",
+    "resolution: unbothered."
+   ],
+   "negative": [
+    "already broke the resolution.",
+    "wrote the wrong year on something."
+   ]
+  },
+  "thing": {
+   "positive": [
+    "this {thing} has main character energy",
+    "the most confident {thing} in the building",
+    "this {thing} has a five-year plan",
+    "this {thing} has never had a bad day",
+    "elite {thing} behavior",
+    "this {thing} knows something we don’t",
+    "certified {thing} of the year",
+    "this {thing} has fans",
+    "this {thing} pays its taxes on time",
+    "the {thing} everyone’s talking about",
+    "this {thing} doesn’t need your approval",
+    "respect the {thing}"
+   ],
+   "negative": [
+    "this {thing} has seen better days",
+    "this {thing} has a complicated past",
+    "this {thing} is going through something",
+    "nobody remembers buying this {thing}",
+    "this {thing} is giving clearance rack",
+    "nobody asked for this {thing}",
+    "this {thing} was a gift. you can tell.",
+    "this {thing} owes somebody money",
+    "this {thing} is one bad day from the trash"
+   ]
+  },
+  "tech": {
+   "positive": [
+    "the real brains of this operation",
+    "fully charged energy",
+    "runs smoother than your mornings",
+    "worth every penny. probably.",
+    "top of the line. for now."
+   ],
+   "negative": [
+    "the warranty expired years ago",
+    "the box is still in a closet somewhere",
+    "you own three of these for some reason",
+    "one drop away from a new one"
+   ]
+  },
+  "plant": {
+   "positive": [
+    "thriving out of spite",
+    "gets more attention than your texts",
+    "photosynthesizing like a pro",
+    "the only one in here getting enough sun",
+    "a plant parent’s pride and joy",
+    "has never once complained"
+   ],
+   "negative": [
+    "one forgotten watering away from a crisis",
+    "this plant has trust issues",
+    "plastic? we won’t tell.",
+    "being watered with guilt",
+    "fake plant energy",
+    "surviving despite you"
+   ]
+  },
+  "clothing": {
+   "positive": [
+    "fit check: passed",
+    "drip detected",
+    "worn with full confidence",
+    "this was not on sale and it shows",
+    "the details are doing a lot"
+   ],
+   "negative": [
+    "fit check: pending appeal",
+    "the receipt is still in a drawer somewhere",
+    "clearance rack survivor",
+    "still has the tag on. you’re returning it.",
+    "bought it for one event. never again."
+   ]
+  },
+  "drink": {
+   "positive": [
+    "hydration with main character energy",
+    "this sip is going to be loud",
+    "the perfect temperature, somehow",
+    "staying hydrated like a professional",
+    "refreshing. suspiciously refreshing.",
+    "hydrated and dangerous",
+    "sip of excellence",
+    "a drink with a personality",
+    "the cup is lucky",
+    "refreshing. emotionally too."
+   ],
+   "negative": [
+    "this is the third one today",
+    "watered down energy",
+    "this is your fourth one today",
+    "half full, half forgotten",
+    "you’ll leave this somewhere and never find it",
+    "that drink has been sitting there since tuesday",
+    "more ice than drink",
+    "a drink with no plan",
+    "flat. like the vibe."
+   ]
+  },
+  "loser": {
+   "positive": [],
+   "negative": [
+    "took the L",
+    "never had a chance",
+    "outranked. publicly.",
+    "needs a minute",
+    "aura in debt",
+    "check back next year",
+    "it’s not you. it is.",
+    "practice round",
+    "should’ve stayed home",
+    "aura on layaway",
+    "audibly embarrassed",
+    "deleting the app",
+    "get them next time",
+    "lost to that?",
+    "sat this one out",
+    "lost to a coin flip, basically",
+    "go touch grass",
+    "log off",
+    "it’s ok. it’s not ok.",
+    "sit this one out",
+    "the camera saw that",
+    "lost on home turf",
+    "silver medal in a 2 person race",
+    "the L is permanent",
+    "delete this. we’ll wait.",
+    "you can blame the lighting",
+    "not your day. or year.",
+    "demoted",
+    "benched",
+    "you had one job",
+    "run it back. it won’t help.",
+    "the group chat already knows",
+    "a learning experience",
+    "respectfully: no",
+    "second place is first loser",
+    "defeated by a stranger",
+    "it was close. for you.",
+    "emotional damage",
+    "sent to the shadow realm",
+    "fell off. live."
+   ]
+  },
+  "loser.pet": {
+   "positive": [],
+   "negative": [
+    "lost to a pet",
+    "outranked by an animal",
+    "the pet knew",
+    "lost to something that eats off the floor",
+    "it can’t even read",
+    "lost to someone who can’t read",
+    "outscored by someone who licks themselves",
+    "the pet is the main character now",
+    "lost to something that sleeps 16 hours a day",
+    "the pet pays no rent and still won",
+    "ranked below the animal. officially.",
+    "the pet didn’t even try",
+    "lost to something that barks at mail",
+    "demoted to pet’s assistant",
+    "the pet will never let you forget this"
+   ]
+  },
+  "duel.roles": {
+   "positive": [
+    "main character|side character",
+    "texts back|leaves you on read",
+    "the friend who drives|the friend who needs a ride",
+    "the plan|the reason it got cancelled",
+    "pays the bill|“i’ll get you next time”",
+    "the group photo|the one with eyes closed",
+    "early|“on my way”",
+    "the aux|skips every song",
+    "remembers birthdays|remembers the day after",
+    "the ceo|the intern",
+    "the headliner|the opening act",
+    "the original|the knockoff",
+    "gold medal|participation trophy",
+    "the boss|“per my last email”",
+    "the hype|the vibe killer",
+    "answers the phone|lets it ring",
+    "the chef|the microwave",
+    "the movie|the sequel nobody asked for",
+    "five-star review|“it was fine”",
+    "the playlist|the ringtone",
+    "the lead singer|the tambourine",
+    "wifi password|no signal",
+    "the main event|the commercial break",
+    "dessert|the side salad",
+    "the alarm|the snooze button",
+    "the one with snacks|the one who eats your snacks",
+    "has a 401k|has a vape",
+    "drinks water|drinks “water”",
+    "the uber|throws up in the uber",
+    "answers the phone|texts “wyd” instead",
+    "knows the wifi password|asks for it every time",
+    "the receipt|the “i’ll venmo you”",
+    "the hype man|the one who needs hyping",
+    "clean car|lives in their car",
+    "early|“omw” from bed",
+    "the dj|requests nickelback",
+    "the boss|hides in the bathroom on the clock",
+    "the backup plan|the reason we need one",
+    "the brains|the vibes",
+    "remembers your birthday|remembers it the day after",
+    "the designated driver|the reason we need one",
+    "the sequel|the straight-to-dvd sequel",
+    "good credit|good vibes, bad credit",
+    "does the dishes|“lets them soak”",
+    "the main course|the side salad",
+    "the sauce|the plain toast",
+    "folds laundry|lives out of the dryer",
+    "the plot|the plot hole",
+    "buys the round|disappears for the round",
+    "airplane mode|47 notifications",
+    "the moon|the street light",
+    "hydrated|running on monster",
+    "reads the terms|accepts all cookies",
+    "the playlist|the ad between songs"
+   ],
+   "negative": []
+  },
+  "group.superlatives": {
+   "positive": [
+    "most likely to be late",
+    "owes everyone $20",
+    "only here for the food",
+    "plans everything",
+    "the designated driver",
+    "still on the free trial",
+    "replies in 3–5 days",
+    "took this photo",
+    "muted the group chat",
+    "the reason we’re late",
+    "brought nothing",
+    "main character",
+    "the quiet one",
+    "asked for the wifi",
+    "“5 minutes away”",
+    "hasn’t paid yet",
+    "leaves early",
+    "won’t share fries",
+    "the group therapist",
+    "forgot it was today",
+    "has the aux",
+    "just got here",
+    "the backup plan",
+    "still has your hoodie",
+    "needs a nap",
+    "the plus one",
+    "1% battery",
+    "talks on speaker",
+    "mom’s favorite",
+    "the hype man",
+    "already left",
+    "“i’m down” then cancels",
+    "knows everyone’s business",
+    "the snack budget",
+    "picks the restaurant",
+    "never picks the restaurant",
+    "most likely to go viral by accident",
+    "forgets the plan, shows up anyway",
+    "has 10 screen time hours",
+    "will cry at the wedding first",
+    "owns a ring light",
+    "has a podcast idea",
+    "in charge of the aux",
+    "would survive the horror movie",
+    "knows everyone at the party",
+    "last one to leave"
+   ],
+   "negative": []
+  },
+  "season.halloween": {
+   "positive": [
+    "costume budget: unlimited.",
+    "main character of the haunted house.",
+    "gives out full-size candy bars.",
+    "the scariest thing here is how good this aura is."
+   ],
+   "negative": [
+    "dressed as “tired.”",
+    "gives out raisins.",
+    "the costume is just a hat.",
+    "scared of the fog machine."
+   ]
+  },
+  "season.halloween.pet": {
+   "positive": [
+    "costume: tolerated.",
+    "cutest thing at the party."
+   ],
+   "negative": [
+    "did not agree to this costume.",
+    "scared of the doorbell all night."
+   ]
+  },
+  "season.valentines": {
+   "positive": [
+    "somebody’s valentine. clearly.",
+    "rose-delivery energy.",
+    "heart-eyes certified."
+   ],
+   "negative": [
+    "valentine’s plans: microwave dinner.",
+    "sent a “wyd” at 11pm.",
+    "bought the card at the gas station."
+   ]
+  },
+  "season.july4": {
+   "positive": [
+    "grill master energy.",
+    "firework-level aura."
+   ],
+   "negative": [
+    "lit one sparkler and called it a show.",
+    "the dog hates you right now."
+   ]
+  },
+  "season.taxday": {
+   "positive": [
+    "filed early. who are you?"
+   ],
+   "negative": [
+    "filing an extension. again.",
+    "a shoebox of receipts is not a system."
+   ]
+  },
+  "season.pauseday": {
+   "positive": [
+    "11:11. make a wish.",
+    "the universe noticed.",
+    "pause day aura: peaceful."
+   ],
+   "negative": [
+    "wished for more aura. didn’t work."
+   ]
+  },
+  "season.christmas.pet": {
+   "positive": [
+    "on the nice list. obviously."
+   ],
+   "negative": [
+    "already knocked over the tree."
+   ]
+  },
+  "time.morning": {
+   "positive": [
+    "up early. suspicious.",
+    "sunrise aura. rare."
+   ],
+   "negative": [
+    "hasn’t had coffee yet. careful.",
+    "alarm snoozed 6 times."
+   ]
+  },
+  "time.lunch": {
+   "positive": [
+    "lunch break aura: elite.",
+    "out of office, mentally."
+   ],
+   "negative": [
+    "eating at the desk again.",
+    "the lunch break is 9 minutes long."
+   ]
+  },
+  "time.lunch.food": {
+   "positive": [
+    "lunch break, well spent.",
+    "this lunch has a good aura."
+   ],
+   "negative": [
+    "desk lunch. sad desk lunch.",
+    "leftovers, round three."
+   ]
+  },
+  "time.work": {
+   "positive": [
+    "checking aura on the clock. respect.",
+    "productive. sort of."
+   ],
+   "negative": [
+    "supposed to be working right now.",
+    "this meeting could have been an email."
+   ]
+  },
+  "time.saturday": {
+   "positive": [
+    "saturday energy. untouchable.",
+    "no alarm today. you can tell."
+   ],
+   "negative": [
+    "already wasted half of saturday.",
+    "saturday chores are winning."
+   ]
+  },
+  "date.payday": {
+   "positive": [
+    "payday aura: rich for 48 hours.",
+    "direct deposit hit. you can tell."
+   ],
+   "negative": [
+    "payday, and it’s already gone.",
+    "the bills got there first."
+   ]
+  },
+  "date.friday13": {
+   "positive": [
+    "immune to bad luck. somehow."
+   ],
+   "negative": [
+    "friday the 13th claimed this one.",
+    "bad luck has entered the chat.",
+    "walked under a ladder today."
+   ]
+  },
+  "hint.time.late": {
+   "positive": [
+    "it’s late. check one anyway.",
+    "3am aura check. bold."
+   ],
+   "negative": []
+  },
+  "hint.time.morning": {
+   "positive": [
+    "early aura check. point at anything."
+   ],
+   "negative": []
+  },
+  "hint.time.monday": {
+   "positive": [
+    "monday. aura levels low. tap."
+   ],
+   "negative": []
+  },
+  "hint.time.lunch": {
+   "positive": [
+    "lunch break? rate your lunch."
+   ],
+   "negative": []
+  },
+  "hint.time.work": {
+   "positive": [
+    "on the clock? rate a coworker."
+   ],
+   "negative": []
+  },
+  "hint.time.friday": {
+   "positive": [
+    "friday night. rate the crew."
+   ],
+   "negative": []
+  },
+  "hint.time.saturday": {
+   "positive": [
+    "saturday. rate anything."
+   ],
+   "negative": []
+  },
+  "hint.time.sunday": {
+   "positive": [
+    "sunday scaries? check your aura."
+   ],
+   "negative": []
+  },
+  "hint.date.payday": {
+   "positive": [
+    "payday. aura’s up. tap."
+   ],
+   "negative": []
+  },
+  "hint.date.friday13": {
+   "positive": [
+    "friday the 13th. good luck."
+   ],
+   "negative": []
+  },
+  "hint.season.halloween": {
+   "positive": [
+    "rate a costume."
+   ],
+   "negative": []
+  },
+  "hint.season.thanksgiving": {
+   "positive": [
+    "rate the plate. or the family."
+   ],
+   "negative": []
+  },
+  "hint.season.christmas": {
+   "positive": [
+    "rate the tree. or the ugly sweater."
+   ],
+   "negative": []
+  },
+  "hint.season.newyear": {
+   "positive": [
+    "new year, new aura. tap."
+   ],
+   "negative": []
+  },
+  "hint.season.valentines": {
+   "positive": [
+    "rate your valentine. carefully."
+   ],
+   "negative": []
+  },
+  "hint.season.july4": {
+   "positive": [
+    "rate the grill master."
+   ],
+   "negative": []
+  },
+  "hint.season.pauseday": {
+   "positive": [
+    "11:11. make a wish. then tap."
+   ],
+   "negative": []
+  },
+  "hint.season.taxday": {
+   "positive": [
+    "taxes due. aura check first."
+   ],
+   "negative": []
+  },
+  "view.sunset": {
+   "positive": [
+    "golden hour did you a favor.",
+    "the sky is showing off for you.",
+    "this sunset should charge admission.",
+    "sunset so good it doesn’t need a filter.",
+    "the sun clocked out in style.",
+    "main character lighting, free of charge.",
+    "golden hour said “you’re welcome”",
+    "the sun did that on purpose"
+   ],
+   "negative": [
+    "the sunset is doing all the work.",
+    "you’re missing it by filming it.",
+    "this sunset has 400 photos already.",
+    "13 seconds of sunset, 45 minutes of posting.",
+    "the 6th sunset in your camera roll this week",
+    "the sunset is doing all the work"
+   ]
+  },
+  "view.beach": {
+   "positive": [
+    "vacation mode: activated.",
+    "the ocean approved this message.",
+    "out of office energy.",
+    "the waves are clapping for you."
+   ],
+   "negative": [
+    "sand in places for 3 business days.",
+    "forgot the sunscreen. it’s coming.",
+    "the seagull is plotting something.",
+    "this beach has a $40 parking fee."
+   ]
+  },
+  "view.city": {
+   "positive": [
+    "skyline aura: expensive.",
+    "the city that never sleeps saw you.",
+    "rooftop energy.",
+    "the lights came on for you.",
+    "the city looks better from up here"
+   ],
+   "negative": [
+    "rent here costs a kidney.",
+    "one of these windows is still on a work call.",
+    "traffic sounds included.",
+    "somebody’s honking right now.",
+    "this view is mostly a parking lot"
+   ]
+  },
+  "view.mountains": {
+   "positive": [
+    "peak aura. literally.",
+    "the mountains are not impressed. you are.",
+    "fresh air, expensive boots.",
+    "summit energy.",
+    "worth the walk up here"
+   ],
+   "negative": [
+    "you drove most of the way up.",
+    "calves will file a complaint tomorrow.",
+    "no signal up here. good luck.",
+    "took the photo, skipped the hike."
+   ]
+  },
+  "view.sky": {
+   "positive": [
+    "the sky picked a good outfit today.",
+    "clouds are showing off.",
+    "a rainbow? suspicious amounts of luck.",
+    "this sky is doing too much",
+    "the clouds rehearsed this",
+    "the sky is showing off for you specifically"
+   ],
+   "negative": [
+    "it’s just sky. we checked.",
+    "looking up to avoid a conversation.",
+    "the clouds look like your ex.",
+    "“the sky looks crazy rn” energy. it’s just clouds."
+   ]
+  },
+  "view.night": {
+   "positive": [
+    "the stars came out for this one.",
+    "night sky aura: unreal.",
+    "the universe is very big and you’re very cool."
+   ],
+   "negative": [
+    "the phone can’t capture it. we tried.",
+    "it’s 1am and you’re outside. why.",
+    "the moon has seen better photos.",
+    "the moon won’t fit in the photo. you’ll try anyway."
+   ]
+  },
+  "view.snow": {
+   "positive": [
+    "snow day energy.",
+    "the world looks freshly ironed.",
+    "peaceful. cold, but peaceful."
+   ],
+   "negative": [
+    "already slipped once today.",
+    "the car is under there somewhere.",
+    "your toes left an hour ago."
+   ]
+  },
+  "view.water": {
+   "positive": [
+    "the water is calm and so are you.",
+    "nature’s screensaver.",
+    "lake life aura."
+   ],
+   "negative": [
+    "one of these rocks is slippery. you know which.",
+    "the mosquitos have found you.",
+    "waterfall, and you still forgot to drink water."
+   ]
+  },
+  "view.green": {
+   "positive": [
+    "touched grass. aura restored.",
+    "nature called and you answered.",
+    "the trees are cheering quietly."
+   ],
+   "negative": [
+    "went outside for the photo only.",
+    "allergies: activated.",
+    "there’s a bug on you. probably."
+   ]
+  },
+  "text": {
+   "positive": [
+    "texting game: certified.",
+    "replies fast. suspicious.",
+    "this conversation has main character energy.",
+    "the group chat would approve.",
+    "texts back in full sentences. rare."
+   ],
+   "negative": [
+    "this should have been a phone call.",
+    "someone is typing a paragraph right now. it’s not good.",
+    "nobody in this chat is okay.",
+    "this is going to the group chat. we know.",
+    "the vibes in this thread are not vibing."
+   ]
+  },
+  "text.read": {
+   "positive": [
+    "read receipts on. fearless."
+   ],
+   "negative": [
+    "left on read. respectfully.",
+    "read at 3:14 pm. still nothing.",
+    "“read.” the loudest word in english."
+   ]
+  },
+  "text.k": {
+   "positive": [
+    "“k” and meant it. powerful."
+   ],
+   "negative": [
+    "replied “k” to a paragraph.",
+    "“k.” the coldest letter.",
+    "“ok” with a period. somebody’s in trouble."
+   ]
+  },
+  "text.lol": {
+   "positive": [
+    "actually laughed. rare."
+   ],
+   "negative": [
+    "“lol” but did not laugh.",
+    "typed “lmao”, face did not move."
+   ]
+  },
+  "text.wyd": {
+   "positive": [],
+   "negative": [
+    "“wyd” at this hour? bold.",
+    "“wyd” is not a plan."
+   ]
+  },
+  "text.uup": {
+   "positive": [],
+   "negative": [
+    "“u up?” we see you.",
+    "nothing good happens after a “u up”."
+   ]
+  },
+  "text.talk": {
+   "positive": [],
+   "negative": [
+    "“we need to talk.” nobody breathe.",
+    "“can we talk” energy. everyone panic."
+   ]
+  },
+  "text.sorry": {
+   "positive": [
+    "apologized like an adult. rare."
+   ],
+   "negative": [
+    "“my bad” is not an apology.",
+    "said sorry 4 times. still in trouble."
+   ]
+  },
+  "text.question": {
+   "positive": [],
+   "negative": [
+    "asked 6 questions. got 0 answers.",
+    "this is an interview, not a conversation."
+   ]
+  },
+  "text.double": {
+   "positive": [
+    "double texted with confidence."
+   ],
+   "negative": [
+    "double texted. bold.",
+    "triple text. no notes. just concern.",
+    "talking to yourself with extra steps."
+   ]
+  },
+  "text.essay": {
+   "positive": [
+    "wrote a whole essay. respect."
+   ],
+   "negative": [
+    "sent a paragraph. got a thumbs up back.",
+    "this message needed a table of contents."
+   ]
+  },
+  "text.dry": {
+   "positive": [],
+   "negative": [
+    "dry texter detected.",
+    "one-word replies. a desert.",
+    "this chat has the energy of a receipt."
+   ]
+  },
+  "building": {
+   "positive": [
+    "architecture aura: expensive.",
+    "this building has main character energy.",
+    "the architect ate.",
+    "built different. literally.",
+    "this building knows it’s photogenic."
+   ],
+   "negative": [
+    "this building has seen things.",
+    "the parking situation here is a crime.",
+    "looks better in the brochure.",
+    "giving “renovation coming soon” since forever.",
+    "the fire exit is decorative."
+   ]
+  },
+  "building.home": {
+   "positive": [
+    "home sweet aura.",
+    "the welcome mat means it.",
+    "dream house energy.",
+    "the hoa is jealous.",
+    "porch light aura: warm."
+   ],
+   "negative": [
+    "zillow says it’s worth more than it is.",
+    "the hoa has notes.",
+    "the walls are thin. everyone knows your business.",
+    "the landlord will fix it. eventually.",
+    "the neighbor’s dog has opinions about you.",
+    "one of these windows has been open since 2019."
+   ]
+  },
+  "building.landmark": {
+   "positive": [
+    "tourist aura: certified.",
+    "history called. it approves.",
+    "postcard energy.",
+    "this landmark is the main character today."
+   ],
+   "negative": [
+    "3,000 people took this exact photo today.",
+    "the gift shop is the real attraction.",
+    "stood here 10 seconds, took 40 photos.",
+    "you paid $28 to look at this."
+   ]
+  },
+  "building.spots": {
+   "positive": [
+    "the best snacks in town. no notes.",
+    "regular status: achieved.",
+    "they know your order here."
+   ],
+   "negative": [
+    "you said you were “just looking.”",
+    "went in for one thing. left with nine.",
+    "the receipt is longer than your arm.",
+    "gas station sushi energy."
+   ]
+  },
+  "building.grind": {
+   "positive": [
+    "clocked in. aura intact.",
+    "the hardest working building on the block.",
+    "productivity aura: high."
+   ],
+   "negative": [
+    "this building has 400 meetings happening right now.",
+    "flashbacks.",
+    "the vending machine ate a dollar here.",
+    "the wifi in there is a myth.",
+    "one of these windows has been open since 2019."
+   ]
+  },
+  "drink.coffee": {
+   "positive": [
+    "the barista put love in this",
+    "ordered with full confidence",
+    "fancy straw energy",
+    "the barista knows your name. and your order.",
+    "liquid personality",
+    "the reason anyone talks to you before 10",
+    "bean juice of the gods",
+    "caffeine with a purpose"
+   ],
+   "negative": [
+    "the barista spelled your name wrong on purpose",
+    "$7 for ice",
+    "the ice already melted. you took too long.",
+    "costs more than lunch",
+    "coffee #4. we’re worried.",
+    "your heartbeat is visible",
+    "half milk, half sugar, zero coffee"
+   ]
+  },
+  "drink.night": {
+   "positive": [
+    "cheers to that.",
+    "the night just got better.",
+    "this round’s on you. respectfully.",
+    "the night is young. you are not.",
+    "cheers to bad decisions",
+    "this drink has a plan for you"
+   ],
+   "negative": [
+    "this is not your first one.",
+    "tomorrow-you is already mad.",
+    "the group chat will hear about this.",
+    "tomorrow is going to hurt",
+    "this drink texts your ex",
+    "hydrate. please."
+   ]
+  },
+  "time.morning.drink": {
+   "positive": [
+    "morning fuel: acquired.",
+    "starting the day right."
+   ],
+   "negative": [
+    "breakfast of champions, allegedly.",
+    "first sip of the day and it’s this?"
+   ]
+  },
+  "time.morning.drink.coffee": {
+   "positive": [
+    "coffee number one. the important one."
+   ],
+   "negative": [
+    "coffee number three and it’s 8am."
+   ]
+  },
+  "food.meal": {
+   "positive": [
+    "worth the 45-minute wait",
+    "someone’s grandma made this. you can tell.",
+    "this plate has a story",
+    "ordered with full confidence",
+    "the leftovers will be even better",
+    "somebody seasoned this with love",
+    "a close-your-eyes kind of meal",
+    "the sauce is carrying this whole plate",
+    "your food is getting cold for this photo",
+    "the crunch alone is worth it",
+    "a meal that hugs you back",
+    "you earned this",
+    "the itis is coming",
+    "grandma would approve"
+   ],
+   "negative": [
+    "microwaved for 3 minutes, still cold in the middle",
+    "the menu photo lied",
+    "somebody forgot the salt",
+    "looked better on the menu",
+    "the delivery fee cost more than the food",
+    "this was supposed to be meal prep",
+    "the leftovers are judging you",
+    "the chef was having a day",
+    "somebody’s dad made this and it shows",
+    "leftovers of leftovers",
+    "this meal has a sad backstory",
+    "meal prep from last sunday. it’s thursday."
+   ]
+  },
+  "food.sweet": {
+   "positive": [
+    "sweet tooth: fully activated.",
+    "dessert first. respect.",
+    "this is a reward. you earned it.",
+    "sugar rush incoming.",
+    "dessert first. always.",
+    "the sugar rush is worth it",
+    "sweet. like, aggressively sweet.",
+    "dentists hate this one trick"
+   ],
+   "negative": [
+    "“just one bite” became four.",
+    "hiding this from the kids.",
+    "the sugar crash is already scheduled.",
+    "one bite and you’re a toddler again",
+    "your dentist just felt a chill",
+    "sugar crash loading…"
+   ]
+  },
+  "season.halloween.food.sweet": {
+   "positive": [
+    "full-size candy energy.",
+    "the good candy, finally."
+   ],
+   "negative": [
+    "the candy nobody wants.",
+    "raisins in disguise."
+   ]
+  },
+  "season.christmas.food.sweet": {
+   "positive": [
+    "cookie plate for santa: approved."
+   ],
+   "negative": [
+    "fruitcake. nobody asked."
+   ]
+  },
+  "season.thanksgiving.food.meal": {
+   "positive": [
+    "plate built like a tetris master.",
+    "thanksgiving plate, structurally sound."
+   ],
+   "negative": [
+    "dry turkey energy.",
+    "the cranberry sauce still has can ridges."
+   ]
+  },
+  "tech.screen": {
+   "positive": [
+    "has seen every one of your searches",
+    "knows your passwords better than you do",
+    "the group chat lives here",
+    "survived three software updates. barely."
+   ],
+   "negative": [
+    "47 tabs open. minimum.",
+    "one crack away from a new one",
+    "still on last year’s update",
+    "the charger only works at one angle",
+    "37% battery, no charger",
+    "cracked screen since 2022",
+    "update postponed 41 times",
+    "storage almost full, forever"
+   ]
+  },
+  "clothing.outfit": {
+   "positive": [
+    "the outfit did the talking",
+    "pressed, steamed, and ready"
+   ],
+   "negative": [
+    "worn two days in a row. we know.",
+    "outfit of someone who overslept",
+    "wrinkled, but confident"
+   ]
+  },
+  "clothing.shoes": {
+   "positive": [
+    "these have seen things",
+    "fresh out the box energy",
+    "the laces are doing a lot"
+   ],
+   "negative": [
+    "these have walked through things",
+    "the creases tell a story",
+    "one bad puddle from retirement"
+   ]
+  },
+  "room.bed": {
+   "positive": [
+    "someone made the bed. respect.",
+    "the pillows are arranged on purpose",
+    "smells like clean laundry",
+    "you could nap here instantly"
+   ],
+   "negative": [
+    "there’s a chair in here that’s just for clothes",
+    "3 cups on the nightstand, minimum",
+    "the laundry is folded, technically, in a pile",
+    "this room is 40% hoodies",
+    "the bed is made. the closet is not.",
+    "the chair has clothes on it",
+    "the floor is a closet"
+   ]
+  },
+  "room.kitchen": {
+   "positive": [
+    "the fridge is organized. by label.",
+    "this kitchen has cooked some memories"
+   ],
+   "negative": [
+    "the junk drawer has a junk drawer",
+    "someone left one dish in the sink. on purpose.",
+    "the leftovers in there are a science project"
+   ]
+  },
+  "room.desk": {
+   "positive": [
+    "this desk gets real work done",
+    "big ideas happened at this desk",
+    "every cord has a place"
+   ],
+   "negative": [
+    "the to-do list has a to-do list",
+    "one more monitor and it’s mission control",
+    "the sticky notes have sticky notes.",
+    "the to-do list has a to-do list."
+   ]
+  },
+  "room.living": {
+   "positive": [
+    "this room has a reading chair that gets used",
+    "a candle is burning and it’s working",
+    "the bookshelf is mostly for show, and it works",
+    "the vacuum lines are still visible. respect."
+   ],
+   "negative": [
+    "the couch has a you-shaped dent",
+    "the remote is missing. again."
+   ]
+  },
+  "ride": {
+   "positive": [
+    "two wheels, zero worries.",
+    "built for the long way home.",
+    "wind in the face energy.",
+    "faster than traffic. every time.",
+    "two wheels, zero worries",
+    "the wind does your hair now",
+    "faster than traffic and it knows it"
+   ],
+   "negative": [
+    "the chain is making a sound.",
+    "the tire’s been low since summer.",
+    "rode it once. it’s been a coat rack since.",
+    "the chain is about to quit",
+    "leg day, every day, forever",
+    "one pothole away from a story"
+   ]
+  },
+  "stuff": {
+   "positive": [
+    "this is somebody’s favorite.",
+    "does its job. quietly. perfectly.",
+    "has been through a lot. still here.",
+    "underrated. deeply underrated.",
+    "the most reliable thing in the room.",
+    "would be missed. immediately."
+   ],
+   "negative": [
+    "nobody remembers buying this.",
+    "has seen better days.",
+    "is one bad day from the trash.",
+    "there are three more of these somewhere.",
+    "lives in the wrong place on purpose.",
+    "the junk drawer has a junk drawer.",
+    "the clutter has clutter.",
+    "the pile has a pile."
+   ]
+  },
+  "stuff.office": {
+   "positive": [
+    "big ideas start here.",
+    "organized. suspiciously organized.",
+    "the to-do list is winning today."
+   ],
+   "negative": [
+    "half the pages are doodles.",
+    "the pen ran out at the worst time.",
+    "borrowed and never returned. by you."
+   ]
+  },
+  "stuff.kitchen": {
+   "positive": [
+    "has fed a lot of people.",
+    "the good one. everybody fights over it."
+   ],
+   "negative": [
+    "was in the sink for three days.",
+    "nobody admits who used this last."
+   ]
+  },
+  "stuff.tools": {
+   "positive": [
+    "fixed things you didn’t know were broken.",
+    "handy. literally."
+   ],
+   "negative": [
+    "the instructions are still in the box.",
+    "used once, for the wrong job."
+   ]
+  },
+  "stuff.toys": {
+   "positive": [
+    "played with love. you can tell.",
+    "the favorite. the others know it."
+   ],
+   "negative": [
+    "stepped on at 2am. never forgotten.",
+    "missing one very important piece."
+   ]
+  },
+  "stuff.sports": {
+   "positive": [
+    "game day energy.",
+    "has scored a few. allegedly."
+   ],
+   "negative": [
+    "bought for a new year’s resolution.",
+    "the dust says it’s been a while."
+   ]
+  },
+  "stuff.music": {
+   "positive": [
+    "the neighbors have heard this. a lot.",
+    "main character of the band."
+   ],
+   "negative": [
+    "knows one song. plays it every time.",
+    "still out of tune. still loved."
+   ]
+  },
+  "stuff.bathroom": {
+   "positive": [
+    "fresh. clean. respected."
+   ],
+   "negative": [
+    "running low and nobody’s buying more.",
+    "the last person used it all."
+   ]
+  },
+  "car.inside": {
+   "positive": [
+    "the aux cord is in good hands",
+    "this car has heard your best singing",
+    "still smells new somehow",
+    "the cupholders have seen things",
+    "the music in here is always too good",
+    "carries 3 chargers and a blanket, just in case",
+    "the seat is set perfectly. don’t touch it.",
+    "this car has never once judged you",
+    "has a drive-thru order memorized",
+    "the aux is in good hands",
+    "new car smell, still",
+    "cleanest inside in the parking lot"
+   ],
+   "negative": [
+    "the backseat is basically a closet",
+    "14 empty water bottles in here, minimum",
+    "there are fries under the seat from 2023",
+    "smells like old fries in there",
+    "the backseat is a storage unit",
+    "the aux cord only works at an angle",
+    "the check engine light is just decoration",
+    "the tire pressure light has been on for months",
+    "there are fries under the seat. old fries.",
+    "the back seat is a storage unit",
+    "the cupholder has a sticky past",
+    "27 receipts and a single sock",
+    "the trash bag has trash in it. and around it.",
+    "the receipts have receipts."
+   ]
+  },
+  "car.outside": {
+   "positive": [
+    "has a parking-ticket immune system",
+    "parks perfectly, every time",
+    "clean enough for a first date",
+    "survived a road trip with 5 people",
+    "looks fast standing still",
+    "the wash was worth it",
+    "shines like it knows you’re looking",
+    "the parking lot’s favorite",
+    "turns heads at red lights"
+   ],
+   "negative": [
+    "one hubcap short of a full set",
+    "parallel parked in 9 tries",
+    "the dent has a story. it’s not a good one.",
+    "needs a wash. the dust has a name.",
+    "parked like nobody else exists",
+    "one dent, one story",
+    "parked over the line. twice.",
+    "the bird targeted this one personally"
+   ]
+  },
+  "again": {
+   "positive": [
+    "this again? fine. it’s still good.",
+    "you’re on a streak. the camera noticed.",
+    "same thing, same energy. respect.",
+    "the camera remembers. it’s still impressed."
+   ],
+   "negative": [
+    "this again? we get it.",
+    "the camera is starting to recognize you.",
+    "we’ve seen this. we have notes.",
+    "you’re just pointing it at the same stuff now."
+   ]
+  },
+  "again.selfie": {
+   "positive": [
+    "another selfie? fine. you look good.",
+    "the front camera wants a break. it still likes you."
+   ],
+   "negative": [
+    "another selfie? we get it.",
+    "the front camera is tired of you.",
+    "selfie #3. the camera needs air."
+   ]
+  },
+  "again.pet": {
+   "positive": [
+    "more pet? yes. always yes.",
+    "the pet can stay. forever.",
+    "you can keep doing this. we don’t mind."
+   ],
+   "negative": [
+    "the pet is asking for a fee now.",
+    "the pet did not consent to round 3."
+   ]
+  },
+  "again.food": {
+   "positive": [
+    "still hungry? same."
+   ],
+   "negative": [
+    "just eat it already.",
+    "it’s getting cold while you do this.",
+    "the food is waiting. so are we."
+   ]
+  },
+  "again.drink": {
+   "positive": [],
+   "negative": [
+    "it’s still a drink. drink it.",
+    "the ice is melting while you do this."
+   ]
+  },
+  "again.person": {
+   "positive": [
+    "same person, still a menace. in the good way."
+   ],
+   "negative": [
+    "leave them alone. they’ve been rated.",
+    "they’re starting to feel watched."
+   ]
+  },
+  "score.low": {
+   "positive": [
+    "barely registered. the camera blinked.",
+    "positive, technically.",
+    "a participation trophy, but in aura.",
+    "on the board. barely.",
+    "the aura is loading. slowly.",
+    "small but honest.",
+    "not much, but it’s a start.",
+    "it counts. we checked."
+   ],
+   "negative": []
+  },
+  "score.high": {
+   "positive": [
+    "the camera had to sit down.",
+    "a number this big needs a permit.",
+    "you broke something. the scale, probably.",
+    "this is going on the leaderboard of life.",
+    "stupid amounts of aura.",
+    "call your mom. this is big.",
+    "the decimals had to move.",
+    "certified big deal."
+   ],
+   "negative": []
+  },
+  "score.mild": {
+   "positive": [],
+   "negative": [
+    "barely negative. just a little off.",
+    "a small L. walk it off.",
+    "negative, but the camera feels bad about it.",
+    "close to zero. like the effort.",
+    "a rounding error of an L."
+   ]
+  },
+  "score.brutal": {
+   "positive": [],
+   "negative": [
+    "the camera needs therapy now.",
+    "the aura left. it’s not coming back.",
+    "we’ve never seen numbers like this. we’re scared.",
+    "this score has its own documentary.",
+    "rock bottom found a basement.",
+    "an L this big has gravity.",
+    "the aura filed for bankruptcy.",
+    "no recovery from this. sorry."
+   ]
+  },
+  "tree": {
+   "positive": [
+    "has been standing here longer than your relationship.",
+    "never once complained about the weather.",
+    "the squirrels pay rent here.",
+    "certified shade provider.",
+    "grounded. literally.",
+    "has seen things. says nothing.",
+    "older than your whole family tree.",
+    "free oxygen, no subscription.",
+    "the birds gave it 5 stars.",
+    "stood through every storm. still here.",
+    "branching out. respect.",
+    "tall, quiet, and dependable. rare.",
+    "the neighborhood’s oldest resident.",
+    "photosynthesis on a professional level."
+   ],
+   "negative": [
+    "drops leaves on your car on purpose.",
+    "the reason the gutters look like that.",
+    "one strong wind away from a lawsuit.",
+    "has a branch with your name on it.",
+    "sap everywhere. no apology.",
+    "the squirrels are running a business in there.",
+    "blocks the sunset and the wifi.",
+    "shed everything and called it “fall.”",
+    "leaning. we see it.",
+    "the birds use this as a bathroom.",
+    "rooted in drama.",
+    "bark worse than its bite."
+   ]
+  },
+  "clothing.watch": {
+   "positive": [
+    "watch game louder than the person wearing it",
+    "checks the time just so you’ll see it",
+    "this watch has a better credit score than you",
+    "the wrist is doing all the talking",
+    "tick-tock, that’s the sound of money",
+    "didn’t ask the time. answered anyway.",
+    "this watch walked in before you did",
+    "sleeves get rolled up for this one",
+    "the watch pays rent here",
+    "wrist so loud the room went quiet"
+   ],
+   "negative": [
+    "bought the watch. still late.",
+    "this watch has never been late. you have.",
+    "checks it every 5 minutes. goes nowhere.",
+    "the battery died and so did the vibe",
+    "looks expensive from far away",
+    "great watch. same old excuses.",
+    "it tells time. that’s it. that’s the review.",
+    "wearing it like a bracelet, honestly",
+    "47 notifications, 0 places to be",
+    "the watch is fine. the wrist needs work."
+   ]
+  },
+  "idk": {
+   "positive": [
+    "idk what this is but it’s winning",
+    "no clue what i’m looking at. strong vibes though.",
+    "can’t name it. respect it anyway.",
+    "unidentified, but certified.",
+    "i’m guessing… but i’m guessing high.",
+    "idk. but you know.",
+    "whatever this is, it’s doing great",
+    "couldn’t tell you what it is. could tell you it’s rich.",
+    "mystery object. main character energy.",
+    "no idea. big aura.",
+    "no clue what this is. ten out of ten anyway.",
+    "the camera said “huh?” and still gave points",
+    "idk what you’re holding but hold it higher",
+    "unknown object. known winner.",
+    "i’ve never seen this before and i’m impressed",
+    "not sure what this is. sure it’s expensive.",
+    "idk but it looks like it pays taxes",
+    "this is either art or garbage. leaning art.",
+    "can’t read it. can feel it.",
+    "no idea. great energy though.",
+    "idk what this is but it walked in like it owns the place",
+    "i’m guessing it’s important",
+    "whatever it is, it’s got a fan club",
+    "mystery item. premium vibes.",
+    "idk. sounds like a you problem. a good one."
+   ],
+   "negative": [
+    "idk what this is and neither do you",
+    "can’t identify it. can identify the bad vibes.",
+    "i’m guessing… and i’m guessing no.",
+    "idk. but you know.",
+    "unidentified and unbothered. unfortunately.",
+    "whatever this is, it needs to go",
+    "no clue. still a no.",
+    "mystery object. mystery smell.",
+    "couldn’t tell you what it is. could tell you it’s mid.",
+    "idk what this is but put it back",
+    "idk what this is but my phone got scared",
+    "no clue what this is. don’t send it to me again.",
+    "i’m guessing it’s from the back of a drawer",
+    "unknown object. known problem.",
+    "the camera blinked twice. that’s a no.",
+    "idk what this is but it owes me money",
+    "not sure what this is. sure it smells.",
+    "this is either art or garbage. leaning garbage.",
+    "can’t read it. don’t want to.",
+    "no idea. bad idea though.",
+    "idk what this is but it’s giving expired",
+    "i’m guessing it fell off something",
+    "whatever it is, it’s been in the car too long",
+    "mystery item. throw it out.",
+    "idk. and honestly? we good."
+   ]
+  }
+ },
+ "seasons": [
+  {
+   "key": "season.thanksgiving",
+   "start": "11-20",
+   "end": "11-30",
+   "chance": 0.3
+  },
+  {
+   "key": "season.christmas",
+   "start": "12-18",
+   "end": "12-26",
+   "chance": 0.3
+  },
+  {
+   "key": "season.newyear",
+   "start": "12-30",
+   "end": "01-02",
+   "chance": 0.35
+  },
+  {
+   "key": "season.halloween",
+   "start": "10-24",
+   "end": "10-31",
+   "chance": 0.3
+  },
+  {
+   "key": "season.valentines",
+   "start": "02-10",
+   "end": "02-14",
+   "chance": 0.3
+  },
+  {
+   "key": "season.july4",
+   "start": "07-01",
+   "end": "07-05",
+   "chance": 0.3
+  },
+  {
+   "key": "season.taxday",
+   "start": "04-10",
+   "end": "04-15",
+   "chance": 0.25
+  },
+  {
+   "key": "season.pauseday",
+   "start": "11-11",
+   "end": "11-11",
+   "chance": 0.5
+  }
+ ],
+ "colors": [
+  {
+   "name": "microwave beige",
+   "hex": "#d8c4a0"
+  },
+  {
+   "name": "expired blue raspberry",
+   "hex": "#3f7fd6"
+  },
+  {
+   "name": "parking lot sunset",
+   "hex": "#f08a5d"
+  },
+  {
+   "name": "haunted lavender",
+   "hex": "#9d8ac7"
+  },
+  {
+   "name": "gas station sushi pink",
+   "hex": "#f2a7b5"
+  },
+  {
+   "name": "burnt toast",
+   "hex": "#8a5a3b"
+  },
+  {
+   "name": "3am fridge light",
+   "hex": "#fff1c9"
+  },
+  {
+   "name": "dentist office teal",
+   "hex": "#5fb3a9"
+  },
+  {
+   "name": "grandma’s couch green",
+   "hex": "#7f8f5a"
+  },
+  {
+   "name": "overdraft red",
+   "hex": "#d64545"
+  },
+  {
+   "name": "vending machine orange",
+   "hex": "#f39a2b"
+  },
+  {
+   "name": "dial-up grey",
+   "hex": "#9a9a9f"
+  },
+  {
+   "name": "ex’s hoodie black",
+   "hex": "#2b2b30"
+  },
+  {
+   "name": "fresh sneaker white",
+   "hex": "#f4f4f0"
+  },
+  {
+   "name": "cough syrup purple",
+   "hex": "#6e3fa3"
+  },
+  {
+   "name": "golden hour gold",
+   "hex": "#e6b34a"
+  },
+  {
+   "name": "mall food court yellow",
+   "hex": "#f2d14b"
+  },
+  {
+   "name": "denim jacket blue",
+   "hex": "#4c6a92"
+  },
+  {
+   "name": "basement carpet brown",
+   "hex": "#6b5a49"
+  },
+  {
+   "name": "energy drink green",
+   "hex": "#8fdc3c"
+  },
+  {
+   "name": "first date blush",
+   "hex": "#f3b2a8"
+  },
+  {
+   "name": "unread email red",
+   "hex": "#e2574c"
+  },
+  {
+   "name": "lo-fi beat lilac",
+   "hex": "#b9a6e0"
+  },
+  {
+   "name": "highlighter yellow",
+   "hex": "#f6ef5c"
+  },
+  {
+   "name": "storm cloud slate",
+   "hex": "#5d6b7a"
+  },
+  {
+   "name": "iced coffee tan",
+   "hex": "#c79b6d"
+  },
+  {
+   "name": "neon sign magenta",
+   "hex": "#e0479e"
+  },
+  {
+   "name": "hotel pool blue",
+   "hex": "#3db4d8"
+  },
+  {
+   "name": "wifi-is-down grey",
+   "hex": "#7a7a80"
+  },
+  {
+   "name": "peach cobbler",
+   "hex": "#f3a77c"
+  },
+  {
+   "name": "office plant green",
+   "hex": "#5a8f4e"
+  },
+  {
+   "name": "expensive candle cream",
+   "hex": "#efe3cf"
+  },
+  {
+   "name": "fire alarm red",
+   "hex": "#e33b2e"
+  },
+  {
+   "name": "retired screensaver teal",
+   "hex": "#2f8f8f"
+  },
+  {
+   "name": "cotton candy",
+   "hex": "#f7b7d2"
+  },
+  {
+   "name": "midnight snack navy",
+   "hex": "#2a3556"
+  },
+  {
+   "name": "bad decision orange",
+   "hex": "#ff7a2f"
+  },
+  {
+   "name": "calm-down blue",
+   "hex": "#8fb7e3"
+  },
+  {
+   "name": "main character gold",
+   "hex": "#f0c24b"
+  },
+  {
+   "name": "static tv grey",
+   "hex": "#a5a5a8"
+  },
+  {
+   "name": "blue screen of death",
+   "hex": "#1f5fbf"
+  },
+  {
+   "name": "green bubble green",
+   "hex": "#4cd964"
+  },
+  {
+   "name": "airport carpet teal",
+   "hex": "#2c7a7b"
+  },
+  {
+   "name": "hospital hallway mint",
+   "hex": "#bfe3d0"
+  },
+  {
+   "name": "school bus yellow",
+   "hex": "#f7b500"
+  },
+  {
+   "name": "traffic cone orange",
+   "hex": "#ff6a13"
+  },
+  {
+   "name": "foam clog lime",
+   "hex": "#b5e550"
+  },
+  {
+   "name": "spicy chip red",
+   "hex": "#e8352a"
+  },
+  {
+   "name": "cereal milk",
+   "hex": "#f3ead8"
+  },
+  {
+   "name": "wet cardboard brown",
+   "hex": "#8b6f4e"
+  },
+  {
+   "name": "night shift navy",
+   "hex": "#1e2a44"
+  },
+  {
+   "name": "sunday scaries grey",
+   "hex": "#8c8f96"
+  },
+  {
+   "name": "payday green",
+   "hex": "#2fa65a"
+  },
+  {
+   "name": "lemon pepper wing",
+   "hex": "#d9c36a"
+  },
+  {
+   "name": "ketchup packet red",
+   "hex": "#c8282b"
+  },
+  {
+   "name": "mustard stain",
+   "hex": "#d4a017"
+  },
+  {
+   "name": "orange juice with pulp",
+   "hex": "#f7a541"
+  },
+  {
+   "name": "gum under the desk pink",
+   "hex": "#f49ac1"
+  },
+  {
+   "name": "grape soda purple",
+   "hex": "#7b3fa0"
+  },
+  {
+   "name": "fruit punch red",
+   "hex": "#e0323e"
+  },
+  {
+   "name": "rental car silver",
+   "hex": "#b8bcc2"
+  },
+  {
+   "name": "tinted window black",
+   "hex": "#1b1d21"
+  },
+  {
+   "name": "pool noodle pink",
+   "hex": "#ff7eb6"
+  },
+  {
+   "name": "glow stick green",
+   "hex": "#7dff6a"
+  },
+  {
+   "name": "beach towel turquoise",
+   "hex": "#1fc2c2"
+  },
+  {
+   "name": "sunburn pink",
+   "hex": "#f28e86"
+  },
+  {
+   "name": "smoke detector white",
+   "hex": "#f1f1ee"
+  },
+  {
+   "name": "dentist glove blue",
+   "hex": "#8fc4f0"
+  },
+  {
+   "name": "jury duty beige",
+   "hex": "#cdbf9f"
+  },
+  {
+   "name": "cold pizza orange",
+   "hex": "#e7953f"
+  },
+  {
+   "name": "dollar store gold",
+   "hex": "#c9a646"
+  },
+  {
+   "name": "thrift store mauve",
+   "hex": "#a77e8a"
+  },
+  {
+   "name": "vintage band tee black",
+   "hex": "#333036"
+  },
+  {
+   "name": "phone at 1% red",
+   "hex": "#ff3b30"
+  },
+  {
+   "name": "airplane mode orange",
+   "hex": "#ff9500"
+  },
+  {
+   "name": "do not disturb purple",
+   "hex": "#5e5ce6"
+  },
+  {
+   "name": "left on read blue",
+   "hex": "#2f7cf6"
+  },
+  {
+   "name": "moonlight silver",
+   "hex": "#c9d1dc"
+  },
+  {
+   "name": "marshmallow white",
+   "hex": "#fbf8f2"
+  },
+  {
+   "name": "banana bread",
+   "hex": "#c58b4f"
+  },
+  {
+   "name": "chocolate milk brown",
+   "hex": "#9a6a48"
+  },
+  {
+   "name": "matcha latte green",
+   "hex": "#a7c47a"
+  },
+  {
+   "name": "lavender laundry",
+   "hex": "#c8b6e2"
+  },
+  {
+   "name": "fresh haircut black",
+   "hex": "#18181b"
+  },
+  {
+   "name": "new car smell blue",
+   "hex": "#3a6fb0"
+  },
+  {
+   "name": "theme park churro",
+   "hex": "#d8a25e"
+  },
+  {
+   "name": "snow day white",
+   "hex": "#eef4f8"
+  },
+  {
+   "name": "ski lift blue",
+   "hex": "#5aa9e6"
+  },
+  {
+   "name": "bonfire orange",
+   "hex": "#f2652b"
+  },
+  {
+   "name": "campfire ember red",
+   "hex": "#b83a22"
+  },
+  {
+   "name": "swamp water green",
+   "hex": "#6b7d3a"
+  },
+  {
+   "name": "flamingo pink",
+   "hex": "#f78fa7"
+  },
+  {
+   "name": "tangerine dream",
+   "hex": "#ff9f45"
+  },
+  {
+   "name": "sour candy green",
+   "hex": "#9be34b"
+  },
+  {
+   "name": "dragonfruit pink",
+   "hex": "#e5457d"
+  },
+  {
+   "name": "blueberry muffin",
+   "hex": "#5b6fb5"
+  },
+  {
+   "name": "plum wine",
+   "hex": "#7d2f5b"
+  },
+  {
+   "name": "lightning bolt yellow",
+   "hex": "#ffe14a"
+  },
+  {
+   "name": "ocean floor blue",
+   "hex": "#134a6b"
+  },
+  {
+   "name": "sea glass green",
+   "hex": "#9fd3c7"
+  }
+ ],
+ "secrets": {
+  "banana": {
+   "score": 9000,
+   "line": "potassium."
+  },
+  "pineapple": {
+   "score": 4200,
+   "line": "wears a crown and doesn’t even know it."
+  },
+  "watermelon": {
+   "score": 3300,
+   "line": "summer in a shell."
+  },
+  "broccoli": {
+   "score": 1200,
+   "line": "a tiny tree. respect."
+  },
+  "avocado": {
+   "score": -600,
+   "line": "expensive toast energy."
+  },
+  "lemon": {
+   "score": -300,
+   "line": "sour, but in a fun way."
+  },
+  "egg": {
+   "score": 7777,
+   "line": "came first. probably."
+  },
+  "toilet": {
+   "score": -1000000,
+   "line": "why."
+  },
+  "umbrella": {
+   "score": 800,
+   "line": "prepared for weather that never came."
+  },
+  "guitar": {
+   "score": 2600,
+   "line": "knows one song and plays it at every party."
+  },
+  "piano": {
+   "score": 1000000,
+   "line": "the piano knows who you are."
+  },
+  "drum": {
+   "score": 2100,
+   "line": "the neighbors have opinions."
+  },
+  "microphone": {
+   "score": 3100,
+   "line": "the mic is on. say something legendary."
+  },
+  "teddy_bear": {
+   "score": 5000,
+   "line": "has heard every secret. tells none."
+  },
+  "balloon": {
+   "score": 900,
+   "line": "full of hot air and proud of it."
+  },
+  "candle": {
+   "score": 1500,
+   "line": "set the mood. nobody asked."
+  },
+  "cake": {
+   "score": 6000,
+   "line": "somebody’s birthday. or not. still cake."
+  },
+  "christmas_tree": {
+   "score": 2500,
+   "line": "the cat is already planning its attack."
+  },
+  "pumpkin": {
+   "score": 1800,
+   "line": "gourd-geous."
+  },
+  "skateboard": {
+   "score": 2200,
+   "line": "one ollie away from legend."
+  },
+  "basketball": {
+   "score": -400,
+   "line": "air ball energy."
+  },
+  "football": {
+   "score": 1700,
+   "line": "sunday is a religion."
+  },
+  "dumbbell": {
+   "score": -500,
+   "line": "has been 'starting monday' for a while."
+  },
+  "lipstick": {
+   "score": 2900,
+   "line": "this shade has a name and a backstory."
+  },
+  "toothbrush": {
+   "score": 700,
+   "line": "doing the lord’s work twice a day."
+  },
+  "sock": {
+   "score": -250,
+   "line": "its partner is gone forever."
+  },
+  "rubber_duck": {
+   "score": 4400,
+   "line": "debugging champion."
+  },
+  "trophy": {
+   "score": 8000,
+   "line": "rating a trophy. bold."
+  },
+  "book": {
+   "score": 1600,
+   "line": "smarter than everyone in this room."
+  },
+  "chess": {
+   "score": 3600,
+   "line": "three moves ahead of you."
+  },
+  "turntable": {
+   "score": 3333,
+   "line": "the needle drops and the room gets quiet."
+  },
+  "tv_remote": {
+   "score": -1000,
+   "line": "has more power in this house than anyone."
+  },
+  "lottery_ticket": {
+   "score": -777,
+   "line": "the odds have entered the chat."
+  },
+  "cat_on_keyboard": {
+   "score": 1000000,
+   "line": "currently answering your emails."
+  },
+  "game_controller": {
+   "score": -404,
+   "line": "skill not found."
+  },
+  "air_fryer": {
+   "score": 1200,
+   "line": "replaced the oven and never looked back."
+  },
+  "fake_plant": {
+   "score": -250,
+   "line": "never needs water. never grew either."
+  },
+  "headphones_around_neck": {
+   "score": 2222,
+   "line": "not playing anything. just the vibe."
+  },
+  "mirror_selfie": {
+   "score": -333,
+   "line": "the mirror has seen this pose before."
+  },
+  "moment.dog_duel": {
+   "score": 0,
+   "line": "the dog wins. it always does."
+  },
+  "moment.cat_duel": {
+   "score": 0,
+   "line": "the cat wins. it knew it would."
+  },
+  "moment.tie": {
+   "score": 0,
+   "line": "same aura. that’s suspicious."
+  },
+  "moment.six": {
+   "score": 0,
+   "line": "too many people. the aura is diluted."
+  },
+  "moment.all_negative": {
+   "score": 0,
+   "line": "collectively, no."
+  },
+  "gta_6": {
+   "score": 6000000,
+   "line": "waited a whole decade for this exact screen.",
+   "lines": [
+    "waited a whole decade for this exact screen.",
+    "sleep schedule officially cancelled until further notice.",
+    "called in sick. the boss already knows why.",
+    "group chat on read. vice city is calling.",
+    "they really made us wait for this one."
+   ]
+  }
+ },
+ "holidays": {}
+}
