@@ -33928,5 +33928,253 @@
   "alt": "Kai and his golden retriever Star, at the edge of the ocean.",
   "tag": "Kai & Star",
   "room": "gold"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "New month, new drop. 31 surprises that only exist in January. One a day. Miss a day, it's gone.",
+  "from": "2027-01-01",
+  "to": "2027-01-01",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "January 2nd. The day everyone pretends they didn't say all that at midnight.",
+  "from": "2027-01-02",
+  "to": "2027-01-02",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Your gym membership is 3 days old. It still believes in you.",
+  "from": "2027-01-03",
+  "to": "2027-01-03",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Leftover holiday chocolate is technically vintage now.",
+  "from": "2027-01-04",
+  "to": "2027-01-04",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "January is named after Janus, the Roman god with two faces. One looked back. One looked forward. Neither looked at the credit card bill.",
+  "from": "2027-01-05",
+  "to": "2027-01-05",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Take the tree down today. Or don't. It's a lifestyle now.",
+  "from": "2027-01-06",
+  "to": "2027-01-06",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Reply to one text you've been ignoring since December.",
+  "from": "2027-01-07",
+  "to": "2027-01-07",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "The coldest stretch of the year in most of the US lands in mid-January. Your car already knew.",
+  "from": "2027-01-08",
+  "to": "2027-01-08",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "You've written the wrong year at least once. It's fine. The year forgives you.",
+  "from": "2027-01-09",
+  "to": "2027-01-09",
+  "tag": "January drop"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Pause. Nothing is due today that can't be due tomorrow.",
+  "from": "2027-01-10",
+  "to": "2027-01-10",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Most New Year's resolutions are gone by February. You've still got 18 days. Pace yourself.",
+  "from": "2027-01-11",
+  "to": "2027-01-11",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Drink one glass of water before your coffee. Just to confuse it.",
+  "from": "2027-01-12",
+  "to": "2027-01-12",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "There's still a sweet potato pie in your fridge. It's watching you.",
+  "from": "2027-01-13",
+  "to": "2027-01-13",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Go outside for two minutes. Cold air counts as a reset.",
+  "from": "2027-01-14",
+  "to": "2027-01-14",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Halfway through January. You made it this far on leftovers and vibes.",
+  "from": "2027-01-15",
+  "to": "2027-01-15",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Snowflakes fall at about 3 miles an hour. They're in no rush. Why are you?",
+  "from": "2027-01-16",
+  "to": "2027-01-16",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Most people quit their resolutions around now. You're still here. That counts.",
+  "from": "2027-01-17",
+  "to": "2027-01-17",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Somebody's still saying Happy New Year. Let them. It's their thing.",
+  "from": "2027-01-18",
+  "to": "2027-01-18",
+  "tag": "January drop"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Pause. Unclench your jaw. You didn't know you were doing it.",
+  "from": "2027-01-19",
+  "to": "2027-01-19",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Clean out one drawer. Just one. The junk drawer will respect you.",
+  "from": "2027-01-20",
+  "to": "2027-01-20",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "January has 31 days. Some of them have 47 hours.",
+  "from": "2027-01-21",
+  "to": "2027-01-21",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Hot chocolate was a drink for Aztec royalty long before it was for kids. You're royalty with a marshmallow.",
+  "from": "2027-01-22",
+  "to": "2027-01-22",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Text someone \"thinking of you.\" No reason. That's the reason.",
+  "from": "2027-01-23",
+  "to": "2027-01-23",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "The holiday weight isn't weight. It's memories.",
+  "from": "2027-01-24",
+  "to": "2027-01-24",
+  "tag": "January drop"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Pause. The days are already getting longer. A little more light every day.",
+  "from": "2027-01-25",
+  "to": "2027-01-25",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Your resolution list is somewhere. It's fine where it is.",
+  "from": "2027-01-26",
+  "to": "2027-01-26",
+  "tag": "January drop"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "Make your bed today. Tomorrow you won't. But today you will.",
+  "from": "2027-01-27",
+  "to": "2027-01-27",
+  "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Gentoo penguins give a pebble to the one they choose. Find someone worth a pebble.",
+  "from": "2027-01-28",
+  "to": "2027-01-28",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Somewhere, a Christmas light is still on. Respect the commitment.",
+  "from": "2027-01-29",
+  "to": "2027-01-29",
+  "tag": "January drop"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Two more days of January. Then nobody can blame January anymore.",
+  "from": "2027-01-30",
+  "to": "2027-01-30",
+  "tag": "January drop"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Last day of the January drop. Whatever you found, you found. February's loading.",
+  "from": "2027-01-31",
+  "to": "2027-01-31",
+  "tag": "January drop"
  }
 ]
