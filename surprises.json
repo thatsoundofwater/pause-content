@@ -34176,5 +34176,77 @@
   "from": "2027-01-31",
   "to": "2027-01-31",
   "tag": "January drop"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "Good news: a coyote just became the first animal filmed walking all the way across LA's new wildlife bridge over the 101. 4 a.m. No traffic.",
+  "from": "2026-12-28",
+  "to": "2027-01-03",
+  "tag": "Good news"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Bowl games all week. I'll be on the couch, supporting the couch.",
+  "from": "2026-12-28",
+  "to": "2026-12-30",
+  "tag": "Bowl season"
+ },
+ {
+  "category": "pause",
+  "type": "pause",
+  "text": "Pause. The year is almost done. So is this pause.",
+  "from": "2026-12-29",
+  "to": "2026-12-30",
+  "tag": "Year's end"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "Last day of the year. It's a Thursday. Act natural.",
+  "from": "2026-12-31",
+  "to": "2026-12-31",
+  "tag": "Last day of the year"
+ },
+ {
+  "category": "laugh",
+  "type": "funny",
+  "text": "New Year's Day is a Friday. The first week of 2027 is two days long. Gentle start.",
+  "from": "2027-01-01",
+  "to": "2027-01-01",
+  "tag": "New Year's Friday"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "2027 isn't a leap year. 365 days. The next February 29 is in 2028.",
+  "from": "2027-01-01",
+  "to": "2027-01-03",
+  "tag": "New year"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "This weekend, Earth is at its closest to the sun all year. Yes, in winter. About 3 million miles closer than in July.",
+  "from": "2027-01-02",
+  "to": "2027-01-03",
+  "tag": "Perihelion"
+ },
+ {
+  "category": "think",
+  "type": "fact",
+  "text": "The year's first meteor shower, the Quadrantids, peaks Sunday night. Best view: somewhere dark, before dawn Monday.",
+  "from": "2027-01-02",
+  "to": "2027-01-04",
+  "tag": "Meteor shower"
+ },
+ {
+  "category": "do",
+  "type": "action",
+  "text": "If it's clear tonight: go outside, let your eyes adjust for 20 minutes, look up. That's the whole plan.",
+  "from": "2027-01-03",
+  "to": "2027-01-03",
+  "tag": "Meteor shower"
  }
 ]
